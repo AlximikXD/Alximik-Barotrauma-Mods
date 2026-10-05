@@ -1254,4 +1254,174 @@
   <entitydescription.tsm_rz_pirent_ai>Цей екзоскелет було пошкоджено в бою, і багато його функцій вийшли з ладу.</entitydescription.tsm_rz_pirent_ai>
   <entityname.tsm_rz_3a_ai>Войовничий тип 3A</entityname.tsm_rz_3a_ai>
   <entitydescription.tsm_rz_3a_ai>Цей екзоскелет було пошкоджено в бою, і багато його функцій вийшли з ладу.</entitydescription.tsm_rz_3a_ai>
+  <afflictionname.tsm_aftermath_fast>Поспішне загоєння</afflictionname.tsm_aftermath_fast>
+  <afflictiondescription.tsm_aftermath_fast>Рани були забинтовані наспіх, і лікування було мінімальним. Це гальмує ремонт, володіння зброєю та рух.
+    -50% до швидкості ремонту
+    -35 до навички володіння зброєю
+    -30% до швидкості пересування
+    -15 до медичних навичок</afflictiondescription.tsm_aftermath_fast>
+  <afflictionname.tsm_aftermath_slow>Правильне лікування</afflictionname.tsm_aftermath_slow>
+  <afflictiondescription.tsm_aftermath_slow>Рани були оброблені як слід, тому залишилися лише незначні наслідки.
+    -30% до швидкості ремонту
+    -25 до навички володіння зброєю
+    -15% до швидкості пересування</afflictiondescription.tsm_aftermath_slow>
+  <afflictionname.tsm_armor_allbuff>Комплект універсального захисту</afflictionname.tsm_armor_allbuff>
+  <afflictiondescription.tsm_armor_allbuff>Захист від різних видів травм</afflictiondescription.tsm_armor_allbuff>
+  <afflictionname.tsm_armor_bleeding>Захист від кровотеч</afflictionname.tsm_armor_bleeding>
+  <afflictiondescription.tsm_armor_bleeding>Тип захисту: кровотечі</afflictiondescription.tsm_armor_bleeding>
+  <afflictionname.tsm_armor_lacerations>Захист від рваних ран</afflictionname.tsm_armor_lacerations>
+  <afflictiondescription.tsm_armor_lacerations>Тип захисту: рвані рани</afflictiondescription.tsm_armor_lacerations>
+  <afflictionname.tsm_armor_stun>Захист від оглушення</afflictionname.tsm_armor_stun>
+  <afflictiondescription.tsm_armor_stun>Тип захисту: оглушення</afflictiondescription.tsm_armor_stun>
+  <afflictionname.tsm_armor_blunttrauma>Захист від травм від ударів</afflictionname.tsm_armor_blunttrauma>
+  <afflictiondescription.tsm_armor_blunttrauma>Тип захисту: травми від ударів</afflictiondescription.tsm_armor_blunttrauma>
+  <afflictionname.tsm_armor_huskinfection>Захист від зараження хасками</afflictionname.tsm_armor_huskinfection>
+  <afflictiondescription.tsm_armor_huskinfection>Тип захисту: зараження хасками</afflictiondescription.tsm_armor_huskinfection>
+  <afflictionname.tsm_armor_paralysis>Захист від паралічу</afflictionname.tsm_armor_paralysis>
+  <afflictiondescription.tsm_armor_paralysis>Тип захисту: параліч</afflictiondescription.tsm_armor_paralysis>
+  <afflictionname.tsm_armor_triton>Спеціальний захист</afflictionname.tsm_armor_triton>
+  <afflictiondescription.tsm_armor_triton>Тип захисту: отруєння тритієм, вибухові ушкодження</afflictiondescription.tsm_armor_triton>
+  <afflictionname.tsm_armor_bitewounds>Захист від укусів</afflictionname.tsm_armor_bitewounds>
+  <afflictiondescription.tsm_armor_bitewounds>Тип захисту: укуси</afflictiondescription.tsm_armor_bitewounds>
+  <afflictionname.tsm_armor_explosiondamage>Захист від вибухів</afflictionname.tsm_armor_explosiondamage>
+  <afflictiondescription.tsm_armor_explosiondamage>Тип захисту: вибухові ушкодження</afflictiondescription.tsm_armor_explosiondamage>
+  <afflictionname.tsm_armor_gunshotwound>Захист від вогнепальних поранень</afflictionname.tsm_armor_gunshotwound>
+  <afflictiondescription.tsm_armor_gunshotwound>Тип захисту: вогнепальні поранення</afflictiondescription.tsm_armor_gunshotwound>
+  <afflictionname.tsm_kep_buff>Допоміжна система «Сань Шеньцюй»</afflictionname.tsm_kep_buff>
+  <afflictiondescription.tsm_kep_buff>Якщо надягнути дві частини комплекту «Сань Шеньцюй», ви отримуєте +20% до шкоди, +10% до швидкості атак, +20% до стійкості до оглушення й втрачаєте 12% максимуму здоров'я. Усі три частини надають імунітет до водяного тиску та роботи тепловізора.</afflictiondescription.tsm_kep_buff>
+  <afflictionname.tsm_anger>Лють</afflictionname.tsm_anger>
+  <afflictiondescription.tsm_anger>Експериментальний ін'єкційний препарат\n\nМісце розробки: дослідний центр Цзючжоу\n\nПідсилення:\n+20% до швидкості пересування на суші та у воді\n+20% до максимуму здоров'я\n+20% до швидкості ближнього бою\n+15% до шкоди в ближньому бою\n\nРівень доступу: II</afflictiondescription.tsm_anger>
+  <entityname.tsm_ynby>Юньнань Байяо</entityname.tsm_ynby>
+  <entitydescription.tsm_ynby>Конфіденційна формула. Покращує кровообіг, виводить застій, зменшує набряк і знімає біль. Підходить для синців, розтягнень і травм. Наносити на ушкоджену ділянку, щоб ефективно зняти біль від ударів. Не використовувати на відкритих кровоточивих ранах м'яких тканин.</entitydescription.tsm_ynby>
+  <entityname.tsm_analgesic>Знеболювальне</entityname.tsm_analgesic>
+  <entitydescription.tsm_analgesic>Флакон потужних ліків швидкої дії, які захищають від негативних наслідків травм кінцівок. Не призначено для екстреної допомоги. Один флакон — п'ять доз. Має потенціал до залежності.</entitydescription.tsm_analgesic>
+  <afflictionname.tsm_68_51>Марка 6,8×51</afflictionname.tsm_68_51>
+  <afflictiondescription.tsm_68_51>Калібр 6,8×51.</afflictiondescription.tsm_68_51>
+  <afflictionname.tsm_teargas_debuff>Сльозогінний газ</afflictionname.tsm_teargas_debuff>
+  <afflictiondescription.tsm_teargas_debuff>Після вдихання великої кількості сльозогінного газу спочатку мучить сильний кашель і відчуття задушення. Потім тіло перестає рухатися так швидко, а точність рук погіршується, через що важко прицілюватися.</afflictiondescription.tsm_teargas_debuff>
+  <afflictionname.tsm_burneyes_debuff>Порушення зору</afflictionname.tsm_burneyes_debuff>
+  <afflictiondescription.tsm_burneyes_debuff>Надмірне використання телескопа з радіоусилювачем вносить розмитість у зір. Через це важко нормально бачити, але ефект поступово проходить.</afflictiondescription.tsm_burneyes_debuff>
+  <afflictionname.tsm_analgesic_buff>Знеболення</afflictionname.tsm_analgesic_buff>
+  <afflictiondescription.tsm_analgesic_buff>Ліки притуплюють біль у травмованих кінцівках, тимчасово захищаючи від їхнього впливу. Травми, звісно, не зникли.</afflictiondescription.tsm_analgesic_buff>
+  <!--站点-->
+  <locationdescription.tsm_city>Найбільше місто T.S.M, його сплавлений купол захищає від тиску глибокого моря. Об'єднуючи боєприпаси, командування та гарнізон в єдиний укріплений комплекс, воно стоїть як непохитний бастіон порядку T.S.M — і як дім для десятків тисяч мешканців глибоководних глибин. Звичайні флотилії можуть причалювати лише в зовнішніх гаванях і не мають доступу до основних секторів.</locationdescription.tsm_city>
+  <locationname.tsm_city>Місто-фортеця TSM</locationname.tsm_city>
+  <locationnameformat.tsm_city>[name]</locationnameformat.tsm_city>
+  <locationnameformat.tsm_city>[name] Місто</locationnameformat.tsm_city>
+  <locationnameformat.tsm_city>[name] Станція</locationnameformat.tsm_city>
+  <locationname.tsm_mine>Гірнича станція TSM</locationname.tsm_mine>
+  <locationdescription.tsm_mine>Ресурсний вузол на околиці сейсмічної зони, де одночасно добувають звичайні мінерали й відновлюють інопланетні реліквії. Завдяки підводному транспорту забезпечує критично важливе постачання сировини для T.S.M.</locationdescription.tsm_mine>
+  <locationnameformat.tsm_mine>[name]</locationnameformat.tsm_mine>
+  <locationnameformat.tsm_mine>[name] Місто</locationnameformat.tsm_mine>
+  <locationnameformat.tsm_mine>[name] Станція</locationnameformat.tsm_mine>
+  <locationname.tsm_military>Збройний підрозділ TSM</locationname.tsm_military>
+  <locationdescription.tsm_military>Його зовнішній шар має блокадну лінію з литих броньованих воріт і артилерійських позицій, середній шар вистелений кільцевими оборонними укріпленнями, а внутрішній ядровий сектор обладнаний біологічною ізоляцією та противибуховими захистами. Всередині є чотири основні функціональні зони: військове управління, розробка позаземних технологій (включно з утриманням чумних інфекцій), цивільна логістика та постачання для дослідження реліквій. Він також служить командним і відпочинковим базовим пунктом для трьох оперативних відділів. Звичайні флотилії можуть причалювати лише у зовнішній стоянці та адміністративній зоні.</locationdescription.tsm_military>
+  <locationnameformat.tsm_military>[name]</locationnameformat.tsm_military>
+  <locationnameformat.tsm_military>[name] Місто</locationnameformat.tsm_military>
+  <locationnameformat.tsm_military>[name] Станція</locationnameformat.tsm_military>
+  <locationname.tsm_city.0>Хуайшуо</locationname.tsm_city.0>
+  <locationname.tsm_city.1>Йон'ань</locationname.tsm_city.1>
+  <locationname.tsm_city.2>Фумін</locationname.tsm_city.2>
+  <locationname.tsm_city.3>Чан'ань</locationname.tsm_city.3>
+  <locationname.tsm_city.4>Іньцуй</locationname.tsm_city.4>
+  <locationname.tsm_city.5>Пуцзі</locationname.tsm_city.5>
+  <locationname.tsm_city.6>Нове Шанхай</locationname.tsm_city.6>
+  <locationname.tsm_city.7>Нове Ченду</locationname.tsm_city.7>
+  <locationname.tsm_city.8>Поляріс</locationname.tsm_city.8>
+  <locationname.tsm_military.0>Порт Хайлінг</locationname.tsm_military.0>
+  <locationname.tsm_military.1>Гарнізон Махагоні</locationname.tsm_military.1>
+  <locationname.tsm_military.2>Чорноморський гарнізон</locationname.tsm_military.2>
+  <locationname.tsm_military.3>Гора Вохен</locationname.tsm_military.3>
+  <locationname.tsm_military.4>Айзу</locationname.tsm_military.4>
+  <locationname.tsm_military.5>Міньган</locationname.tsm_military.5>
+  <locationname.tsm_military.6>Палдіскі</locationname.tsm_military.6>
+  <locationname.tsm_military.7>Белград</locationname.tsm_military.7>
+  <locationname.tsm_military.8>Чженюань</locationname.tsm_military.8>
+  <locationname.tsm_military.9>Вучуан</locationname.tsm_military.9>
+  <locationname.tsm_military.10>Хуайхуан</locationname.tsm_military.10>
+  <locationname.tsm_military.11>Уань</locationname.tsm_military.11>
+  <locationname.tsm_military.12>Морська стіна</locationname.tsm_military.12>
+  <locationname.tsm_military.13>Чженьцзюмін</locationname.tsm_military.13>
+  <locationname.tsm_military.14>Юйчжан</locationname.tsm_military.14>
+  <locationname.tsm_military.15>Вупань</locationname.tsm_military.15>
+  <locationname.tsm_mine.0>Ренофар</locationname.tsm_mine.0>
+  <locationname.tsm_mine.1>Фаной</locationname.tsm_mine.1>
+  <locationname.tsm_mine.2>Гнандін</locationname.tsm_mine.2>
+  <locationname.tsm_mine.3>Священна роща</locationname.tsm_mine.3>
+  <locationname.tsm_mine.4>Станція «Акула»</locationname.tsm_mine.4>
+  <locationname.tsm_mine.5>Гора Цяньцзюнь</locationname.tsm_mine.5>
+  <locationname.tsm_mine.6>Шеньмін</locationname.tsm_mine.6>
+  <locationname.tsm_mine.7>Шеньюе</locationname.tsm_mine.7>
+  <locationname.tsm_mine.8>Ішань</locationname.tsm_mine.8>
+  <!--标识-->
+  <semi_auto>Півавто</semi_auto>
+  <fullauto>Повний автомат</fullauto>
+  <burst>Черга</burst>
+  <burst>Черга</burst>
+  <nightvision>Увімкнути нічне бачення</nightvision>
+  <thermalgoggles>Увімкнути тепловізори.</thermalgoggles>
+  <tsm_mode>Перемикач режиму стрільби</tsm_mode>
+  <laser>Лазерний покажчик</laser>
+  <pucsscooter>Силова установка</pucsscooter>
+  <lightswitch>Повна освітлювальна система</lightswitch>
+  <mode.laser>Різальний режим</mode.laser>
+  <mode.charge>Режим заряджання</mode.charge>
+  <activate>Для XXX: використайте самознищення на мені!</activate>
+  <fixproblem>Кнопка очищення
+Це щось використовує як дерев'яний палицю, бігом!</fixproblem>
+  <minus1seconds>-1 сек</minus1seconds>
+  <plus1seconds>+1 сек</plus1seconds>
+  <bomb.timer>Встановити таймер</bomb.timer>
+  <tsm_boom>Натисніть, щоб запустити відлік 10 секунд.</tsm_boom>
+  <subcategory.TSM>T.S.M забезпечить вашу безпеку
+Героя не судять лише за успіх або невдачу.</subcategory.TSM>
+  <subcategory.the_adventists>Адвентисти</subcategory.the_adventists>
+  <subcategory.tsm_separatists>Сепаратисти</subcategory.tsm_separatists>
+  <subcategory.tsm_coalition>Коаліція</subcategory.tsm_coalition>
+  <displayname.防护服改造>[itemname] (Модифікація захисного костюма)</displayname.防护服改造>
+  <tos>Вимкнути датчик.</tos>
+  <dm>Знешкодити наземну міну</dm>
+  <entityname.tsm_collider_head>Непробивне</entityname.tsm_collider_head>
+  <tsm_on>Увімкнути функцію</tsm_on>
+  <tsm_gun_up>стрільба зверху</tsm_gun_up>
+  <renou>Тестовий манекен</renou>
+  <takeit>вийняти боєприпаси</takeit>
+  <kgsn>Перемкнути сонар</kgsn>
+  <kg>Перемкнути</kg>
+  <red>червоний</red>
+  <green>зелений</green>
+  <blue>синій</blue>
+  <yellow>жовтий</yellow>
+  <purple>фіолетовий</purple>
+  <Cyan>Блакитний</Cyan>
+  <white>білий</white>
+  <orange>помаранчевий</orange>
+  <pink>рожевий</pink>
+  <Indigo>Індиго</Indigo>
+  <!--msg-->
+  <itemmsgreactorfuelrequired>Потрібен паливний стрижень</itemmsgreactorfuelrequired>
+  <!--加载界面-->
+  <loadingscreentip>Кристалографію можна в основному придбати на об'єктах із складністю 36 або вище. Звісно, її також можна знайти в руїнах — TSM</loadingscreentip>
+  <loadingscreentip>Stellar Humbly можна купувати лише у містах або наукових інститутах зі складністю 40 або вище. Якщо пощастить, їх також можна знайти в руїнах або корабельних аваріях — TSM</loadingscreentip>
+  <loadingscreentip>Деякі частини «Військового візка» та «Летючого ворона» можна купити в різних місцях, але основна частина зброї загублена. Може, її можна знайти в корабельних аваріях? — TSM</loadingscreentip>
+  <loadingscreentip>ARS — компанія, яка робить продукти з автоматичною функцією запису, але за лаштунками вони збирають різні матеріали для торгівлі або для посилення внутрішніх військових сил — TSM</loadingscreentip>
+  <loadingscreentip>Є повідомлення, що Адвентисти встановлюють «маяки» на різних покинутих об'єктах — TSM</loadingscreentip>
+  <loadingscreentip>TSM спочатку починалася в джерелі Безсвітного моря — TSM</loadingscreentip>
+  <loadingscreentip>Коаліція та сепаратисти ведуть війну — TSM</loadingscreentip>
+  <loadingscreentip>У міру загострення війни рада директорів TSM оголосила, що дохід від проєкту ескорту перевищив інші проєкти вперше і розглядає можливість збільшення інвестицій — TSM</loadingscreentip>
+  <loadingscreentip>Після тривалого будівництва проєкт «Льодове місто» нарешті завершено. Повідомляється, що його відкриють для населення та комерційних послуг після успішного завершення всіх перевірок — TSM</loadingscreentip>
+  <loadingscreentip>Межовий об'єкт DS104 втратив зв'язок: TSM направила відповідних працівників для розслідування — TSM</loadingscreentip>
+  <loadingscreentip>У TSM три збройні відділи: Передовий бойовий відділ, Бойовий відділ «Дузька гора» та Бойовий відділ Цзючжоу. Їхні функції відповідають веденню бою проти людей, корпоративній охороні та бою з чудовиськами — TSM</loadingscreentip>
+  <loadingscreentip>TSM усе ще є компанією, але вона також відіграє ключову роль у розвитку Європи, міському будівництві та технологічних розробках. Підпорядковані відділи охоплюють майже всі галузі Європи, такі як військове виробництво, медичне виробництво, школи та доки, а також мають власні кладовища — TSM</loadingscreentip>
+  <loadingscreentip>Після того як Адвентисти продемонстрували «чудо», їхні послідовники зросли експоненціально, включно з впливовими особами, такими як високопосадовці Коаліції — TSM</loadingscreentip>
+  <loadingscreentip>Місія Адвентистів — принести свого унікального бога на Європу, але для його прибуття потрібен корабель. Наразі жодна живі істота на Європі не підходить для цієї ролі, тому їхня мета зараз — створити ідеальну істоту — TSM</loadingscreentip>
+  <loadingscreentip>Сепаратисти — більш загрозлива і потужна група, що відірвалася від організації сепаратистів, і має намір скинути залізну руку правління Коаліції — TSM</loadingscreentip>
+  <loadingscreentip>Комунікації значно розвинулися, але все ще є обмеження — TSM</loadingscreentip>
+  <loadingscreentip>Незалежно від того, чи це Коаліція, сепаратисти чи сили TSM, вони викличуть підкріплення після зіткнення з першим ворогом. Будьте обережні. — TSM</loadingscreentip>
+  <loadingscreentip>Ескадрилья «Беовульф» — найелітніша ударна та антитерористична підрозділ Коаліції. У міру загострення війни обов'язки цього підрозділу вийшли далеко за межі традиційних завдань придушення заворушень і отримали вищі повноваження. Тепер вони не лише приборкують хаос на полі бою, але й виконують ролі суддів, поліції та виконавців, ставши справді авторитетною силою Коаліції, яка поєднує суд і виконання — TSM</loadingscreentip>
+  <loadingscreentip>Окупаційні сили — найкращі війська Коаліції, відомі потужною важкою вогневою міццю, комплексною підтримкою та товстою бронею. Вони є найсильнішою силою на звичайному полі бою, демонструючи перевагу в атаці й обороні — TSM</loadingscreentip>
+  <loadingscreentip>EMBI, скорочення від Europa Magic Biotechnology Company, в основному розробляє біологічну зброю — TSM</loadingscreentip>
+  <loadingscreentip>Натисніть Alt + F для швидкого ввімкнення стрільби зверху. Натисніть Alt + G для швидкого ввімкнення функцій шолома. -------- TSM</loadingscreentip>
+  <loadingscreentip>«Грім» і «Інферно» могли б безпосередньо пошкоджувати цілі всередині субмарин, але викликати їх на полігон EMBI або «Трійку» без підготовки — це самогубство! Спробуйте відвести цілі за допомогою сигнальних ракет, щоб купити час на ремонт або усунення пошкоджень — інструктор із біології офіцера безпеки «Suger»</loadingscreentip>
+  <loadingscreentip>«Грім» і «Інферно» могли б безпосередньо пошкоджувати цілі всередині субмарин, але викликати їх на полігон EMBI або «Трійку» без підготовки — це самогубство! Спробуйте відвести цілі за допомогою сигнальних ракет, щоб купити час на ремонт або усунення пошкоджень — інструктор із біології офіцера безпеки «Suger»</loadingscreentip>
 </infotexts>

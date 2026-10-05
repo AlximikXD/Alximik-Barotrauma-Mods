@@ -1,8 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <contentpackage name="Ukrainian Localization Modded Edition" steamworkshopid="3409736669" corepackage="false" modversion="1.1.1" gameversion="1.7.7.0" installtime="1737832743">
-  <Other file="%ModDir%/Lua/Autorun/main.lua" />
   <NPCConversations file="%ModDir%/NpcConversations/NpcConversations_Ukrainian.xml" />
-  <UIStyle file="%ModDir%/UI/Ukrstyle.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanilla.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaFactions.xml" />
