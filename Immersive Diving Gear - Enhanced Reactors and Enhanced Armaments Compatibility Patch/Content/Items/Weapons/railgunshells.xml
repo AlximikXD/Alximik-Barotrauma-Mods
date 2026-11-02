@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Override>
+  <!--Railgun Shells-->
+  <Item name="" identifier="scp_railgunthermoshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" subcategory="Weapons of Mass Destruction" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="railgunammoloader,railgunammocontainer" amount="1" spawnprobability="0.01" notcampaign="true" />
+    <PreferredContainer secondary="wreckrailgunammocontainer,wreckrailgunammocontainer" amount="1" spawnprobability="0.01" minleveldifficulty="20" />
+    <Price baseprice="2400" sold="false">
+      <Price storeidentifier="merchantoutpost" multiplier="1.35" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1" minavailable="0" maxavailable="2" minleveldifficulty="30">
+        <Reputation faction="coalition" min="90" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantarmory" sold="true" multiplier="1" minavailable="0" maxavailable="2" minleveldifficulty="30">
+        <Reputation faction="coalition" min="90" />
+      </Price>
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="thoriumfuelrod" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="50">
+      <RequiredSkill identifier="weapons" level="65" />
+      <RequiredSkill identifier="electrical" level="50" />
+      <RequiredItem identifier="nuclearshell" />
+      <RequiredItem identifier="scp_nuclearbomb" amount="2" />
+      <RequiredItem identifier="thoriumfuelrod_er" />
+    </Fabricate>
+    <InventoryIcon name="thermoinv" texture="%ModDir:2764968387%/Ammo/railgunshells.png" sourcerect="246,47,45,44" origin="0.5,0.5" />
+    <Sprite texture="%ModDir:2764968387%/Ammo/railgunshells.png" sourcerect="6,74,214,43" depth="0.55" origin="0.5,0.5" />
+    <Body width="215" height="30" density="35" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" launchimpulse="0" maxtargetstohit="1" damagedoors="true">
+      <Attack structuredamage="100" itemdamage="50" severlimbsprobability="5" penetration="0.5" targetforce="1000">
+        <Affliction identifier="explosiondamage" strength="250" />
+        <Affliction identifier="bleeding" strength="50" />
+        <Affliction identifier="stun" strength="15" />
+      </Attack>
+      <sound file="%ModDir:2764968387%/Sounds/nuke.ogg" type="OnBroken" volume="1.8" range="50000" dontmuffle="true" forceplay="true" />
+      <StatusEffect type="OnImpact" target="This" Condition="-100.0" setvalue="true" allowwhenbroken="true">
+        <Explosion range="8000.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="100.0" severlimbsprobability="2" shockwave="true" decal="explosion" decalsize="12.0" camerashake="1000" camerashakerange="50000" flashrange="20000" flashduration="6" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="7" penetration="1">
+          <Affliction identifier="explosiondamage" strength="2750" />
+          <Affliction identifier="burn" strength="2000" />
+          <Affliction identifier="radiationsickness" strength="300" />
+          <Affliction identifier="stun" strength="30" />
+        </Explosion>
+        <Explosion range="3000" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="emp" strength="50" multiplybymaxvitality="true" />
+        </Explosion>
+        <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="25" scalemax="40" colormultiplier="200,50,50,255" />
+        <SpawnItem identifier="nuclearaftereffectemitter" spawnposition="This" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <ParticleEmitter particle="scp_nukepulse" particleamount="1" scalemin="2" scalemax="2" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item name="" identifier="scp_railgunerdshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" subcategory="Weapons of Mass Destruction" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" spawnprobability="0.01" />
+    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.01" minleveldifficulty="25" />
+    <Price baseprice="1800" sold="false">
+      <Price storeidentifier="merchantoutpost" multiplier="1.35" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1" minavailable="0" maxavailable="2" minleveldifficulty="30">
+        <Reputation faction="separatists" min="85" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantarmory" sold="true" multiplier="1" minavailable="0" maxavailable="2" minleveldifficulty="30">
+        <Reputation faction="separatists" min="85" />
+      </Price>
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="thoriumfuelrod" />
+      <Item identifier="thoriumfuelrod" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="50">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredSkill identifier="electrical" level="75" />
+      <RequiredItem identifier="nuclearshell" />
+      <RequiredItem identifier="uranium" amount="5" />
+      <RequiredItem identifier="thoriumfuelrod_er" amount="1" />
+    </Fabricate>
+    <InventoryIcon name="nerdinv" texture="%ModDir:2764968387%/Ammo/railgunshells.png" sourcerect="283,99,45,44" origin="0.5,0.5" />
+    <Sprite texture="%ModDir:2764968387%/Ammo/railgunshells.png" sourcerect="6,288,216,42" depth="0.55" origin="0.5,0.5" />
+    <Body width="215" height="30" density="35" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" launchimpulse="0" maxtargetstohit="1" damagedoors="true">
+      <Attack structuredamage="100" itemdamage="50" severlimbsprobability="5" penetration="0.5" targetforce="1000">
+        <Affliction identifier="explosiondamage" strength="175" />
+        <Affliction identifier="bleeding" strength="50" />
+        <Affliction identifier="stun" strength="15" />
+      </Attack>
+      <sound file="%ModDir:2764968387%/Sounds/erdbang.ogg" type="OnBroken" volume="2" range="25000" dontmuffle="true" forceplay="true" />
+      <StatusEffect type="OnImpact" target="This" Condition="-100.0" setvalue="true" allowwhenbroken="true">
+        <Explosion range="100.0" structuredamage="10" itemdamage="2" ballastfloradamage="1000" force="15.0" severlimbsprobability="2" decal="explosion" decalsize="1.0" camerashake="1000" camerashakerange="50000" flashrange="10000" flashduration="10" screencolor="200,200,255,255" screencolorrange="5000" screencolorduration="5.0" penetration="0.5">
+          <Affliction identifier="explosiondamage" strength="200" />
+          <Affliction identifier="burn" strength="1500" />
+          <Affliction identifier="bleeding" strength="40" probability="0.05" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="30" />
+        </Explosion>
+        <Explosion range="4000" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="emp" strength="15" multiplybymaxvitality="true" />
+          <Affliction identifier="radiationsickness" strength="50" />
+        </Explosion>
+        <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="15" scalemax="25" />
+        <SpawnItem identifier="scp_erdfallout" spawnposition="This" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="Contained" allowwhenbroken="true">
+        <Use />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  </Override>
+</Items>
