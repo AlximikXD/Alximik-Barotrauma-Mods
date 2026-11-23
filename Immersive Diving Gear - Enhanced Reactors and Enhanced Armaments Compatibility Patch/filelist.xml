@@ -2,7 +2,10 @@
 <contentpackage name="Immersive Diving Gear - Enhanced Reactors and Enhanced Armaments Compatibility Patch" modversion="2.0.0" corepackage="False" steamworkshopid="3342415519" gameversion="1.9.8.0">
   <Item file="%ModDir%/Content/Items/Diving/divinggear_helmets.xml" />
   <Item file="%ModDir%/Content/Items/Diving/divinggear_suits.xml" />
+  <Item file="%ModDir%/Content/Items/Jobgear/Engineer/engineer_gear.xml" />
   <Item file="%ModDir%/Content/Items/Jobgear/Engineer/engineer_talent_items.xml" />
   <Item file="%ModDir%/Content/Items/Jobgear/misc.xml" />
+  <Item file="%ModDir%/Content/Items/Weapons/explosives.xml" />
+  <Item file="%ModDir%/Content/Items/Weapons/railgunshells.xml" />
   <Text file="%ModDir%/Content/Texts/English/English.xml" />
 </contentpackage>
