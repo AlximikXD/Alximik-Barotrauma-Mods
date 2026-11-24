@@ -19,7 +19,7 @@
     </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
-      <Item identifier="thoriumfuelrod" />
+      <Item identifier="thoriumfuelrod_er" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="65" />
@@ -80,8 +80,7 @@
     </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
-      <Item identifier="thoriumfuelrod" />
-      <Item identifier="thoriumfuelrod" />
+      <Item identifier="thoriumfuelrod_er" amount="2" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="50" />
