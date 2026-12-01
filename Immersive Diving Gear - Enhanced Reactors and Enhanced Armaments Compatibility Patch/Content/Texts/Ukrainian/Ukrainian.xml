@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <!-- W.I.P -->
+  <!-- Items -->
+  <!-- Bots Diving Helmets -->
+  <entityname.botpucsdivingsuithelmet>Водолазний шолом бота (УЗСА)</entityname.botpucsdivingsuithelmet>
+  <entityname.bothazmatdivingsuithelmet>Водолазний шолом бота (Hazmat)</entityname.bothazmatdivingsuithelmet>
+  <entityname.botrenegadedivingsuithelmet>Водолазний шолом бота (Renegade)</entityname.botrenegadedivingsuithelmet>
+  <entityname.botcombathardsuithelmet>Водолазний шолом бота (Combat Hardsuit)</entityname.botcombathardsuithelmet>
+  <entityname.botinterceptordivingsuithelmet>Водолазний шолом бота (Interceptor)</entityname.botinterceptordivingsuithelmet>
+  <entityname.botliquidatordivingsuithelmet>Водолазний шолом бота (Liquidator)</entityname.botliquidatordivingsuithelmet>
+  <!-- Diving Helmets -->
+  <entityname.pucsdivingsuithelmet>Водолазний шолом (УЗСА)</entityname.pucsdivingsuithelmet>
+  <entityname.hazmatdivingsuithelmet>Водолазний шолом (Hazmat)</entityname.hazmatdivingsuithelmet>
+  <entityname.renegadedivingsuithelmet>Водолазний шолом (Renegade)</entityname.renegadedivingsuithelmet>
+  <entityname.combathardsuithelmet>Водолазний шолом (Combat Hardsuit)</entityname.combathardsuithelmet>
+  <entityname.interceptordivingsuithelmet>Водолазний шолом (Interceptor)</entityname.interceptordivingsuithelmet>
+  <entityname.liquidatorsuithelmet>Водолазний шолом (Liquidator)</entityname.liquidatorsuithelmet>
+  <!-- W.I.P. -->
+  <!-- Afflictions -->
+  
+	<!--Cheap Railgun Shells-->
+  <entityname.scp_railgunthermoshell_cheap>Термоядерний снаряд для рейлгана (дешевий)</entityname.scp_railgunthermoshell_cheap>
+  <entitydescription.scp_railgunthermoshell_cheap>Важкий снаряд із термоядерним зарядом імплозивного типу, вибухова потужність якого не має рівних. Саме через це користуватися ним майже самогубство, і слава про нього йде препогана. Дешева збірка від талановитого інженера.</entitydescription.scp_railgunthermoshell_cheap>
+  <entityname.scp_railgunerdshell_cheap>Опромінювальний снаряд для рейлгана (дешевий)</entityname.scp_railgunerdshell_cheap>
+  <entitydescription.scp_railgunerdshell_cheap>Громіздкий снаряд, що на частку секунди випромінює колосальну дозу нейтронної радіації. Вона проникає крізь матеріали, заражає місцевість і неминуче вбиває всіх, хто не має серйозного захисту. Справжнє знаряддя тортур. Дешева збірка від талановитого інженера.</entitydescription.scp_railgunerdshell_cheap>
+  <entityname.scp_railgunnukemirvshell_cheap>Ядерний снаряд РГЧ для рейлгана (дешевий)</entityname.scp_railgunnukemirvshell_cheap>
+  <entitydescription.scp_railgunnukemirvshell_cheap>Снаряд для рейлгана з шістьма ядерними боєголовками малої потужності. У польоті вони відокремлюються від корпусу й розлітаються, тож снаряд надзвичайно ефективний проти великих скупчень ворогів і підводних човнів середнього розміру. Дешева збірка від талановитого інженера.</entitydescription.scp_railgunnukemirvshell_cheap>
+</infotexts>

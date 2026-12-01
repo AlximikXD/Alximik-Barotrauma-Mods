@@ -12,4 +12,5 @@
   <Item file="%ModDir%/Content/Items/Weapons/railgunshells.xml" />
   <Afflictions file="%ModDir%/Content/Afflictions.xml"/>
   <Text file="%ModDir%/Content/Texts/English/English.xml" />
+  <Text file="%ModDir%/Content/Texts/Ukrainian/Ukrainian.xml" />
 </contentpackage>
