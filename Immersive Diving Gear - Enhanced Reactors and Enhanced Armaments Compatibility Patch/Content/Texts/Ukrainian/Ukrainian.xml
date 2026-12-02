@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<infotexts language="English" nowhitespace="false" translatedname="English">
+<infotexts language="Ukrainian" nowhitespace="false" translatedname="Українська">
   <!-- W.I.P -->
   <!-- Items -->
   <!-- Bots Diving Helmets -->
@@ -18,7 +18,7 @@
   <entityname.liquidatorsuithelmet>Водолазний шолом (Liquidator)</entityname.liquidatorsuithelmet>
   <!-- W.I.P. -->
   <!-- Afflictions -->
-  
+  <afflictionname.pressure6500>Pressurized (6500m)</afflictionname.pressure6500>
 	<!--Cheap Railgun Shells-->
   <entityname.scp_railgunthermoshell_cheap>Термоядерний снаряд для рейлгана (дешевий)</entityname.scp_railgunthermoshell_cheap>
   <entitydescription.scp_railgunthermoshell_cheap>Важкий снаряд із термоядерним зарядом імплозивного типу, вибухова потужність якого не має рівних. Саме через це користуватися ним майже самогубство, і слава про нього йде препогана. Дешева збірка від талановитого інженера.</entitydescription.scp_railgunthermoshell_cheap>
