@@ -1,0 +1,1286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Ukrainian" nowhitespace="false" translatedname="Українська">
+  <!-- ================================================= ORIGINAL SKELETON ================================================= -->
+  <!-- Sample Client Setting -->
+  <!--
+<MyModName.SampleSettingClient.DisplayName>Sample Client Setting</MyModName.SampleSettingClient.DisplayName>
+<MyModName.SampleSettingClient.DisplayCategory>Sample</MyModName.SampleSettingClient.DisplayCategory>
+<MyModName.SampleSettingClient.Tooltip>Sample tooltip!</MyModName.SampleSettingClient.Tooltip>
+
+-->
+  <!-- Sample Server Setting -->
+  <!--
+<MyModName.SampleSettingServer.DisplayName>Sample Server Setting</MyModName.SampleSettingServer.DisplayName>
+<MyModName.SampleSettingServer.DisplayCategory>Sample</MyModName.SampleSettingServer.DisplayCategory>
+<MyModName.SampleSettingServer.Tooltip>Sample tooltip!</MyModName.SampleSettingServer.Tooltip>
+
+-->
+  <!-- Sample Shared Setting -->
+  <!--
+<MyModName.SampleSettingShared.DisplayName>Sample Shared Setting</MyModName.SampleSettingShared.DisplayName>
+<MyModName.SampleSettingShared.DisplayCategory>Sample</MyModName.SampleSettingShared.DisplayCategory>
+<MyModName.SampleSettingShared.Tooltip>Sample tooltip!</MyModName.SampleSettingShared.Tooltip>-->
+  <!-- ================================================= COLOUR CODING ================================================= -->
+  <!-- Blue: Used for Items. -->
+  <!-- Green: Beneficial; Effect or Affliction. -->
+  <!-- Red: Detrimental; Effect or Affliction. -->
+  <!-- Orange: Surgical Procedures -->
+  <!-- ================================================= AFFLICTIONS ================================================= -->
+  <!-- TEMPLATE -->
+  <!-- <afflictionname.organdamage>AfflictionName</afflictionname.organdamage> -->
+  <!-- <afflictiondescription.organdamage>AfflictionDescription</afflictiondescription.organdamage> -->
+  <!-- <afflictioncauseofdeath.organdamage>CauseOfDeathOther</afflictioncauseofdeath.organdamage> -->
+  <!-- <afflictioncauseofdeathself.organdamage>CauseOfDeathSelf</afflictioncauseofdeathself.organdamage> -->
+  <!-- ================================================= Any Bodypart ================================================= -->
+  <!-- Bandaged -->
+  <afflictionname.bandaged>Перев'язка</afflictionname.bandaged>
+  <afflictiondescription.bandaged>Захищає кінцівку від незначної ‖color:gui.red‖інфекції‖end‖, стабілізує ‖color:gui.red‖вивихи‖end‖ та ‖color:gui.red‖переломи‖end‖ руки й пришвидшує загоєння дрібних відкритих ран. Проте трохи ‖color:gui.red‖сповільнює‖end‖ рух.</afflictiondescription.bandaged>
+  <!-- Dirty Bandage -->
+  <afflictionname.bandageddirty>Брудна перев'язка</afflictionname.bandageddirty>
+  <afflictiondescription.bandageddirty>‖color:gui.blue‖Перев'язка‖end‖ надто забруднилася: її потрібно зняти або замінити, інакше вона сприятиме ‖color:gui.red‖інфекціям‖end‖. Усе ще утримує ‖color:gui.red‖вивихи‖end‖ та ‖color:gui.red‖переломи‖end‖ рук.</afflictiondescription.bandageddirty>
+  <!-- Iced -->
+  <afflictionname.iced>Охолоджено</afflictionname.iced>
+  <afflictiondescription.iced>‖color:gui.blue‖Гіпотермічний пакет‖end‖ на цій кінцівці значно пришвидшує природне загоєння ‖color:gui.red‖тупих травм‖end‖ і з часом лікує ‖color:gui.red‖внутрішню кровотечу‖end‖. Водночас трохи ‖color:gui.red‖сповільнює‖end‖ рух і посилює ‖color:gui.red‖інфекції‖end‖.</afflictiondescription.iced>
+  <!-- Ointmented -->
+  <afflictionname.ointmented>Мазь</afflictionname.ointmented>
+  <afflictiondescription.ointmented>Шар антибіотичного гелю захищає рану й очищає її від мікробів. ‖color:gui.red‖Інфекція‖end‖ тут розвивається вкрай важко.</afflictiondescription.ointmented>
+  <!-- Infected Wound-->
+  <afflictionname.infectedwound>Заражена рана</afflictionname.infectedwound>
+  <!-- Foreign Body -->
+  <afflictionname.foreignbody>Чужорідне тіло</afflictionname.foreignbody>
+  <!-- First-Degree Burn -->
+  <afflictionname.firstdegreeburn>Опік першого ступеня</afflictionname.firstdegreeburn>
+  <afflictiondescription.firstdegreeburn>Ділянка червона й болить при дотику; за сильного ураження може виникнути ‖color:gui.red‖інфекція‖end‖. За потреби опік можна лікувати ‖color:gui.blue‖бинтами‖end‖, ‖color:gui.blue‖антибіотичним клеєм‖end‖ або ‖color:gui.blue‖антибіотичною маззю‖end‖.</afflictiondescription.firstdegreeburn>
+  <!-- Second-Degree Burn-->
+  <afflictionname.seconddegreeburn>Опік другого ступеня</afflictionname.seconddegreeburn>
+  <afflictiondescription.seconddegreeburn>Уражену ділянку вкривають дуже болючі пухирі. Ризик ‖color:gui.red‖інфекції‖end‖ високий, а вона може призвести до небезпечного для життя ‖color:gui.red‖сепсису‖end‖. Опік можна лікувати ‖color:gui.blue‖бинтами‖end‖, ‖color:gui.blue‖антибіотичним клеєм‖end‖ або ‖color:gui.blue‖антибіотичною маззю‖end‖.</afflictiondescription.seconddegreeburn>
+  <!-- Third-Degree Burn-->
+  <afflictionname.thirddegreeburn>Опік третього ступеня</afflictionname.thirddegreeburn>
+  <afflictiondescription.thirddegreeburn>Уражена ділянка шкірясто-тверда й повністю втратила чутливість. ‖color:gui.red‖Інфекція‖end‖ майже неминуча, а ‖color:gui.red‖сепсис‖end‖ розвивається швидко. Найшвидше допоможе ‖color:gui.blue‖антибіотичний клей‖end‖, а під час ‖color:gui.orange‖відкритої / закритої операції‖end‖ шкіру можна повністю замінити за допомогою ‖color:gui.blue‖Plastiseal‖end‖.</afflictiondescription.thirddegreeburn>
+  <!-- ================================================= Blood ================================================= -->
+  <!-- Blood Pressure -->
+  <afflictionname.bloodpressure>Артеріальний тиск</afflictionname.bloodpressure>
+  <!-- Hypoxemia -->
+  <afflictionname.hypoxemia>Гіпоксемія</afflictionname.hypoxemia>
+  <!-- Alkalosis -->
+  <afflictionname.alkalosis>Алкалоз</afflictionname.alkalosis>
+  <!-- Acidosis -->
+  <afflictionname.acidosis>Ацидоз</afflictionname.acidosis>
+  <!-- Sepsis -->
+  <afflictionname.sepsis>Сепсис</afflictionname.sepsis>
+  <!-- Immunity -->
+  <afflictionname.immunity>Імунітет</afflictionname.immunity>
+  <!-- Hemotransfusion Shock -->
+  <afflictionname.hemotransfusionshock>Гемотрансфузійний шок</afflictionname.hemotransfusionshock>
+  <!-- ================================================= Bones ================================================= -->
+  <!-- Bone Damage-->
+  <afflictionname.bonedamage>Пошкодження кістки</afflictionname.bonedamage>
+  <!-- Bone Death -->
+  <afflictionname.bonedeath>Кісткова смерть</afflictionname.bonedeath>
+  <!-- Stimulated Bone Growth -->
+  <afflictionname.stimulatedbonegrowth>Стимульований ріст кісток</afflictionname.stimulatedbonegrowth>
+  <afflictiondescription.stimulatedbonegrowth>Відновлення кісток стимульовано. Щоб вилікувати ‖color:gui.red‖кісткову смерть‖end‖, цей ефект має бути на кожній частині тіла.</afflictiondescription.stimulatedbonegrowth>
+  <!-- Fractured Extremity -->
+  <afflictionname.fracturedextremity>Перелом кінцівки</afflictionname.fracturedextremity>
+  <afflictiondescription.fracturedextremity>Кінцівка зламана й завдає ‖color:gui.red‖болю‖end‖, доки на неї не накладуть ‖color:gui.blue‖гіпсову пов'язку‖end‖ або не зроблять операцію.</afflictiondescription.fracturedextremity>
+  <!-- Dislocation -->
+  <afflictionname.dislocation>Вивих</afflictionname.dislocation>
+  <afflictiondescription.dislocation>Кістка в цій кінцівці зсунулася: це викликає ‖color:gui.red‖біль‖end‖ і ускладнює рух. ‖color:gui.blue‖Перев'язка‖end‖ поверне кінцівці працездатність, а щоб вправити кістку, потрібен ‖color:gui.blue‖гайковий ключ‖end‖.</afflictiondescription.dislocation>
+  <!-- Fractured Ribs -->
+  <afflictionname.fracturedribs>Зламані ребра</afflictionname.fracturedribs>
+  <afflictiondescription.fracturedribs>Одне чи кілька ребер зламані. Якщо не накласти на тулуб ‖color:gui.green‖перев'язку‖end‖, через нестабільність може виникнути ‖color:gui.red‖пневмоторакс‖end‖. Ребра відновлюють ‖color:gui.orange‖остеосинтезом‖end‖.</afflictiondescription.fracturedribs>
+  <!-- Fractured Skull -->
+  <afflictionname.fracturedskull>Перелом черепа</afflictionname.fracturedskull>
+  <afflictiondescription.fracturedskull>Череп зламаний, і через нестабільність ‖color:gui.red‖нейротравма‖end‖ не зменшується сама. Череп відновлюють ‖color:gui.orange‖остеосинтезом‖end‖.</afflictiondescription.fracturedskull>
+  <!-- Fractured Neck -->
+  <afflictionname.fracturedneck>Перелом шиї</afflictionname.fracturedneck>
+  <afflictiondescription.fracturedneck>Шия зламана, і якщо не накласти ‖color:gui.green‖перев'язку‖end‖, нестабільність призведе до ‖color:gui.red‖травми хребта‖end‖. Шию відновлюють ‖color:gui.orange‖остеосинтезом‖end‖.</afflictiondescription.fracturedneck>
+  <!-- ================================================= Brain ================================================= -->
+  <!-- Stroke -->
+  <afflictionname.stroke>Інсульт</afflictionname.stroke>
+  <!-- Seizure -->
+  <afflictionname.seizure>Приступ</afflictionname.seizure>
+  <afflictiondescription.seizure>Пацієнта б'є судомний напад на все тіло. Зазвичай причина — тяжкий ‖color:gui.red‖ацидоз‖end‖, ‖color:gui.red‖алкалоз‖end‖, ‖color:gui.red‖інсульт‖end‖, ‖color:gui.red‖передозування опіатів‖end‖ або ‖color:gui.red‖променева хвороба‖end‖.</afflictiondescription.seizure>
+  <!-- Coma -->
+  <afflictionname.coma>Кома</afflictionname.coma>
+  <!-- Neurotrauma -->
+  <afflictionname.neurotrauma>Нейротравма</afflictionname.neurotrauma>
+  <afflictioncauseofdeath.neurotrauma>Смерть від нейротравми</afflictioncauseofdeath.neurotrauma>
+  <afflictioncauseofdeathself.neurotrauma>Ви померли від нейротравми.</afflictioncauseofdeathself.neurotrauma>
+  <!-- Brain Removed -->
+  <afflictionname.brainremoved>Мозок видалено</afflictionname.brainremoved>
+  <afflictiondescription.brainremoved>Мозок хірургічно видалений</afflictiondescription.brainremoved>
+  <afflictioncauseofdeath.brainremoved>Помер через відсутність мозку</afflictioncauseofdeath.brainremoved>
+  <afflictioncauseofdeathself.brainremoved>Ваш мозок вилучили.</afflictioncauseofdeathself.brainremoved>
+  <!-- Brain Swap -->
+  <afflictionname.brainswap>Заміна мозку</afflictionname.brainswap>
+  <afflictiondescription.brainswap>Старий мозок хірургічно підготовлено до пересадки нового.</afflictiondescription.brainswap>
+  <afflictioncauseofdeath.brainswap>Помер через відсутність мозку</afflictioncauseofdeath.brainswap>
+  <afflictioncauseofdeathself.brainswap>Вас вбила заміна мозку: старий уже вилучили, а новий не встигли пересадити.</afflictioncauseofdeathself.brainswap>
+  <!-- ================================================= Extremities ================================================= -->
+  <!-- Plaster Cast -->
+  <afflictionname.plastercast>Гіпсова пов'язка</afflictionname.plastercast>
+  <afflictiondescription.plastercast>Поволі лікує ‖color:gui.red‖переломи‖end‖ кінцівок, але ‖color:gui.red‖сповільнює‖end‖ рух. Знімається ‖color:gui.blue‖парамедичними ножицями‖end‖.</afflictiondescription.plastercast>
+  <!-- Tourniqueted -->
+  <afflictionname.tourniqueted>Накладено турнікет</afflictionname.tourniqueted>
+  <afflictiondescription.tourniqueted>‖color:gui.red‖Кровотечу‖end‖ з артерії зупинено, але кровообіг у кінцівці різко зменшився: якщо вчасно не зняти турнікет, виникне ‖color:gui.red‖гангрена‖end‖.</afflictiondescription.tourniqueted>
+  <!-- Arterial Bleeding -->
+  <afflictionname.arterialcut>Артеріальна кровотеча</afflictionname.arterialcut>
+  <afflictiondescription.arterialcut>Пошкоджена артерія спричиняє сильну ‖color:gui.red‖крововтрату‖end‖. Якнайшвидше накладіть ‖color:gui.blue‖турнікет‖end‖!</afflictiondescription.arterialcut>
+  <!-- Gangrene -->
+  <afflictionname.gangrene>Гангрена</afflictionname.gangrene>
+  <afflictiondescription.gangrene>Кінцівка висохла й почорніла. Якщо рівень перевищує 15%, її вже не врятувати: ‖color:gui.red‖потрібна‖end‖ ‖color:gui.orange‖ампутація‖end‖.</afflictiondescription.gangrene>
+  <!-- ================================================= Functionality ================================================= -->
+  <!-- Luabotomy -->
+  <afflictionname.luabotomy>Без Lua</afflictionname.luabotomy>
+  <afflictiondescription.luabotomy>Lua не працює. Це означає, що нейротравма та інші модифікації, що використовують Lua, не будуть функціонувати. Для інструкцій з установки ознайомтеся зі сторінкою в майстерні для Lua for Barotrauma.</afflictiondescription.luabotomy>
+  <!-- Mod Conflict -->
+  <afflictionname.modconflict>Конфлікт мода</afflictionname.modconflict>
+  <afflictiondescription.modconflict>Виник конфлікт модів. Інший мод замінює деякі з тих самих елементів, що й Neurotrauma. Деякі речі можуть працювати неправильно. Будь ласка, змініть порядок завантаження.</afflictiondescription.modconflict>
+  <!-- Traumatic Shock Immunity -->
+  <afflictionname.tshocktimeout>Імунітет до травматичного шоку</afflictionname.tshocktimeout>
+  <afflictiondescription.tshocktimeout>Пацієнта залишили без нагляду, тож якийсь час він не усвідомлюватиме, що його розрізали.</afflictiondescription.tshocktimeout>
+  <!-- ================================================= Head ================================================= -->
+  <!-- Spinal Cord Injury -->
+  <afflictionname.spinalcordinjury>Травма хребта</afflictionname.spinalcordinjury>
+  <afflictiondescription.spinalcordinjury>Хребет пошкоджено через ‖color:gui.red‖перелом шиї‖end‖: це спричиняє ‖color:gui.red‖параліч усього тіла‖end‖ та ‖color:gui.green‖анальгезію‖end‖, але не ‖color:gui.red‖втрату свідомості‖end‖. Усунути це можна лише хірургічно за допомогою ‖color:gui.blue‖імплантів хребетного стовпа‖end‖.</afflictiondescription.spinalcordinjury>
+  <afflictioncauseofdeath.spinalcordinjury>Помирає від паралічу</afflictioncauseofdeath.spinalcordinjury>
+  <afflictioncauseofdeathself.spinalcordinjury>Ви померли від паралічу.</afflictioncauseofdeathself.spinalcordinjury>
+  <!-- Carotid Artery Bleeding -->
+  <afflictionname.carotidarterialcut>Кровотеча із сонної артерії</afflictionname.carotidarterialcut>
+  <afflictiondescription.carotidarterialcut>Пошкоджена артерія спричиняє сильну ‖color:gui.red‖крововтрату‖end‖. Турнікет на сонну артерію не накласти, тож її потрібно лікувати хірургічно!</afflictiondescription.carotidarterialcut>
+  <!-- ================================================= Heart ================================================= -->
+  <!-- Increased Heartrate -->
+  <afflictionname.increasedheartrate>Тахікардія</afflictionname.increasedheartrate>
+  <afflictiondescription.increasedheartrate>Серце пацієнта б'ється аномально швидко. Якщо ефект наростає, розвивається потенційно смертельна ‖color:gui.red‖аритмія‖end‖, найчастіше через ‖color:gui.red‖гіпотонію‖end‖ або ‖color:gui.red‖гіпоксемію‖end‖.</afflictiondescription.increasedheartrate>
+  <!-- Irregular heartbeat -->
+  <afflictionname.fibrillation>Аритмія</afflictionname.fibrillation>
+  <afflictiondescription.fibrillation>Серце б'ється неправильно: можливо, розвивається потенційно смертельна ‖color:gui.red‖аритмія‖end‖, найчастіше через ‖color:gui.red‖гіпотонію‖end‖ або ‖color:gui.red‖гіпоксемію‖end‖. </afflictiondescription.fibrillation>
+  <!-- Increased Heartrate -->
+  <afflictionname.cardiacarrest>Зупинка серця</afflictionname.cardiacarrest>
+  <afflictiondescription.cardiacarrest>Серце пацієнта не б'ється. Не дає ‖color:gui.red‖артеріальному тиску‖end‖ нормалізуватися, а без лікування призводить до ‖color:gui.red‖коми‖end‖. Це кінцевий наслідок ‖color:gui.red‖аритмії‖end‖, а ще її може спричинити ‖color:gui.red‖гіпоксемія‖end‖. Серце потрібно запустити ‖color:gui.blue‖дефібрилятором‖end‖, ‖color:gui.blue‖адреналіном‖end‖ або ‖color:gui.blue‖автопульсом‖end‖.</afflictiondescription.cardiacarrest>
+  <!-- Cardiac tamponade -->
+  <afflictionname.tamponade>Тампонада серця</afflictionname.tamponade>
+  <!-- Heart attack -->
+  <afflictionname.heartattack>Серцевий напад</afflictionname.heartattack>
+  <!-- Heart damage -->
+  <afflictionname.heartdamage>Пошкодження серця</afflictionname.heartdamage>
+  <!-- Heart failure -->
+  <afflictionname.heartfailure>Серцева недостатність</afflictionname.heartfailure>
+  <!-- Heart Removed -->
+  <afflictionname.heartremoved>Серце видалено</afflictionname.heartremoved>
+  <afflictiondescription.heartremoved>Серце хірургічно видалене.</afflictiondescription.heartremoved>
+  <afflictioncauseofdeath.heartremoved>Помер через відсутність серця</afflictioncauseofdeath.heartremoved>
+  <afflictioncauseofdeathself.heartremoved>Ваше серце вилучили.</afflictioncauseofdeathself.heartremoved>
+  <!-- Heart Swap -->
+  <afflictionname.heartswap>Заміна серця</afflictionname.heartswap>
+  <afflictiondescription.heartswap>Старе серце хірургічно підготовлено до пересадки нового.</afflictiondescription.heartswap>
+  <afflictioncauseofdeath.heartswap>Помер через відсутність серця</afflictioncauseofdeath.heartswap>
+  <afflictioncauseofdeathself.heartswap>Вас вбила заміна серця: старе вже вилучили, а нове не встигли пересадити.</afflictioncauseofdeathself.heartswap>
+  <!-- ================================================= Item Derived ================================================= -->
+  <!-- Skin Ointment -->
+  <afflictionname.skinointmented>Регенеративна мазь</afflictionname.skinointmented>
+  <afflictiondescription.skinointmented>Шар регенеративного гелю пришвидшує загоєння опіків і тупих травм.</afflictiondescription.skinointmented>
+  <!-- Needle -->
+  <afflictionname.needlec>Голка</afflictionname.needlec>
+  <afflictiondescription.needlec>Голка з повітряним клапаном у грудях не дає ‖color:gui.red‖пневмотораксу‖end‖ погіршуватися. Проте якщо встромити голку здоровому пацієнтові, вона спричинить ‖color:gui.red‖пневмоторакс‖end‖, і тоді для лікування потрібен ‖color:gui.blue‖дренаж‖end‖ під час ‖color:gui.orange‖відкритої / закритої операції‖end‖.</afflictiondescription.needlec>
+  <!-- Analgesia -->
+  <afflictionname.analgesia>Анальгезія</afflictionname.analgesia>
+  <afflictiondescription.analgesia>Нечутливість до болю притлумлює деякі симптоми й робить можливою операцію. На високих рівнях збільшує ‖color:gui.green‖опірність шкоді та оглушенню‖end‖, а також стабілізує приціл.</afflictiondescription.analgesia>
+  <!-- Anesthesia -->
+  <afflictionname.anesthesia>Анестезія</afflictionname.anesthesia>
+  <afflictiondescription.anesthesia>Контрольована ‖color:gui.red‖втрата свідомості‖end‖, імовірно від препарату. Операції на такому пацієнті безпечні.</afflictiondescription.anesthesia>
+  <!-- Adrenaline -->
+  <afflictionname.afadrenaline>Адреналін</afflictionname.afadrenaline>
+  <!-- Anti-clot -->
+  <afflictionname.afstreptokinase>Розрідження тромбів</afflictionname.afstreptokinase>
+  <!-- Thiamine -->
+  <afflictionname.afthiamine>Тіамін</afflictionname.afthiamine>
+  <!-- Blood pressure reducers -->
+  <afflictionname.afpressuredrug>Препарати для зниження артеріального тиску</afflictionname.afpressuredrug>
+  <!-- Saline -->
+  <afflictionname.afsaline>Фізрозчин</afflictionname.afsaline>
+  <!-- Ringer's solution -->
+  <afflictionname.afringerssolution>Розчин Рінгера</afflictionname.afringerssolution>
+  <!-- Mannitol -->
+  <afflictionname.afmannitol>Манітол</afflictionname.afmannitol>
+  <!-- Antibiotics -->
+  <afflictionname.afantibiotics>Антибіотики</afflictionname.afantibiotics>
+  <!-- Anaesthetics -->
+  <afflictionname.afanaesthetic>Анестетики</afflictionname.afanaesthetic>
+  <!-- Opioids -->
+  <afflictionname.afopioid>Опіоїди</afflictionname.afopioid>
+  <!-- Immunosuppressants -->
+  <afflictionname.afimmunosuppressant>Імунодепресанти</afflictionname.afimmunosuppressant>
+  <!-- Laying down on a Surgery Table -->
+  <afflictionname.laytable>Лежачи</afflictionname.laytable>
+  <afflictiondescription.laytable>Додаткові ефекти поступово відновлюються під час спокою.</afflictiondescription.laytable>
+  <!-- ================================================= Kidneys ================================================= -->
+  <!-- Kidney Damage -->
+  <afflictionname.kidneydamage>Пошкодження нирок</afflictionname.kidneydamage>
+  <!-- Kidneys Removed -->
+  <afflictionname.kidneyremoved>Нирки видалено</afflictionname.kidneyremoved>
+  <afflictiondescription.kidneyremoved>Нирки хірургічно видалені.</afflictiondescription.kidneyremoved>
+  <!-- Replacing Kidneys -->
+  <afflictionname.kidneyswap>Заміна нирок</afflictionname.kidneyswap>
+  <afflictiondescription.kidneyswap>Старі нирки хірургічно підготовлено до пересадки нових.</afflictiondescription.kidneyswap>
+  <!-- ================================================= Liver ================================================= -->
+  <!-- Liver Damage -->
+  <afflictionname.liverdamage>Пошкодження печінки</afflictionname.liverdamage>
+  <!-- Liver Removed -->
+  <afflictionname.liverremoved>Печінка видалена</afflictionname.liverremoved>
+  <afflictiondescription.liverremoved>Печінка хірургічно видалена.</afflictiondescription.liverremoved>
+  <!-- Replacing Liver -->
+  <afflictionname.liverswap>Заміна печінки</afflictionname.liverswap>
+  <afflictiondescription.liverswap>Стару печінку хірургічно підготовлено до пересадки нової.</afflictiondescription.liverswap>
+  <!-- ================================================= Lungs ================================================= -->
+  <!-- Respiratory Arrest -->
+  <afflictionname.respiratoryarrest>Зупинка дихання</afflictionname.respiratoryarrest>
+  <afflictiondescription.respiratoryarrest>Пацієнт не дихає. Це смертельний стан: кров перестає насичуватися киснем. Зазвичай причина — ‖color:gui.red‖гіпоксемія‖end‖, ‖color:gui.red‖нейротравма‖end‖ або ‖color:gui.red‖передозування опіатів‖end‖. ‖color:gui.green‖Штучна вентиляція‖end‖ з ‖color:gui.blue‖операційного столу‖end‖ нейтралізує негативні наслідки.</afflictiondescription.respiratoryarrest>
+  <!-- Hyperventilation -->
+  <afflictionname.hyperventilation>Гіпервентиляція</afflictionname.hyperventilation>
+  <afflictiondescription.hyperventilation>Дихання пацієнта тривожно прискорене. Поступово наростає нелетальний ‖color:gui.red‖алкалоз‖end‖. Зазвичай причина — ‖color:gui.red‖гіпотонія‖end‖, ‖color:gui.red‖гіпоксемія‖end‖ або ‖color:gui.red‖пневмоторакс‖end‖.</afflictiondescription.hyperventilation>
+  <!-- Hypoventilation -->
+  <afflictionname.hypoventilation>Гіповентиляція</afflictionname.hypoventilation>
+  <afflictiondescription.hypoventilation>Дихання пацієнта тривожно уповільнене. Поступово наростає потенційно смертельний ‖color:gui.red‖ацидоз‖end‖, якому можна запобігти ‖color:gui.green‖штучною вентиляцією‖end‖ з ‖color:gui.blue‖операційного столу‖end‖. Зазвичай причина — ‖color:gui.green‖анальгезія‖end‖. Тяжкий ‖color:gui.red‖ацидоз‖end‖ спричиняє ‖color:gui.red‖аритмію‖end‖.</afflictiondescription.hypoventilation>
+  <!-- Shortness of Breath -->
+  <afflictionname.shortnessofbreath>Задишка</afflictionname.shortnessofbreath>
+  <afflictiondescription.shortnessofbreath>Дихання пацієнта утруднене й поверхневе; зазвичай причина — ‖color:gui.red‖тампонада серця‖end‖, ‖color:gui.red‖пневмоторакс‖end‖ або ‖color:gui.red‖гіпоксемія‖end‖.</afflictiondescription.shortnessofbreath>
+  <!-- Pneumothorax -->
+  <afflictionname.pneumothorax>Пневмоторакс</afflictionname.pneumothorax>
+  <!-- Lung Damage -->
+  <afflictionname.lungdamage>Пошкодження легень</afflictionname.lungdamage>
+  <!-- Lungs Removed -->
+  <afflictionname.lungremoved>Легені видалено</afflictionname.lungremoved>
+  <afflictiondescription.lungremoved>Легені хірургічно видалені.</afflictiondescription.lungremoved>
+  <afflictioncauseofdeath.lungswap>Помер через відсутність легенів</afflictioncauseofdeath.lungswap>
+  <afflictioncauseofdeathself.lungswap>Ваші легені вилучили.</afflictioncauseofdeathself.lungswap>
+  <!-- Lungs Swap-->
+  <afflictionname.lungswap>Заміна легенів</afflictionname.lungswap>
+  <afflictiondescription.lungswap>Старі легені хірургічно підготовлено до пересадки нових.</afflictiondescription.lungswap>
+  <afflictioncauseofdeath.lungswap>Помер через відсутність легенів</afflictioncauseofdeath.lungswap>
+  <afflictioncauseofdeathself.lungswap>Ваші легені вилучили.</afflictioncauseofdeathself.lungswap>
+  <!-- ================================================= Surgical ================================================= -->
+  <!-- Surgery Incision -->
+  <afflictionname.surgeryincision>Хірургічний надріз</afflictionname.surgeryincision>
+  <afflictiondescription.surgeryincision>‖color:gui.blue‖Скальпелем‖end‖ зроблено надріз.</afflictiondescription.surgeryincision>
+  <!-- Clamped Bleeding -->
+  <afflictionname.clampedbleeding>Затиснута кровотеча</afflictionname.clampedbleeding>
+  <afflictiondescription.clampedbleeding>Кровотечу від надрізу зупинено ‖color:gui.blue‖затискачем‖end‖.</afflictiondescription.clampedbleeding>
+  <!-- Retracted Skin-->
+  <afflictionname.retractedskin>Розширена шкіра</afflictionname.retractedskin>
+  <afflictiondescription.retractedskin>Шкіру утримують розведеною ‖color:gui.blue‖ранорозширювачами‖end‖.</afflictiondescription.retractedskin>
+  <!-- Drilled Bones -->
+  <afflictionname.drilledbones>Просвердлені кістки</afflictionname.drilledbones>
+  <afflictiondescription.drilledbones>Кістки підготовлено до ортопедичних процедур ‖color:gui.blue‖хірургічною дриллю‖end‖.</afflictiondescription.drilledbones>
+  <!-- Stitched Incision -->
+  <afflictionname.suturedi>Зашитий надріз</afflictionname.suturedi>
+  <afflictiondescription.suturedi>Надріз зашито ‖color:gui.blue‖хірургічними швами‖end‖.</afflictiondescription.suturedi>
+  <!-- Bones Sawed-->
+  <afflictionname.sawedbones>Кістка розпиляна</afflictionname.sawedbones>
+  <afflictiondescription.sawedbones>Кістку відділено ‖color:gui.blue‖хірургічною пилкою‖end‖.</afflictiondescription.sawedbones>
+  <!-- Ballooned Aorta -->
+  <afflictionname.balloonedaorta>Закупорена балоном аорта</afflictionname.balloonedaorta>
+  <afflictiondescription.balloonedaorta>Аорта припинила кровити, немає кровотоку до кінцівок і органів.</afflictiondescription.balloonedaorta>
+  <!-- Stitched Wound -->
+  <afflictionname.suturedw>Зашита рана</afflictionname.suturedw>
+  <afflictiondescription.suturedw>Рани зашито ‖color:gui.blue‖хірургічними швами‖end‖.</afflictiondescription.suturedw>
+  <!-- Traumatic Shock -->
+  <afflictionname.traumaticshock>Травматичний шок</afflictionname.traumaticshock>
+  <afflictiondescription.traumaticshock>Зазвичай виникає за небезпечних умов операції та спричиняє потенційно смертельну ‖color:gui.red‖гіпотонію‖end‖. Для безпечної операції пацієнт має бути під дією ‖color:gui.green‖анальгезії‖end‖ біля будь-якого ‖color:gui.blue‖ліжка‖end‖ або ‖color:gui.red‖без свідомості‖end‖.</afflictiondescription.traumaticshock>
+  <!-- Cavity Cleaning -->
+  <afflictionname.caviclean>Очищення порожнини</afflictionname.caviclean>
+  <afflictiondescription.caviclean>Черевну порожнину промивають фізрозчином під тиском, очищаючи її від інфекції.</afflictiondescription.caviclean>
+  <!-- ================================================= Symptoms ================================================= -->
+  <!-- Cough -->
+  <afflictionname.cough>Кашель</afflictionname.cough>
+  <afflictiondescription.cough>Пацієнт періодично кашляє. Зазвичай причина — ‖color:gui.red‖тампонада серця‖end‖, ‖color:gui.red‖пошкодження легень‖end‖ або ‖color:gui.red‖серця‖end‖.</afflictiondescription.cough>
+  <!-- Pale Skin -->
+  <afflictionname.paleskin>Бліда шкіра</afflictionname.paleskin>
+  <afflictiondescription.paleskin>Шкіра пацієнта бліда. Зазвичай причина — ‖color:gui.red‖гіпоксемія‖end‖ або ‖color:gui.red‖крововтрата‖end‖.</afflictiondescription.paleskin>
+  <!-- Lightheadedness -->
+  <afflictionname.lightheadedness>Запаморочення</afflictionname.lightheadedness>
+  <afflictiondescription.lightheadedness>Пацієнт відчуває запаморочення. Зазвичай причина — ‖color:gui.red‖гіпотонія‖end‖.</afflictiondescription.lightheadedness>
+  <!-- Blurred Vision -->
+  <afflictionname.blurredvision>Затьмарений зір</afflictionname.blurredvision>
+  <afflictiondescription.blurredvision>Зір пацієнта розмитий. Зазвичай причина — ‖color:gui.red‖гіпотонія‖end‖ або ‖color:gui.red‖струс мозку‖end‖.</afflictiondescription.blurredvision>
+  <!-- Confusion -->
+  <afflictionname.confusion>Плутанина</afflictionname.confusion>
+  <afflictiondescription.confusion>Пацієнт дезорієнтований і розгублений. Зазвичай причина — ‖color:gui.red‖гіпоксемія‖end‖, ‖color:gui.red‖ацидоз‖end‖ або ‖color:gui.red‖струс мозку‖end‖.</afflictiondescription.confusion>
+  <!-- Headache -->
+  <afflictionname.headache>Головний біль</afflictionname.headache>
+  <afflictiondescription.headache>Пацієнта мучить головний біль. Зазвичай причина — ‖color:gui.red‖гіпоксемія‖end‖, ‖color:gui.red‖перелом черепа‖end‖, ‖color:gui.red‖ацидоз‖end‖, ‖color:gui.red‖струс мозку‖end‖ або ‖color:gui.red‖інсульт‖end‖.</afflictiondescription.headache>
+  <!-- Leg Swelling -->
+  <afflictionname.legswelling>Набряк ніг</afflictionname.legswelling>
+  <afflictiondescription.legswelling>Ноги пацієнта набряклі. Зазвичай причина — ‖color:gui.red‖пошкодження печінки‖end‖, ‖color:gui.red‖нирок‖end‖ або тяжке ‖color:gui.red‖пошкодження серця‖end‖.</afflictiondescription.legswelling>
+  <!-- Weakness -->
+  <afflictionname.weakness>Слабкість</afflictionname.weakness>
+  <afflictiondescription.weakness>Пацієнт відчуває слабкість у кінцівках. Зазвичай причина — ‖color:gui.red‖тампонада серця‖end‖, ‖color:gui.red‖крововтрата‖end‖ або ‖color:gui.red‖ацидоз‖end‖.</afflictiondescription.weakness>
+  <!-- Wheezing -->
+  <afflictionname.wheezing>Свистячий хрип</afflictionname.wheezing>
+  <afflictiondescription.wheezing>Пацієнт дихає зі свистом. Зазвичай причина — ‖color:gui.red‖гемотрансфузійний шок‖end‖.</afflictiondescription.wheezing>
+  <!-- Vomiting -->
+  <afflictionname.vomiting>Блювання</afflictionname.vomiting>
+  <afflictiondescription.vomiting>Пацієнта періодично рве. Зазвичай причина — ‖color:gui.red‖пошкодження нирок‖end‖, алкоголь або ‖color:gui.red‖гемотрансфузійний шок‖end‖. Блювання спричиняє ‖color:gui.red‖алкалоз‖end‖.</afflictiondescription.vomiting>
+  <afflictioncauseofdeath.vomiting>Захлинувся блювотою</afflictioncauseofdeath.vomiting>
+  <afflictioncauseofdeathself.vomiting>Ви захлинулися власною блювотою.</afflictioncauseofdeathself.vomiting>
+  <!-- Vomiting Blood -->
+  <afflictionname.vomitingblood>Блювання кров'ю</afflictionname.vomitingblood>
+  <afflictiondescription.vomitingblood>Пацієнта періодично рве кров'ю. Зазвичай причина — тяжка ‖color:gui.red‖внутрішня кровотеча‖end‖ або ‖color:gui.red‖пошкодження печінки‖end‖.</afflictiondescription.vomitingblood>
+  <!-- Fever -->
+  <afflictionname.fever>Лихоманка</afflictionname.fever>
+  <afflictiondescription.fever>Температура тіла пацієнта підвищена. Зазвичай причина — ‖color:gui.red‖сепсис‖end‖ або ‖color:gui.red‖інфікована черевна порожнина‖end‖.</afflictiondescription.fever>
+  <!-- Abdominal Discomfort -->
+  <afflictionname.abdominaldiscomfort>Дискомфорт у животі</afflictionname.abdominaldiscomfort>
+  <afflictiondescription.abdominaldiscomfort>Пацієнт відчуває дискомфорт у животі. Зазвичай причина — ‖color:gui.red‖пошкодження печінки‖end‖.</afflictiondescription.abdominaldiscomfort>
+  <!-- Bloating -->
+  <afflictionname.bloating>Набряк живота</afflictionname.bloating>
+  <afflictiondescription.bloating>Живіт пацієнта роздутий. Зазвичай причина — ‖color:gui.red‖пошкодження печінки‖end‖.</afflictiondescription.bloating>
+  <!-- Jaundice -->
+  <afflictionname.jaundice>Жовтяниця</afflictionname.jaundice>
+  <afflictiondescription.jaundice>Шкіра пацієнта набула хворобливого жовтого відтінку. Зазвичай причина — тяжке ‖color:gui.red‖пошкодження печінки‖end‖.</afflictiondescription.jaundice>
+  <!-- Sweating -->
+  <afflictionname.sweating>Потовиділення</afflictionname.sweating>
+  <afflictiondescription.sweating>Пацієнт рясно пітніє. Зазвичай причина — ‖color:gui.red‖серцевий напад‖end‖ або ‖color:gui.red‖наркотична ломка‖end‖.</afflictiondescription.sweating>
+  <!-- Palpitations -->
+  <afflictionname.palpitations>Серцебиття</afflictionname.palpitations>
+  <afflictiondescription.palpitations>Пацієнт відчуває сильне серцебиття. Зазвичай причина — ‖color:gui.red‖алкалоз‖end‖.</afflictiondescription.palpitations>
+  <!-- Unconsciousness -->
+  <afflictionname.unconsciousness>Без свідомості</afflictionname.unconsciousness>
+  <afflictiondescription.unconsciousness>Пацієнт без свідомості. Зазвичай причина — тяжка фізична травма, ‖color:gui.red‖гіпоксемія‖end‖, ‖color:gui.red‖нейротравма‖end‖, ‖color:gui.red‖розрив аорти‖end‖ або ‖color:gui.red‖передозування опіатів‖end‖.</afflictiondescription.unconsciousness>
+  <!-- Inflammation -->
+  <afflictionname.inflammation>Запалення</afflictionname.inflammation>
+  <afflictiondescription.inflammation>Ділянка червона, набрякла й гаряча. Зазвичай причина — ‖color:gui.red‖інфекція‖end‖ або ‖color:gui.red‖чужорідні тіла‖end‖.</afflictiondescription.inflammation>
+  <!-- Spasms -->
+  <afflictionname.spasm>Спазм</afflictionname.spasm>
+  <afflictiondescription.spasm>Пацієнт не контролює хаотичні рухи кінцівки. Зазвичай причина — тяжкий ‖color:gui.red‖ацидоз‖end‖, ‖color:gui.red‖алкалоз‖end‖, ‖color:gui.red‖інсульт‖end‖, ‖color:gui.red‖передозування опіатів‖end‖ або ‖color:gui.red‖променева хвороба‖end‖.</afflictiondescription.spasm>
+  <!-- Craving -->
+  <afflictionname.craving>Ломка</afflictionname.craving>
+  <afflictiondescription.craving>Тяга до наркотиків, спричинена ‖color:gui.red‖ломкою‖end‖.</afflictiondescription.craving>
+  <!-- Nausea -->
+  <afflictionname.nausea_nt>Нудота</afflictionname.nausea_nt>
+  <afflictiondescription.nausea_nt>Шкіра липка, пацієнта нудить. Зазвичай причина — ‖color:gui.red‖пошкодження нирок‖end‖, ‖color:gui.red‖струс мозку‖end‖, ‖color:gui.red‖наркотична ломка‖end‖ або ‖color:gui.red‖гемотрансфузійний шок‖end‖. Блювання спричиняє ‖color:gui.red‖алкалоз‖end‖.</afflictiondescription.nausea_nt>
+  <!-- On Fire -->
+  <afflictionname.onfire>Горить!</afflictionname.onfire>
+  <afflictiondescription.onfire>Пацієнт горить живцем! Швидше беріть вогнегасник!</afflictiondescription.onfire>
+  <!-- Chest Pain -->
+  <afflictionname.chestpain>Біль у грудях</afflictionname.chestpain>
+  <afflictiondescription.chestpain>Пацієнт скаржиться на гострий, пронизливий біль у грудях. Зазвичай причина — ‖color:gui.red‖гемотрансфузійний шок‖end‖ або ‖color:gui.red‖зламані ребра‖end‖.</afflictiondescription.chestpain>
+  <!-- Abdominal Pain -->
+  <afflictionname.abdominalpain>Біль у животі</afflictionname.abdominalpain>
+  <afflictiondescription.abdominalpain>Пацієнт скаржиться на постійний біль у животі. Зазвичай причина — ‖color:gui.red‖гемотрансфузійний шок‖end‖.</afflictiondescription.abdominalpain>
+  <!-- Vomiting -->
+  <afflictionname.intensepain>Сильний біль</afflictionname.intensepain>
+  <afflictiondescription.intensepain>Пацієнт відчуває сильний біль в ураженій ділянці. Зазвичай причина — ‖color:gui.red‖вивихи‖end‖ або ‖color:gui.red‖переломи‖end‖.</afflictiondescription.intensepain>
+  <!-- ================================================= Torso ================================================= -->
+  <!-- Internal Bleeding -->
+  <afflictionname.internalbleeding>Внутрішня кровотеча</afflictionname.internalbleeding>
+  <!-- Aortic Rupture -->
+  <afflictionname.aorticrupture>Розрив аорти</afflictionname.aorticrupture>
+  <!-- Infected Stomach Cavity -->
+  <afflictionname.infectedcavity>Інфікована черевна порожнина</afflictionname.infectedcavity>
+  <!-- ================================================= Invisible Afflictions ================================================= -->
+  <afflictionname.safesurgery>Безпечна операція</afflictionname.safesurgery>
+  <afflictionname.artificialventilation>Штучна вентиляція</afflictionname.artificialventilation>
+  <!-- ================================================= ITEMS ================================================= -->
+  <!-- ================================================= Blood Stuff ================================================= -->
+  <!-- Hematology Analyzer -->
+  <entityname.bloodanalyzer>Гематологічний аналізатор</entityname.bloodanalyzer>
+  <entitydescription.bloodanalyzer>Пристрій, що показує групу крові та імунітет пацієнта. Також виявляє ‖color:gui.red‖крововтрату‖end‖, ‖color:gui.red‖сепсис‖end‖, ‖color:gui.red‖ацидоз‖end‖, ‖color:gui.red‖алкалоз‖end‖ і наявність препаратів у крові. Якщо вставити ‖color:gui.blue‖порожню карту донора‖end‖, на ній буде надруковано групу крові пацієнта. Якщо вставити ‖color:gui.blue‖контейнер із кров'ю‖end‖, буде показано наявні в ній ‖color:gui.red‖сепсис‖end‖, ‖color:gui.red‖ацидоз‖end‖ або ‖color:gui.red‖алкалоз‖end‖. Для друку карт донора аналізатору потрібна трохи ‖color:gui.red‖крові‖end‖.</entitydescription.bloodanalyzer>
+  <!-- Blank Donor Card -->
+  <entityname.bloodcollector>Порожня карта донора</entityname.bloodcollector>
+  <entitydescription.bloodcollector>Порожня карта донора, на якій ‖color:gui.blue‖гематологічний аналізатор‖end‖ друкує групу крові пацієнта.</entitydescription.bloodcollector>
+  <!-- Empty Blood Pack -->
+  <entityname.emptybloodpack>Порожній контейнер для крові</entityname.emptybloodpack>
+  <entitydescription.emptybloodpack>Порожній контейнер для забору крові. Взята кров зберігає трохи ‖color:gui.red‖ацидозу‖end‖, ‖color:gui.red‖алкалозу‖end‖ або ‖color:gui.red‖сепсису‖end‖ донора, якщо вони були. Взяти один контейнер крові в здорового пацієнта безпечно. У разі невдачі буде взято ‖color:gui.red‖потенційно смертельну‖end‖ кількість крові.</entitydescription.emptybloodpack>
+  <!-- Blood Pack O+ -->
+  <entityname.bloodpacko_positive>Контейнер із кров’ю O+</entityname.bloodpacko_positive>
+  <entitydescription.bloodpacko_positive>Можна переливати: O+, A+, B+, AB+</entitydescription.bloodpacko_positive>
+  <!-- Blood Pack O- -->
+  <entityname.antibloodloss2>Контейнер із кров’ю O-</entityname.antibloodloss2>
+  <entitydescription.antibloodloss2>Контейнер із кров’ю, що підходить будь-якому пацієнту.</entitydescription.antibloodloss2>
+  <!-- Blood Pack A+ -->
+  <entityname.bloodpacka_positive>Контейнер із кров’ю A+</entityname.bloodpacka_positive>
+  <entitydescription.bloodpacka_positive>Можна переливати: A+, AB+</entitydescription.bloodpacka_positive>
+  <!-- Blood Pack A- -->
+  <entityname.bloodpacka_negative>Контейнер із кров’ю A-</entityname.bloodpacka_negative>
+  <entitydescription.bloodpacka_negative>Можна переливати: A-, A+, AB-, AB+</entitydescription.bloodpacka_negative>
+  <!-- Blood Pack B+ -->
+  <entityname.bloodpackb_positive>Контейнер із кров’ю B+</entityname.bloodpackb_positive>
+  <entitydescription.bloodpackb_positive>Можна переливати: B+, AB+</entitydescription.bloodpackb_positive>
+  <!-- Blood Pack B- -->
+  <entityname.bloodpackb_negative>Контейнер із кров’ю B-</entityname.bloodpackb_negative>
+  <entitydescription.bloodpackb_negative>Можна переливати: B-, B+, AB-, AB+</entitydescription.bloodpackb_negative>
+  <!-- Blood Pack AB+ -->
+  <entityname.bloodpackab_positive>Контейнер із кров’ю AB+</entityname.bloodpackab_positive>
+  <entitydescription.bloodpackab_positive>Можна переливати: AB+</entitydescription.bloodpackab_positive>
+  <!-- Blood Pack AB- -->
+  <entityname.bloodpackab_negative>Контейнер із кров’ю AB-</entityname.bloodpackab_negative>
+  <entitydescription.bloodpackab_negative>Можна переливати: AB-, AB+</entitydescription.bloodpackab_negative>
+  <!-- Donor card O- -->
+  <entityname.o_negativecard>Картка донора O-</entityname.o_negativecard>
+  <entitydescription.o_negativecard>Може отримувати кров групи: O-
+Може бути донором для будь-якої групи</entitydescription.o_negativecard>
+  <!-- Donor card O+ -->
+  <entityname.o_positivecard>Картка донора O+</entityname.o_positivecard>
+  <entitydescription.o_positivecard>Може отримувати кров груп: O-, O+
+Може бути донором для: O+, A+, B+, AB+</entitydescription.o_positivecard>
+  <!-- Donor card A- -->
+  <entityname.a_negativecard>Картка донора A-</entityname.a_negativecard>
+  <entitydescription.a_negativecard>Може отримувати кров груп: O-, A-
+Може бути донором для: A-, A+, AB-, AB+</entitydescription.a_negativecard>
+  <!-- Donor card A+ -->
+  <entityname.a_positivecard>Картка донора A+</entityname.a_positivecard>
+  <entitydescription.a_positivecard>Може отримувати кров груп: O-, O+, A-, A+
+Може бути донором для: A+, AB+</entitydescription.a_positivecard>
+  <!-- Donor card B- -->
+  <entityname.b_negativecard>Картка донора B-</entityname.b_negativecard>
+  <entitydescription.b_negativecard>Може отримувати кров груп: O-, B-
+Може бути донором для: B-, B+, AB-, AB+</entitydescription.b_negativecard>
+  <!-- Donor card B+ -->
+  <entityname.b_positivecard>Картка донора B+</entityname.b_positivecard>
+  <entitydescription.b_positivecard>Може отримувати кров груп: O-, O+, B-, B+
+Може бути донором для: B+, AB+</entitydescription.b_positivecard>
+  <!-- Donor card AB- -->
+  <entityname.ab_negativecard>Картка донора AB-</entityname.ab_negativecard>
+  <entitydescription.ab_negativecard>Може отримувати кров груп: O-, A-, B-, AB-
+Може бути донором для: AB-, AB+</entitydescription.ab_negativecard>
+  <!-- Donor card AB+ -->
+  <entityname.ab_positivecard>Картка донора AB+</entityname.ab_positivecard>
+  <entitydescription.ab_positivecard>Може отримувати кров будь-якої групи
+Може бути донором для: AB+</entitydescription.ab_positivecard>
+  <!-- ================================================= Bodyparts ================================================= -->
+  <!-- Right Arm -->
+  <entityname.rarm>Права рука</entityname.rarm>
+  <entitydescription.rarm>Відрізана права рука. Можна хірургічно пришити після ‖color:gui.orange‖розпилювання кісток‖end‖. Відрізані кінцівки поволі розкладаються, якщо їх не охолоджувати, проте стан кінцівки не має значення для пересадки. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців.</entitydescription.rarm>
+  <!-- Left Arm -->
+  <entityname.larm>Ліва рука</entityname.larm>
+  <entitydescription.larm>Відрізана ліва рука. Можна хірургічно пришити після ‖color:gui.orange‖розпилювання кісток‖end‖. Відрізані кінцівки поволі розкладаються, якщо їх не охолоджувати, проте стан кінцівки не має значення для пересадки. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців.</entitydescription.larm>
+  <!-- Right Leg -->
+  <entityname.rleg>Права нога</entityname.rleg>
+  <entitydescription.rleg>Відрізана права нога. Можна хірургічно пришити після ‖color:gui.orange‖розпилювання кісток‖end‖. Відрізані кінцівки поволі розкладаються, якщо їх не охолоджувати, проте стан кінцівки не має значення для пересадки. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців.</entitydescription.rleg>
+  <!-- Left Leg -->
+  <entityname.lleg>Ліва нога</entityname.lleg>
+  <entitydescription.lleg>Відрізана ліва нога. Можна хірургічно пришити після ‖color:gui.orange‖розпилювання кісток‖end‖. Відрізані кінцівки поволі розкладаються, якщо їх не охолоджувати, проте стан кінцівки не має значення для пересадки. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців.</entitydescription.lleg>
+  <!-- Severed Head -->
+  <entityname.headta>Рештки голови</entityname.headta>
+  <entitydescription.headta>Залишки людської голови, яку відірвало. Обличчя зім'яте до невпізнання, а без охолодження голова поволі розкладається. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців. Ні, пересадити її не можна, навіть не думайте.</entitydescription.headta>
+  <!-- Amputated Head -->
+  <entityname.headsa>Ампутована голова</entityname.headsa>
+  <entitydescription.headsa>Ампутована голова в пакеті, яка без охолодження поволі розкладається. Кістки багаті на ‖color:gui.blue‖кальцій‖end‖ і є смачним ласощем для домашніх улюбленців. Ні, пересадити її не можна, навіть не думайте.</entitydescription.headsa>
+  <!-- Right Arm Prosthesis -->
+  <entityname.rarmp>Біонічний протез правої руки</entityname.rarmp>
+  <entitydescription.rarmp>Біонічна права рука. Лікує ампутацію, перетворюючись на біологічну руку. Можна приєднати після ‖color:gui.orange‖розпилювання кісток‖end‖.</entitydescription.rarmp>
+  <!-- Left Arm Prosthesis -->
+  <entityname.larmp>Біонічний протез лівої руки</entityname.larmp>
+  <entitydescription.larmp>Біонічна ліва рука. Лікує ампутацію, перетворюючись на біологічну руку. Можна приєднати після ‖color:gui.orange‖розпилювання кісток‖end‖.</entitydescription.larmp>
+  <!-- Right Leg Prosthesis -->
+  <entityname.rlegp>Біонічний протез правої ноги</entityname.rlegp>
+  <entitydescription.rlegp>Біонічна права нога. Лікує ампутацію, перетворюючись на біологічну ногу. Можна приєднати після ‖color:gui.orange‖розпилювання кісток‖end‖.</entitydescription.rlegp>
+  <!-- Left Leg Prosthesis -->
+  <entityname.llegp>Біонічний протез лівої ноги</entityname.llegp>
+  <entitydescription.llegp>Біонічна ліва нога. Лікує ампутацію, перетворюючись на біологічну ногу. Можна приєднати після ‖color:gui.orange‖розпилювання кісток‖end‖.</entitydescription.llegp>
+  <!-- Liver Transplant Item -->
+  <entityname.livertransplant>Трансплантат печінки</entityname.livertransplant>
+  <entitydescription.livertransplant>Людська печінка. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.livertransplant>
+  <entityname.livertransplant_q1>Трансплантат печінки</entityname.livertransplant_q1>
+  <entitydescription.livertransplant_q1>Людська печінка. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.livertransplant_q1>
+  <entityname.livertransplant_q2>Трансплантат печінки</entityname.livertransplant_q2>
+  <entityname.livertransplant_q3>Трансплантат печінки</entityname.livertransplant_q3>
+  <entityname.livertransplant_q4>Трансплантат печінки</entityname.livertransplant_q4>
+  <entityname.livertransplant_q5>Трансплантат печінки</entityname.livertransplant_q5>
+  <!-- Lungs Transplant Item -->
+  <entityname.lungtransplant>Трансплантат легенів</entityname.lungtransplant>
+  <entitydescription.lungtransplant>Людські легені. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.lungtransplant>
+  <entityname.lungtransplant_q1>Трансплантат легенів</entityname.lungtransplant_q1>
+  <entitydescription.lungtransplant_q1>Людські легені. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.lungtransplant_q1>
+  <entityname.lungtransplant_q2>Трансплантат легенів</entityname.lungtransplant_q2>
+  <entityname.lungtransplant_q3>Трансплантат легенів</entityname.lungtransplant_q3>
+  <entityname.lungtransplant_q4>Трансплантат легенів</entityname.lungtransplant_q4>
+  <entityname.lungtransplant_q5>Трансплантат легенів</entityname.lungtransplant_q5>
+  <!-- Kidney Transplant Item -->
+  <entityname.kidneytransplant>Трансплантат нирки</entityname.kidneytransplant>
+  <entitydescription.kidneytransplant>Людська нирка. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.kidneytransplant>
+  <entityname.kidneytransplant_q1>Трансплантат нирки</entityname.kidneytransplant_q1>
+  <entitydescription.kidneytransplant_q1>Людська нирка. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.kidneytransplant_q1>
+  <entityname.kidneytransplant_q2>Трансплантат нирки</entityname.kidneytransplant_q2>
+  <entityname.kidneytransplant_q3>Трансплантат нирки</entityname.kidneytransplant_q3>
+  <entityname.kidneytransplant_q4>Трансплантат нирки</entityname.kidneytransplant_q4>
+  <entityname.kidneytransplant_q5>Трансплантат нирки</entityname.kidneytransplant_q5>
+  <!-- Heart Transplant Item -->
+  <entityname.hearttransplant>Трансплантат серця</entityname.hearttransplant>
+  <entitydescription.hearttransplant>Людське серце. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.hearttransplant>
+  <entityname.hearttransplant_q1>Трансплантат серця</entityname.hearttransplant_q1>
+  <entitydescription.hearttransplant_q1>Людське серце. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Органи швидко розкладаються поза холодильником чи людським тілом і є смачним ласощем для домашніх улюбленців.</entitydescription.hearttransplant_q1>
+  <entityname.hearttransplant_q2>Трансплантат серця</entityname.hearttransplant_q2>
+  <entityname.hearttransplant_q3>Трансплантат серця</entityname.hearttransplant_q3>
+  <entityname.hearttransplant_q4>Трансплантат серця</entityname.hearttransplant_q4>
+  <entityname.hearttransplant_q5>Трансплантат серця</entityname.hearttransplant_q5>
+  <!-- Brain Transplant Item -->
+  <entityname.braintransplant>Трансплантат мозку</entityname.braintransplant>
+  <entitydescription.braintransplant>Людський мозок. Щоб пересадити орган, старий потрібно вилучити, а новий вставити. Мозок розкладається навіть у холодильнику й надзвичайно тендітний, а ще є смачним ласощем для домашніх улюбленців.</entitydescription.braintransplant>
+  <!-- Arm Locks -->
+  <entityname.armlock>Непрацююча рука</entityname.armlock>
+  <entitydescription.armlock>Ця рука вийшла з ладу!\nМожливі причини: ‖color:gui.red‖вивих‖end‖, ‖color:gui.red‖перелом‖end‖ або ‖color:gui.red‖ампутація‖end‖.</entitydescription.armlock>
+  <!-- ================================================= Consumables ================================================= -->
+  <!-- Mannitol -->
+  <entityname.mannitol>Манітол</entityname.mannitol>
+  <entitydescription.mannitol>Цукровий спирт, що лікує значну частину ‖color:gui.green‖нейротравми‖end‖ і вдвічі сповільнює її наростання. Однак працює лише тоді, коли в пацієнта артеріальний тиск вищий за 70% і кров насичена киснем. Крім того, спричиняє ‖color:gui.red‖пошкодження серця‖end‖ та ‖color:gui.red‖нирок‖end‖. У разі невдачі діє слабше та спричиняє більше ‖color:gui.red‖пошкоджень серця‖end‖ та ‖color:gui.red‖нирок‖end‖.</entitydescription.mannitol>
+  <!-- Streptokinase -->
+  <entityname.streptokinase>Стрептокіназа</entityname.streptokinase>
+  <entitydescription.streptokinase>Фермент, що розчиняє тромби й допомагає лікувати ‖color:gui.green‖серцеві напади‖end‖. Проте якщо в користувача артеріальний тиск вищий за 150%, зростає ризик ‖color:gui.red‖інсульту‖end‖. Також застосовується для лікування ‖color:gui.green‖гемотрансфузійного шоку‖end‖.</entitydescription.streptokinase>
+  <!-- Azathioprine -->
+  <entityname.immunosuppressant>Азатіоприн</entityname.immunosuppressant>
+  <entitydescription.immunosuppressant>Імунодепресант, що знижує ‖color:gui.green‖імунітет‖end‖ пацієнта. Корисний для запобігання ‖color:gui.green‖відторгненню органів‖end‖ та для ‖color:gui.green‖переливання несумісної крові‖end‖ без імунної реакції. Але через слабкий імунітет зростає схильність до ‖color:gui.red‖сепсису‖end‖. Якщо пересаджений орган одразу відмовляє, його відторгла імунна система. У разі невдачі спричиняє ‖color:gui.red‖сепсис‖end‖.</entitydescription.immunosuppressant>
+  <!-- Thiamine -->
+  <entityname.thiamine>Тіамін</entityname.thiamine>
+  <entitydescription.thiamine>Він же вітамін B1. Ці таблетки трохи пришвидшують ‖color:gui.green‖регенерацію органів‖end‖. У разі невдачі діють слабше.</entitydescription.thiamine>
+  <!-- Antibiotic ointment -->
+  <entityname.ointment>Антибіотична мазь</entityname.ointment>
+  <entitydescription.ointment>Антисептичний гель, що допомагає боротися із ‖color:gui.green‖зараженими ранами‖end‖ та полегшує легкі ‖color:gui.green‖опіки‖end‖. У разі невдачі діє слабше.</entitydescription.ointment>
+  <!-- Tourniquet -->
+  <entityname.tourniquet>Турнікет</entityname.tourniquet>
+  <entitydescription.tourniquet>Зупиняє ‖color:gui.green‖крововтрату від артеріальної кровотечі‖end‖. Не підходить для ‖color:gui.red‖сонної артерії‖end‖. На кінцівці з турнікетом з часом розвивається ‖color:gui.red‖гангрена‖end‖, тому під час операції його знімають. У разі невдачі спричиняє ‖color:gui.red‖тупу травму‖end‖.</entitydescription.tourniquet>
+  <!-- Drainage -->
+  <entityname.drainage>Дренаж</entityname.drainage>
+  <entitydescription.drainage>Лікує ‖color:gui.green‖пневмоторакс‖end‖ і ‖color:gui.green‖тампонаду серця‖end‖, відводячи відповідно повітря й рідину. Застосовується після ‖color:gui.orange‖розведення шкіри‖end‖.</entitydescription.drainage>
+  <!-- Needle -->
+  <entityname.needle>Голка</entityname.needle>
+  <entitydescription.needle>Спеціальна голка, що знімає тиск від повітря й рідини, які накопичилися. Це перша допомога при ‖color:gui.green‖пневмотораксі‖end‖ та ‖color:gui.green‖тампонаді серця‖end‖. Якщо в пацієнта ще немає пневмотораксу, голка ‖color:gui.red‖спричинить його‖end‖. У разі невдачі завдає ‖color:gui.red‖шкоди органам‖end‖ і викликає ‖color:gui.red‖кровотечу‖end‖.</entitydescription.needle>
+  <!-- Ringer's solution -->
+  <entityname.ringerssolution>Розчин Рінгера</entityname.ringerssolution>
+  <entitydescription.ringerssolution>Ізотонічний розчин, що підвищує ‖color:gui.green‖артеріальний тиск‖end‖, а також спричиняє ‖color:gui.green‖алкалоз‖end‖. У разі невдачі діє коротше.</entitydescription.ringerssolution>
+  <!-- Propofol -->
+  <entityname.propofol>Пропофол</entityname.propofol>
+  <entitydescription.propofol>Загальний ‖color:gui.green‖анестетик‖end‖. Діє не одразу й недовго. Пацієнти під анестезією ‖color:gui.red‖непритомні‖end‖ та не отримують ‖color:gui.green‖травматичного шоку‖end‖ від хірургічних втручань. Може спричиняти різні нелетальні ‖color:gui.red‖побічні ефекти‖end‖.</entitydescription.propofol>
+  <!-- Gypsum -->
+  <entityname.gypsum>Гіпс</entityname.gypsum>
+  <entitydescription.gypsum>Порошок, з якого роблять гіпсову пов'язку. Нею фіксують ‖color:gui.green‖переломи кінцівок‖end‖, щоб вони загоювалися. Застосовується після ‖color:gui.blue‖перев'язки‖end‖ кінцівки. У разі невдачі гіпс витрачається, але пов'язка не утворюється.</entitydescription.gypsum>
+  <!-- Gel coolant pack -->
+  <entityname.gelipack>Гіпотермічний пакет</entityname.gelipack>
+  <entitydescription.gelipack>Пакет із холодним гелем, що значно пришвидшує природне загоєння ‖color:gui.green‖тупих травм‖end‖ та з часом лікує ‖color:gui.green‖внутрішню кровотечу‖end‖. Не допомагає при ‖color:gui.red‖інших видах поранень‖end‖ і посилює ‖color:gui.red‖інфекції‖end‖. Ефекти, що пришвидшують природне загоєння, не діють, якщо травма вийшла за межі природного порогу загоєння. Можна використати до трьох разів; поза холодильником втрачає ефективність, а в холодильнику поступово відновлюється. У разі невдачі охолоджує коротше.</entitydescription.gelipack>
+  <!-- ================================================= Other Equipment ================================================= -->
+  <!-- Manual defibrillator -->
+  <entityname.defibrillator>Ручний дефібрилятор</entityname.defibrillator>
+  <entitydescription.defibrillator>Пристрій на батареї, що лікує ‖color:gui.green‖зупинку серця‖end‖ або скидає ‖color:gui.green‖аритмію‖end‖. Якщо навичка медицини нижча за 80, для лікування зупинки серця краще скористатися ‖color:gui.blue‖АЗД‖end‖. Для лікування аритмії ‖color:gui.blue‖АЗД‖end‖ краще використовувати, якщо навичка нижча за 100. У разі невдачі спричиняє ‖color:gui.red‖зупинку серця‖end‖.</entitydescription.defibrillator>
+  <!-- Automated external defibrillator / AED -->
+  <entityname.aed>Автоматичний зовнішній дефібрилятор</entityname.aed>
+  <entitydescription.aed>АЗД працює від батареї: має невеликий шанс вилікувати ‖color:gui.green‖зупинку серця‖end‖ і гарантовано скидає ‖color:gui.green‖аритмію‖end‖. Якщо навичка медицини вища за 80, для лікування зупинки серця краще скористатися ‖color:gui.blue‖ручним дефібрилятором‖end‖.</entitydescription.aed>
+  <!-- Ambu bag -->
+  <entityname.bvm>Мішок Амбу</entityname.bvm>
+  <entitydescription.bvm>Мішок Амбу лікує ‖color:gui.green‖нестачу кисню‖end‖, якщо підключити кисневий балон, а з балоном оксигеніту ще й лікує ‖color:gui.green‖зупинку дихання‖end‖.</entitydescription.bvm>
+  <!-- AutoPulse -->
+  <entityname.autocpr>Автопульс</entityname.autocpr>
+  <entitydescription.autocpr>Апарат, що займає слот верхнього одягу пацієнта. З часом лікує ‖color:gui.green‖зупинку серця‖end‖ та ‖color:gui.green‖аритмію‖end‖. Також підвищує ‖color:gui.green‖артеріальний тиск‖end‖, що може згодитися в екстреній ситуації. Не забудьте зняти його, коли він більше не потрібен! Його можна вдягнути через меню здоров'я, а зняти ‖color:gui.blue‖гайковим ключем‖end‖, застосованим до тулуба.</entitydescription.autocpr>
+  <!-- Trauma shears -->
+  <entityname.traumashears>Парамедичні ножиці</entityname.traumashears>
+  <entitydescription.traumashears>Інструмент для зняття ‖color:gui.green‖перев'язок‖end‖ і ‖color:gui.green‖гіпсових пов'язок‖end‖. У разі невдачі спричиняє ‖color:gui.red‖кровотечу‖end‖ та ‖color:gui.red‖різані рани‖end‖.</entitydescription.traumashears>
+  <!-- Wheelchair -->
+  <entityname.nt_wheelchair>Інвалідний візок</entityname.nt_wheelchair>
+  <entitydescription.nt_wheelchair>Пристрій, що займає слот верхнього одягу пацієнта. Дозволяє рухатися за допомогою рук, тож з пошкодженими ногами пересуватися легше.</entitydescription.nt_wheelchair>
+  <!-- Blue Shark -->
+  <entityname.blahaj>Синя акула</entityname.blahaj>
+  <entitydescription.blahaj>Милий плюшевий звір, який трохи зменшує ‖color:gui.green‖психоз‖end‖ щоразу, коли ним б'ють пацієнта.</entitydescription.blahaj>
+  <!-- Lizard Doggo -->
+  <entityname.lizarddoggo>Ящір-песик</entityname.lizarddoggo>
+  <entitydescription.lizarddoggo>Милий плюшевий звір, який трохи зменшує ‖color:gui.green‖психоз‖end‖ щоразу, коли ним б'ють пацієнта. НЕ ГОДУЙТЕ ЙОГО РАДІОАКТИВНИМИ ВІДХОДАМИ!</entitydescription.lizarddoggo>
+  <!-- Analgesic Tank -->
+  <entityname.analgesictank>Балон з анальгетиками</entityname.analgesictank>
+  <entitydescription.analgesictank>Балон з анальгетиками, який встановлюється на ‖color:gui.blue‖операційний стіл‖end‖ й дає лежачому пацієнтові достатньо анальгезії для операції. Його можна підключити й до ‖color:gui.blue‖мішка Амбу‖end‖, але тоді він спричиняє додаткову ‖color:gui.red‖залежність‖end‖.</entitydescription.analgesictank>
+  <!-- Dialysis Filter -->
+  <entityname.dialyzer>Діалізний фільтр</entityname.dialyzer>
+  <entitydescription.dialyzer>Фільтр, який встановлюється на ‖color:gui.blue‖операційний стіл‖end‖ й знижує ‖color:gui.green‖алкалоз‖end‖ та ‖color:gui.green‖ацидоз‖end‖ у лежачого пацієнта. Зменшення цих ефектів несе невеликий ризик ‖color:gui.red‖сепсису‖end‖.</entitydescription.dialyzer>
+  <!-- Toxin Filter -->
+  <entityname.toxfilter>Токсинний фільтр</entityname.toxfilter>
+  <entitydescription.toxfilter>Фільтр, який встановлюється на ‖color:gui.blue‖операційний стіл‖end‖ й лікує ‖color:gui.green‖отруєння‖end‖ у лежачого пацієнта. Він повільніший за антидоти, але лікує всі ванільні отрути. Лікування отрут несе невеликий ризик ‖color:gui.red‖сепсису‖end‖.</entitydescription.toxfilter>
+  <!-- Health scanner -->
+  <entityname.healthscanner>Сканер здоров'я</entityname.healthscanner>
+  <entitydescription.healthscanner>Пристрій на батареї, що показує ефекти. Його можна навести на людину для сканування всього тіла або застосувати в меню здоров'я, щоб побачити ефекти на конкретній частині тіла. Користування сканером спричиняє невелику ‖color:gui.red‖променеву хворобу‖end‖. Не показує групу крові, ‖color:gui.red‖сепсис‖end‖, ‖color:gui.green‖імунітет‖end‖, ‖color:gui.red‖ацидоз‖end‖, ‖color:gui.red‖алкалоз‖end‖ та препарати: для цього потрібен ‖color:gui.blue‖гематологічний аналізатор‖end‖.</entitydescription.healthscanner>
+  <!-- Medical container -->
+  <entityname.medtoolbox>Медичний контейнер</entityname.medtoolbox>
+  <entitydescription.medtoolbox>Може зберігати препарати та медичні інструменти</entitydescription.medtoolbox>
+  <!-- Surgery toolbox -->
+  <entityname.surgerytoolbox>Ящик для хірургічних інструментів</entityname.surgerytoolbox>
+  <entitydescription.surgerytoolbox>Може вміщувати маленькі предмети для хірургії</entitydescription.surgerytoolbox>
+  <!-- Surgery toolbox (Kit) -->
+  <entityname.surgerytoolboxset>Хірургічний ящик</entityname.surgerytoolboxset>
+  <entitydescription.surgerytoolboxset>Вміщує багато дрібних предметів, що використовуються під час операції</entitydescription.surgerytoolboxset>
+  <displayname.surgeryset>[itemname] (набір)</displayname.surgeryset>
+  <displayname.surgerysetscalpel>[itemname] (набір, скальпелі для органів)</displayname.surgerysetscalpel>
+  <!-- Refrigerated crate -->
+  <entityname.organcrate>Холодильний ящик</entityname.organcrate>
+  <entitydescription.organcrate>Ящик для зберігання цінних органів і кінцівок, готових до пересадки. Органи швидко розкладаються поза ящиком, кінцівки повільніше. В холодильнику органи й кінцівки відновлюються, але лише якщо стан органа вищий за 90%, а кінцівки — за 95%.</entitydescription.organcrate>
+  <!-- Medical starter crate -->
+  <entityname.medstartercrate>Стартовий медичний набір</entityname.medstartercrate>
+  <entitydescription.medstartercrate>Ящик, в якому є все необхідне, і його можна легко виготовити.</entitydescription.medstartercrate>
+  <!-- Refrigerated container -->
+  <entityname.organtoolbox>Холодильний контейнер</entityname.organtoolbox>
+  <entitydescription.organtoolbox>Контейнер для зберігання цінних органів і кінцівок, готових до пересадки. Органи швидко розкладаються поза контейнером, кінцівки повільніше. В холодильнику органи й кінцівки відновлюються, але лише якщо стан органа вищий за 90%, а кінцівки — за 95%.</entitydescription.organtoolbox>
+  <!-- Body bag -->
+  <entityname.bodybag>Мішок для трупа</entityname.bodybag>
+  <entitydescription.bodybag>Мішок, що займає слот верхнього одягу пацієнта чи трупа. Дозволяє ‖color:gui.green‖тягти на повній швидкості‖end‖, але живий не може дихати крізь мішок, що спричиняє ‖color:gui.red‖нестачу кисню‖end‖.</entitydescription.bodybag>
+  <!-- Stasis bag -->
+  <entityname.stasisbag>Стазис-мішок</entityname.stasisbag>
+  <entitydescription.stasisbag>Мішок, що займає слот верхнього одягу пацієнта й захищає від тиску до 7000 метрів. Спричиняє ‖color:gui.red‖зупинку серця‖end‖, ‖color:gui.red‖зупинку дихання‖end‖, ‖color:gui.red‖втрату свідомості‖end‖ та ‖color:gui.red‖унеможливлює операції‖end‖, але поки його вдягнено, ‖color:gui.green‖призупиняє розвиток негативних ефектів‖end‖. Під час використання мішок зношується на 1% кожні чотири секунди.</entitydescription.stasisbag>
+  <stasisbagequipconfirmation>Після надягання ви втратите свідомість. Ви впевнені?</stasisbagequipconfirmation>
+  <!-- ================================================= Surgical Equipment ================================================= -->
+  <!-- Scalpel -->
+  <entityname.advscalpel>Скальпель</entityname.advscalpel>
+  <entitydescription.advscalpel>Інструмент для ‖color:gui.orange‖хірургічних надрізів‖end‖. Надріз — перший крок будь-якої операції, але він спричиняє ‖color:gui.red‖крововтрату‖end‖, якщо потім не використати ‖color:gui.blue‖затискач‖end‖. Крім того, надрізи можна робити лише тоді, коли пацієнт не відчуває болю, а ті, хто відчув біль під час операції, отримують ‖color:gui.red‖травматичний шок‖end‖. У разі невдачі спричиняє ‖color:gui.red‖кровотечу‖end‖ та ‖color:gui.red‖різані рани‖end‖.</entitydescription.advscalpel>
+  <!-- Hemostat -->
+  <entityname.advhemostat>Затискач</entityname.advhemostat>
+  <entitydescription.advhemostat>Інструмент для ‖color:gui.orange‖затискання судин‖end‖ під час операції. Другий крок більшості операцій, виконується після ‖color:gui.orange‖хірургічних надрізів‖end‖.</entitydescription.advhemostat>
+  <!-- Skin retractors -->
+  <entityname.advretractors>Ранорозширювач</entityname.advretractors>
+  <entitydescription.advretractors>Інструмент для ‖color:gui.orange‖розведення шкіри‖end‖ під час операції. Це третій крок більшості операцій, але він спричиняє ‖color:gui.red‖травматичний шок‖end‖, якщо пацієнт при свідомості та лежить не на ліжку й не поруч з ‖color:gui.blue‖операційним столом‖end‖ чи лікарняним ліжком. Виконується після ‖color:gui.orange‖затискання судин‖end‖. У разі невдачі спричиняє ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.advretractors>
+  <!-- Tweezers -->
+  <entityname.tweezers>Пінцет</entityname.tweezers>
+  <entitydescription.tweezers>Невеликий інструмент для видалення небажаних тканин. Після ‖color:gui.orange‖розведення шкіри‖end‖ пінцетом можна видалити деякі ‖color:gui.green‖чужорідні тіла‖end‖ або перетворити ‖color:gui.green‖тупі травми‖end‖ та ‖color:gui.green‖внутрішні пошкодження‖end‖ на ‖color:gui.red‖різані рани‖end‖, які ‖color:gui.blue‖можна зашити‖end‖. ‖color:gui.green‖Чужорідні тіла‖end‖ також можна дістати через відкриті вогнепальні рани чи глибокі пошкодження тканин, але це спричинить невеликий ‖color:gui.red‖травматичний шок‖end‖. У разі невдачі спричиняє ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.tweezers>
+  <!-- Surgical saw -->
+  <entityname.surgerysaw>Хірургічна пилка</entityname.surgerysaw>
+  <entitydescription.surgerysaw>Інструмент для ‖color:gui.orange‖розпилювання кісток‖end‖. Після ‖color:gui.orange‖розведення шкіри‖end‖ кістки можна розпиляти, щоб видалити наявні кінцівки або додати нові. Заміна кінцівок обов'язкова, якщо гангрена перевищує 15%. У разі невдачі спричиняє ‖color:gui.red‖кровотечу‖end‖, ‖color:gui.red‖внутрішні пошкодження‖end‖ та ‖color:gui.red‖різані рани‖end‖.</entitydescription.surgerysaw>
+  <!-- Suture -->
+  <entityname.suture>Хірургічні шви</entityname.suture>
+  <entitydescription.suture>Біорозкладні шви для завершення операції. Використання завершує операцію на будь-якому кроці. Також ними можна ‖color:gui.orange‖зашити‖end‖ ‖color:gui.green‖відкриті рани‖end‖ і значно зменшити зовнішню ‖color:gui.green‖кровотечу‖end‖. У разі невдачі спричиняє ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.suture>
+  <!-- Surgical drill -->
+  <entityname.surgicaldrill>Хірургічна дриль</entityname.surgicaldrill>
+  <entitydescription.surgicaldrill>Інструмент для ‖color:gui.orange‖свердління кісток‖end‖ під час операції. Після ‖color:gui.orange‖розведення шкіри‖end‖ кістки можна просвердлити для ‖color:gui.orange‖остеосинтезу‖end‖, що лікує переломи. У разі невдачі спричиняє ‖color:gui.red‖кровотечу‖end‖ та ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.surgicaldrill>
+  <!-- Osteosynthesis implants -->
+  <entityname.osteosynthesisimplants>Імпланти для остеосинтезу</entityname.osteosynthesisimplants>
+  <entitydescription.osteosynthesisimplants>Титанові імпланти для відновлення переломів. Встановлюються після ‖color:gui.orange‖свердління кісток‖end‖. За повної кісткової смерті ‖color:gui.orange‖остеосинтез‖end‖ потрібно виконати на всіх частинах тіла. У разі невдачі спричиняють ‖color:gui.red‖кровотечу‖end‖ та ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.osteosynthesisimplants>
+  <!-- Spinal cord implants -->
+  <entityname.spinalimplant>Імпланти хребетного стовпа</entityname.spinalimplant>
+  <entitydescription.spinalimplant>Титанові імпланти для відновлення травм хребта. Встановлюються після ‖color:gui.orange‖розведення шкіри‖end‖. Проте хребет буде травмовано знову, якщо перелом шиї не відновити ‖color:gui.orange‖остеосинтезом‖end‖. У разі невдачі спричиняють ‖color:gui.red‖кровотечу‖end‖ та ‖color:gui.red‖внутрішні пошкодження‖end‖.</entitydescription.spinalimplant>
+  <!-- Surgery table -->
+  <entityname.operatingtable>Операційний стіл</entityname.operatingtable>
+  <entitydescription.operatingtable>Портативна версія лікарняного ліжка для встановлення на підводних човнах. Як і лікарняне ліжко, забезпечує ‖color:gui.green‖штучну вентиляцію‖end‖. Крім того, має електричні контакти, що виводять показники життєдіяльності людини. Має слоти для ‖color:gui.blue‖балона з анальгетиками‖end‖, одного з ‖color:gui.blue‖фільтрів‖end‖ та ‖color:gui.blue‖холодильного ящика‖end‖. Щоб застосувати ‖color:gui.blue‖балон з анальгетиками‖end‖ та ‖color:gui.blue‖фільтри‖end‖ до непритомного пацієнта, його доведеться силоміць покласти на стіл.</entitydescription.operatingtable>
+  <itemmsgmodifytable>[[attack]] Взаємодіяти</itemmsgmodifytable>
+  <operatingtabellabel>Покращення операційного столу</operatingtabellabel>
+  <!-- Multipurpose scalpel -->
+  <entityname.multiscalpel>Універсальний скальпель</entityname.multiscalpel>
+  <entitydescription.multiscalpel>Новітній скальпель. Вимкнений і потребує активації. У руках лікаря можна скористатися кнопковою панеллю для активації скальпеля та перемикання між режимами: хірургічний надріз, видалення органів, зняття пов’язок або... медичної халатності.</entitydescription.multiscalpel>
+  <multiscalpel.incision>Режим: хірургічний надріз.</multiscalpel.incision>
+  <multiscalpel.kidneys>Режим: видалення нирок</multiscalpel.kidneys>
+  <multiscalpel.liver>Режим: видалення печінки</multiscalpel.liver>
+  <multiscalpel.lungs>Режим: видалення легень</multiscalpel.lungs>
+  <multiscalpel.heart>Режим: видалення серця</multiscalpel.heart>
+  <multiscalpel.brain>Режим: видалення мозку</multiscalpel.brain>
+  <multiscalpel.bandage>Режим: зняття пов'язок і гіпсів / недбала практика.</multiscalpel.bandage>
+  <multiscalpel.speedflex>Режим: адаптивне вилучення органів. Після ‖color:gui.orange‖розведення шкіри‖end‖ застосуйте на відповідній кінцівці, щоб вилучити такі ‖color:gui.blue‖органи‖end‖. Щоб вилучити ‖color:gui.blue‖орган‖end‖ без пересадки нового, застосуйте на відповідній кінцівці двічі. Візьміть у руку, щоб змінити режим.
+- Голова: ‖color:gui.blue‖мозок‖end‖
+- Ліва рука: ‖color:gui.blue‖нирки‖end‖
+- Тулуб: ‖color:gui.blue‖печінка‖end‖
+- Права рука: ‖color:gui.blue‖серце‖end‖
+- Ліва нога: ‖color:gui.blue‖легені‖end‖</multiscalpel.speedflex>
+  <multiscalpel.btn.incision>Надріз</multiscalpel.btn.incision>
+  <multiscalpel.btn.kidneys>Нирки</multiscalpel.btn.kidneys>
+  <multiscalpel.btn.liver>Печінка</multiscalpel.btn.liver>
+  <multiscalpel.btn.lungs>Легені</multiscalpel.btn.lungs>
+  <multiscalpel.btn.heart>Серце</multiscalpel.btn.heart>
+  <multiscalpel.btn.brain>Мозок</multiscalpel.btn.brain>
+  <multiscalpel.btn.bandage>Бинт, гіпс, недбала практика</multiscalpel.btn.bandage>
+  <multiscalpel.btn.speedflex>Адаптивне вилучення органів</multiscalpel.btn.speedflex>
+  <!-- Surgery Kit -->
+  <entityname.surgerykit>Хірургічний набір</entityname.surgerykit>
+  <entitydescription.surgerykit>Набір з усім базовим хірургічним спорядженням, яке може знадобитися медикові, і ще з трохи вільного місця для інших предметів. \n\n‖color:gui.blue‖Відкриває всі базові інструменти Neurotrauma в меню здоров'я.‖end‖</entitydescription.surgerykit>
+  <!-- ================================================= Toggleable ================================================= -->
+  <!-- Sodium nitroprusside -->
+  <entityname.pressuremeds>Нітропрусид натрію</entityname.pressuremeds>
+  <entitydescription.pressuremeds>Ліки для зниження ‖color:gui.green‖артеріального тиску‖end‖. У разі невдачі діють слабше.</entitydescription.pressuremeds>
+  <!-- Endovascular balloon -->
+  <entityname.endovascballoon>Ендоваскулярний балон</entityname.endovascballoon>
+  <entitydescription.endovascballoon>Балон, що вводиться в розірвану аорту. Зупиняє ‖color:gui.green‖крововтрату‖end‖ від розриву, але закупорка з часом спричиняє ‖color:gui.red‖гангрену‖end‖. Встановлюється після ‖color:gui.orange‖надрізу скальпелем‖end‖.</entitydescription.endovascballoon>
+  <!-- Medical stent -->
+  <entityname.medstent>Медичний стент</entityname.medstent>
+  <entitydescription.medstent>Стент, який вставляється в аорту для усунення розриву. Використовується після ‖color:gui.blue‖ендоваскулярного балона‖end‖.</entitydescription.medstent>
+  <!-- Antiseptic -->
+  <entityname.antiseptic>Антисептик</entityname.antiseptic>
+  <entitydescription.antiseptic>Використовується в ‖color:gui.blue‖антисептичному спреї‖end‖; ефективний проти ‖color:gui.green‖заражених ран‖end‖.</entitydescription.antiseptic>
+  <!-- Antiseptic sprayer -->
+  <entityname.antisepticspray>Антисептичний спрей</entityname.antisepticspray>
+  <entitydescription.antisepticspray>Наносить ‖color:gui.blue‖антисептик‖end‖ для боротьби із ‖color:gui.green‖зараженими ранами‖end‖.</entitydescription.antisepticspray>
+  <!-- Organ procurement scalpel: Liver -->
+  <entityname.organscalpel_liver>Скальпель для вилучення органів: Печінка</entityname.organscalpel_liver>
+  <entitydescription.organscalpel_liver>Спеціалізований скальпель для видалення печінки.</entitydescription.organscalpel_liver>
+  <!-- Organ procurement scalpel: Kidneys -->
+  <entityname.organscalpel_kidneys>Скальпель для вилучення органів: Нирки</entityname.organscalpel_kidneys>
+  <entitydescription.organscalpel_kidneys>Спеціалізований скальпель для видалення нирок.</entitydescription.organscalpel_kidneys>
+  <!-- Organ procurement scalpel: Lungs -->
+  <entityname.organscalpel_lungs>Скальпель для вилучення органів: Легені</entityname.organscalpel_lungs>
+  <entitydescription.organscalpel_lungs>Спеціалізований скальпель для видалення легенів.</entitydescription.organscalpel_lungs>
+  <!-- Organ procurement scalpel: Heart -->
+  <entityname.organscalpel_heart>Скальпель для вилучення органів: Серце</entityname.organscalpel_heart>
+  <entitydescription.organscalpel_heart>Спеціалізований скальпель для видалення серця.</entitydescription.organscalpel_heart>
+  <!-- Organ procurement scalpel: Brain -->
+  <entityname.organscalpel_brain>Скальпель для вилучення органів: Мозок</entityname.organscalpel_brain>
+  <entitydescription.organscalpel_brain>Спеціалізований скальпель для видалення мозку.</entitydescription.organscalpel_brain>
+  <!-- ================================================= Vanilla Overrides ================================================= -->
+  <!-- 99% of this is by the goat ThousandFields. -->
+  <!-- Alien Blood -->
+  <entitydescription.alienblood>Кров, добута з європанської істоти. ‖color:gui.red‖Несумісна‖end‖ з людською кров'ю.</entitydescription.alienblood>
+  <!-- Saline -->
+  <entitydescription.antibloodloss1>Інфузія хлориду натрію, що підвищує ‖color:gui.green‖артеріальний тиск‖end‖, а також спричиняє ‖color:gui.green‖ацидоз‖end‖. У разі невдачі діє коротше.</entitydescription.antibloodloss1>
+  <!-- Bandages -->
+  <entitydescription.antibleeding1>Прості бинти, що допомагають при ‖color:gui.green‖кровотечі‖end‖, пришвидшують природне загоєння ‖color:gui.green‖легких опіків‖end‖ та ‖color:gui.green‖ран‖end‖. Перев'язка також стабілізує ‖color:gui.green‖переломи‖end‖ й ‖color:gui.green‖вивихи‖end‖. Ефекти, що пришвидшують природне загоєння, не діють, якщо травма вийшла за межі природного порогу загоєння. У разі невдачі діють слабше. Стабілізація запобігає таким наслідкам: \n- перелом руки не досягає 100% \n- перелом шиї не спричиняє травму хребта й внутрішні пошкодження \n- переломи ребер не спричиняють пневмоторакс \n- вивихи не спричиняють внутрішні пошкодження \n- вивихи рук не блокують руку \n- а ще відновлює працездатність вивихнутих ніг</entitydescription.antibleeding1>
+  <!-- Plastiseal -->
+  <entitydescription.antibleeding2>Синтетична шкіра з кровоспинними властивостями, здатна ефективно закривати ‖color:gui.green‖кровотечі‖end‖ і добре лікує ‖color:gui.green‖легкі опіки‖end‖, а також пришвидшує загоєння ‖color:gui.green‖ран‖end‖. Крім того, стабілізує ‖color:gui.green‖переломи‖end‖ та ‖color:gui.green‖вивихи‖end‖. Нарешті, нею можна лікувати ‖color:gui.green‖опіки третього ступеня‖end‖, якщо застосувати після ‖color:gui.orange‖розведення шкіри‖end‖. У разі невдачі діє слабше.</entitydescription.antibleeding2>
+  <!-- Opium -->
+  <entitydescription.opium>Відносно м'який ‖color:gui.blue‖опіоїдний‖end‖ ‖color:gui.green‖анальгетик‖end‖, який добувають із водяного маку. Найчастіше використовується для виробництва морфіну та фентанілу. У разі невдачі діє слабше, а ризик ‖color:gui.red‖залежності‖end‖ та ‖color:gui.red‖передозування‖end‖ вищий.</entitydescription.opium>
+  <!-- Morphine -->
+  <entitydescription.antidama1>Сильний ‖color:gui.blue‖опіоїдний‖end‖ ‖color:gui.green‖анальгетик‖end‖, але надмірне вживання спричиняє ‖color:gui.red‖залежність‖end‖ і ‖color:gui.red‖передозування‖end‖. У разі невдачі діє слабше, а ризик ‖color:gui.red‖залежності‖end‖ та ‖color:gui.red‖передозування‖end‖ вищий.</entitydescription.antidama1>
+  <!-- Fentanyl -->
+  <entitydescription.antidama2>Дуже потужний ‖color:gui.blue‖опіоїдний‖end‖ ‖color:gui.green‖анальгетик‖end‖, але надмірне вживання спричиняє ‖color:gui.red‖залежність‖end‖ і ‖color:gui.red‖передозування‖end‖. Анальгезія не лише усуває ‖color:gui.green‖біль‖end‖, а й зменшує ‖color:gui.green‖отриману шкоду‖end‖ та підвищує ‖color:gui.green‖опірність оглушенню‖end‖. У разі невдачі діє слабше, а ризик ‖color:gui.red‖залежності‖end‖ та ‖color:gui.red‖передозування‖end‖ вищий.</entitydescription.antidama2>
+  <!-- Naloxone -->
+  <entitydescription.antinarc>Антагоніст опіоїдів для лікування ‖color:gui.green‖ломки‖end‖ та ‖color:gui.green‖передозування‖end‖ опіатами. Також знижує ‖color:gui.green‖анальгезію‖end‖. У разі невдачі діє слабше й може спричинити коротку ‖color:gui.red‖кому‖end‖.</entitydescription.antinarc>
+  <!-- Broad-Spectrum Antibiotics -->
+  <entitydescription.antibiotics>Антибіотик широкого спектра дії, що ефективно лікує ‖color:gui.green‖сепсис‖end‖ і меншою мірою ‖color:gui.green‖інфекцію хаска‖end‖. Однак через широку дію спричиняє ‖color:gui.red‖шкоду органам‖end‖. Використовується як інгредієнт у багатьох медичних сполуках. У разі невдачі діє слабше.</entitydescription.antibiotics>
+  <!-- Adrenaline -->
+  <entitydescription.adrenaline>Гормон природного походження. На короткий час підвищує ‖color:gui.green‖артеріальний тиск‖end‖ пацієнта, збільшує ‖color:gui.green‖шкоду в ближньому бою‖end‖, вдвічі знижує ‖color:gui.green‖швидкість розвитку аритмії‖end‖, усуває ‖color:gui.green‖біль‖end‖ та знімає блокування кінцівок і сповільнення через ‖color:gui.green‖переломи‖end‖ й ‖color:gui.green‖вивихи‖end‖. При застосуванні також лікує ‖color:gui.green‖зупинку серця‖end‖, знімає ‖color:gui.green‖оглушення‖end‖ і ненадовго зменшує ‖color:gui.green‖вхідне оглушення‖end‖.</entitydescription.adrenaline>
+  <!-- Captain's Pipe -->
+  <entitydescription.captainspipe>Заспокоює нерви, коли на морі штормить. Але шкодить легеням.</entitydescription.captainspipe>
+  <!-- Cigar -->
+  <entitydescription.cigar>Життя підводника психологічно виснажливе, але, можливо, ця вишукано зроблена сигара трохи заспокоїть нерви. Але шкодить легеням.</entitydescription.cigar>
+  <!-- Liquid Oxygenite -->
+  <entitydescription.liquidoxygenite>‖color:gui.red‖Нестабільний‖end‖ шприц з оксигенітом, який можна вколоти, щоб на короткий час ‖color:gui.green‖примусово насичити кров киснем‖end‖. Проте токсичність спричиняє невелику ‖color:gui.red‖шкоду органам‖end‖. У разі невдачі насичення киснем ‖color:gui.red‖миттєве‖end‖, а ‖color:gui.red‖органи страждають ще більше‖end‖. Гіпоксемія пошкоджує мозок та органи й є головною причиною смерті від бойових поранень.</entitydescription.liquidoxygenite>
+  <!-- Deusizine -->
+  <entitydescription.deusizine>Стимулятор, що підвищує ‖color:gui.green‖м'язову витривалість‖end‖ і застосовується для лікування ‖color:gui.green‖внутрішніх пошкоджень‖end‖, ‖color:gui.green‖кисневого голодування‖end‖ та ‖color:gui.green‖крововтрати‖end‖. У разі невдачі діє слабше.</entitydescription.deusizine>
+  <!-- Antibiotic Glue -->
+  <entitydescription.antibleeding3>Антибіотичний клей з кровоспинними властивостями. Майже миттєво закриває ‖color:gui.green‖кровоточиві‖end‖ рани та не дає їм ‖color:gui.green‖інфікуватися‖end‖. Також ефективний проти ‖color:gui.green‖опіків‖end‖. У разі невдачі може спричинити ‖color:gui.red‖рухливі тромби‖end‖ в крові.</entitydescription.antibleeding3>
+  <!-- Methamphetamine -->
+  <entitydescription.meth>Потужний стимулятор нервової системи, що тимчасово підвищує ‖color:gui.green‖м'язову швидкість‖end‖. Проте він ‖color:gui.red‖викликає залежність‖end‖, трохи пошкоджує ‖color:gui.red‖органи‖end‖ і спричиняє певну ‖color:gui.red‖нейротравму‖end‖. У разі невдачі діє слабше, ‖color:gui.red‖сильніше викликає залежність‖end‖ та завдає більше ‖color:gui.red‖шкоди‖end‖.</entitydescription.meth>
+  <!-- Anabolic Steroids -->
+  <entitydescription.steroids>Тимчасово підвищує ‖color:gui.green‖м'язову силу‖end‖ та ‖color:gui.green‖витривалість‖end‖. Викликає залежність. У разі невдачі діє слабше й ‖color:gui.red‖сильніше викликає залежність‖end‖.</entitydescription.steroids>
+  <!-- Hyperzine -->
+  <entitydescription.hyperzine>Надпотужний стимулятор м'язів для моментів, коли треба бігти швидко. Підвищує ‖color:gui.green‖м'язову силу‖end‖, ‖color:gui.green‖витривалість‖end‖ та ‖color:gui.green‖швидкість‖end‖, а також знижує ‖color:gui.green‖вразливість до оглушення‖end‖. ‖color:gui.red‖Викликає залежність‖end‖ і спричиняє невелику ‖color:gui.red‖нейротравму‖end‖. У разі невдачі ‖color:gui.red‖сильніше викликає залежність‖end‖ і завдає більше ‖color:gui.red‖шкоди мозку‖end‖.</entitydescription.hyperzine>
+  <!-- Haloperidol -->
+  <entitydescription.antipsychosis>Сильний ‖color:gui.green‖антипсихотик‖end‖, ефективний при лікуванні ‖color:gui.green‖алкогольної ломки‖end‖. У разі невдачі діє слабше.</entitydescription.antipsychosis>
+  <!-- Anaparalyzant -->
+  <entitydescription.antiparalysis>Лікує ‖color:gui.green‖параліч‖end‖ і достроково завершує ‖color:gui.green‖анестезію‖end‖. Надмірне вживання може спричинити ‖color:gui.red‖психоз‖end‖. У разі невдачі діє слабше й спричиняє більше ‖color:gui.red‖психозу‖end‖.</entitydescription.antiparalysis>
+  <!-- Tonic Liquid -->
+  <entitydescription.tonicliquid>Медичний розчин, що слабо лікує ‖color:gui.green‖внутрішні пошкодження‖end‖, але частіше застосовується для ‖color:gui.green‖подовження дії‖end‖ препаратів у крові та посилювачів продуктивності.</entitydescription.tonicliquid>
+  <!-- Nitroglycerin -->
+  <entitydescription.nitroglycerin>Надзвичайно нестабільна рідина, що може вибухнути від нагрівання чи удару. При введенні пацієнтові розширює судини й знижує ‖color:gui.green‖артеріальний тиск‖end‖.</entitydescription.nitroglycerin>
+  <!-- Pomegrenade Extract -->
+  <entitydescription.pomegrenadeextract>Концентрований гранатовий сік. Трохи ‖color:gui.green‖загоює рани‖end‖, зокрема ‖color:gui.green‖зашиті рани‖end‖. У разі невдачі діє слабше.</entitydescription.pomegrenadeextract>
+  <!-- Combat Stimulant -->
+  <entitydescription.combatstimulantsyringe>Надсучасний стимулятор, що дозволяє швидко відновлюватися від ‖color:gui.green‖ушкоджень‖end‖, ‖color:gui.green‖опіків‖end‖ та ‖color:gui.green‖крововтрати‖end‖. Крім того, у користувача швидко згортається кров при ‖color:gui.green‖зовнішній‖end‖ та ‖color:gui.green‖внутрішній кровотечі‖end‖. ‖color:gui.red‖Викликає залежність‖end‖. У разі невдачі ‖color:gui.red‖сильніше викликає залежність‖end‖.</entitydescription.combatstimulantsyringe>
+  <!-- Ethanol -->
+  <entitydescription.ethanol>Медичний спирт, що використовується як інгредієнт у виробництві різних ліків. Пити на службі не варто, а запійне пияцтво шкодить печінці.</entitydescription.ethanol>
+  <!-- Rum -->
+  <entitydescription.rum>Вишуканий напій із соку погибелі раптора або граната. Деякі пуристи стверджують, що справжній ром роблять із цукрової тростини, але на Європі її ще треба пошукати. Міцності вистачає, щоб знищувати ранні стадії ‖color:gui.green‖інфекції хаска‖end‖, але запійне пияцтво шкодить печінці.</entitydescription.rum>
+  <!-- Diving Knife -->
+  <entitydescription.divingknife>Коле, штрикає, ріже й рубає. Також ним можна зняти старі ‖color:gui.green‖перев'язки‖end‖. У разі невдачі спричиняє ‖color:gui.red‖різані рани‖end‖ та ‖color:gui.red‖кровотечу‖end‖.</entitydescription.divingknife>
+  <!-- Raptor Bane Extract -->
+  <entitydescription.raptorbaneextract>Концентрований сік погибелі раптора. Слабко токсичний для людей, катастрофічно токсичний для мадрапторів. Викликає у людей блювання, тож є непоганим засобом проти ‖color:gui.green‖ацидозу‖end‖. У разі невдачі блювання не викликає.</entitydescription.raptorbaneextract>
+  <!-- Protein Bar -->
+  <entitydescription.proteinbar>Може містити сліди галеніту. Лікує деяку зовнішню ‖color:gui.green‖шкоду‖end‖ та ‖color:gui.green‖опіки‖end‖.</entitydescription.proteinbar>
+  <!-- Stabilozine -->
+  <entitydescription.stabilozine>Використовується як інгредієнт у виробництві різних ліків. Сам по собі сповільнює дію ‖color:gui.green‖отрут‖end‖ та ‖color:gui.green‖променевої хвороби‖end‖. У разі невдачі діє слабше.</entitydescription.stabilozine>
+  <!-- Hallucinogenic Bufotoxin -->
+  <entitydescription.hallucinogenicbufotoxin>Галюциногенний токсин, який виділяють деякі європанські види. У крайньому разі слугує ‖color:gui.green‖антипаралітичним засобом‖end‖.</entitydescription.hallucinogenicbufotoxin>
+  <!-- Cyanide -->
+  <entitydescription.cyanide>Надзвичайно токсична хімічна речовина, що за достатньої дози спричиняє швидку смерть. Можна ризиковано використовувати для знищення ‖color:gui.green‖інфекції хаска‖end‖.</entitydescription.cyanide>
+  <!-- Europabrew -->
+  <entitydescription.europabrew>Хімічне зілля з двома гранями. Воно активує імунну систему й помірно лікує ‖color:gui.green‖отруєння‖end‖, але водночас значно послаблює ціль, роблячи її вразливішою до будь-якої ‖color:gui.red‖шкоди‖end‖, ‖color:gui.red‖опіків‖end‖ та ‖color:gui.red‖інфекції хаска‖end‖.</entitydescription.europabrew>
+  <!-- Sufforin -->
+  <entitydescription.sufforin>Підступний нейротоксин, який неможливо виявити на ранніх стадіях. Спричиняє втрату зору й зрештою смерть. Можна ризиковано використовувати для знищення ‖color:gui.green‖інфекції хаска‖end‖.</entitydescription.sufforin>
+  <!-- Antirad -->
+  <entitydescription.antirad>Сповільнює клітинну деградацію, спричинену радіацією. У разі невдачі діє слабше.</entitydescription.antirad>
+  <!-- Calyxanide -->
+  <entitydescription.calyxanide>Протипаразитарний препарат для лікування ‖color:gui.green‖інфекції хаска‖end‖. У разі невдачі діє слабше.</entitydescription.calyxanide>
+  <!-- Extinguisher -->
+  <entitydescription.extinguisher>Ручний вуглекислотний вогнегасник. Також гасить палаючих людей.</entitydescription.extinguisher>
+  <!-- Diving Suit -->
+  <entitydescription.divingsuit>Атмосферний водолазний костюм, що витримує колосальний тиск під корою Європи. Забезпечує належний захист лише до глибини 4000 метрів, глибше потрібен глибоководний або бойовий костюм. Такі герметичні костюми легко задушують полум'я.</entitydescription.divingsuit>
+  <!-- Repair Pack -->
+  <entitydescription.repairpack>Саморобний мультиінструмент для швидкого усунення як механічних, так і електричних несправностей. Як і ‖color:gui.blue‖гайковий ключ‖end‖, ним можна вправляти ‖color:gui.green‖вивихи‖end‖. У разі невдачі призводить до ‖color:gui.red‖перелому‖end‖.</entitydescription.repairpack>
+  <!-- Wrench -->
+  <entitydescription.wrench>Дозволяє виконувати механічний ремонт. Також ним вправляють ‖color:gui.green‖вивихи‖end‖, і для цього потрібно вдвічі менше навичок, якщо пацієнт не відчуває болю. Проте невдала спроба вправити вивих призведе до ‖color:gui.red‖перелому‖end‖.</entitydescription.wrench>
+  <!-- Syringe Gun -->
+  <entitydescription.syringegun>Стріляє шприц-тюбиками з ліками чи отрутами. Схоже, несумісний з ‖color:gui.blue‖опіоїдами‖end‖.</entitydescription.syringegun>
+  <!-- Advanced Syringe Gun -->
+  <entitydescription.advancedsyringegun>Стріляє шприц-тюбиками з ліками чи отрутами. Має більшу місткість і вбудований сканер здоров'я. Схоже, несумісний з ‖color:gui.blue‖опіоїдами‖end‖.</entitydescription.advancedsyringegun>
+  <!-- ================================================= Unused ================================================= -->
+  <!-- Emergency Suit -->
+  <!--<entityname.emergencysuit>Emergency suit</entityname.emergencysuit>
+<entitydescription.emergencysuit>Makes it relatively safe for using a defibrillator and performing all kinds of surgeries. Stops movement, but has a battery slot to power artificial ventilation.</entitydescription.emergencysuit>-->
+  <!-- Regenerative ointment -->
+  <entityname.skinaid>Регенеративна мазь</entityname.skinaid>
+  <entitydescription.skinaid>Потужний регенеративний гель, що пришвидшує природне загоєння більшості поверхневих травм.</entitydescription.skinaid>
+  <!-- ================================================= Miscellaneous Translations ================================================= -->
+  <!-- Emergency Suit Equip Warning -->
+  <!--<emergencysuitequipconfirmation>Equipping this will cause you to go immobile. Are you sure?</emergencysuitequipconfirmation>-->
+  <!-- ================================================= AI Voicelines ================================================= -->
+  <!-- Fractured Neck -->
+  <npcdialogsym.fracturedneck_1>Здається, я зламав шию!</npcdialogsym.fracturedneck_1>
+  <npcdialogsym.fracturedneck_2>У шиї щось гучно хруснуло!</npcdialogsym.fracturedneck_2>
+  <!-- Carotid Arterial Bleeding -->
+  <npcdialogsym.carotidarterialcut_1>З шиї хлище кров!</npcdialogsym.carotidarterialcut_1>
+  <npcdialogsym.carotidarterialcut_2>З шиї страшенно тече кров!</npcdialogsym.carotidarterialcut_2>
+  <!-- Arterial Bleeding -->
+  <npcdialogsym.arterialcut_1>З кінцівки хлище кров!</npcdialogsym.arterialcut_1>
+  <npcdialogsym.arterialcut_2>З кінцівки сильно тече кров!</npcdialogsym.arterialcut_2>
+  <!-- Vomiting Blood -->
+  <npcdialogsym.vomitingblood_1>Мене рве кров'ю!</npcdialogsym.vomitingblood_1>
+  <npcdialogsym.vomitingblood_2>Мене щойно знудило кров'ю!</npcdialogsym.vomitingblood_2>
+  <npcdialogsym.vomitingblood_3>У блювоті кров!</npcdialogsym.vomitingblood_3>
+  <!-- Pale Skin -->
+  <npcdialogsym.paleskin_1>Моя шкіра блідне!</npcdialogsym.paleskin_1>
+  <npcdialogsym.paleskin_2>Мені холодно, а шкіра змінює колір!</npcdialogsym.paleskin_2>
+  <!-- Confusion -->
+  <npcdialogsym.confusion_1>Я наче в тумані...</npcdialogsym.confusion_1>
+  <npcdialogsym.confusion_2>Я геть розгубився... що відбувається?</npcdialogsym.confusion_2>
+  <npcdialogsym.confusion_3>Я вимикаюся...</npcdialogsym.confusion_3>
+  <!-- Lightheadedness -->
+  <npcdialogsym.lightheadedness_1>У мене паморочиться голова...</npcdialogsym.lightheadedness_1>
+  <npcdialogsym.lightheadedness_2>Усе навколо крутиться...</npcdialogsym.lightheadedness_2>
+  <npcdialogsym.lightheadedness_3>Мене хитає...</npcdialogsym.lightheadedness_3>
+  <!-- Abdominal Pain -->
+  <npcdialogsym.abdominalpain_1>У мене дуже болить живіт!</npcdialogsym.abdominalpain_1>
+  <npcdialogsym.abdominalpain_2>Щось у животі страшенно болить!</npcdialogsym.abdominalpain_2>
+  <npcdialogsym.abdominalpain_3>У животі різкий біль!</npcdialogsym.abdominalpain_3>
+  <!-- Inflammation -->
+  <npcdialogsym.inflammation_1>Одна з моїх ран дуже гаряча!</npcdialogsym.inflammation_1>
+  <npcdialogsym.inflammation_2>Одна з моїх ран набрякає!</npcdialogsym.inflammation_2>
+  <npcdialogsym.inflammation_3>Одна з моїх ран сильно почервоніла!</npcdialogsym.inflammation_3>
+  <!-- Gangrene -->
+  <npcdialogsym.gangrene_1>Одна з моїх кінцівок чорніє!</npcdialogsym.gangrene_1>
+  <npcdialogsym.gangrene_2>Я перестаю відчувати одну з кінцівок!</npcdialogsym.gangrene_2>
+  <npcdialogsym.gangrene_3>Здається, одна з моїх кінцівок гниє!</npcdialogsym.gangrene_3>
+  <!-- Fever -->
+  <npcdialogsym.fever_1>Я наче палаю!</npcdialogsym.fever_1>
+  <npcdialogsym.fever_2>Мене лихоманить!</npcdialogsym.fever_2>
+  <npcdialogsym.fever_3>Мені жарко, а мене трусить!</npcdialogsym.fever_3>
+  <!-- Headache -->
+  <npcdialogsym.headache_1>Голова розколюється!</npcdialogsym.headache_1>
+  <npcdialogsym.headache_2>Голова зараз лусне!</npcdialogsym.headache_2>
+  <npcdialogsym.headache_3>У когось є ібупрофен? У мене болить голова.</npcdialogsym.headache_3>
+  <npcdialogsym.headache_4>У голові пульсуючий біль!</npcdialogsym.headache_4>
+  <!-- Blurred Vision -->
+  <npcdialogsym.blurredvision_1>Усе розпливається!</npcdialogsym.blurredvision_1>
+  <npcdialogsym.blurredvision_2>Я ні на чому не можу зосередити погляд!</npcdialogsym.blurredvision_2>
+  <npcdialogsym.blurredvision_3>Я більше нормально не бачу!</npcdialogsym.blurredvision_3>
+  <!-- Fractured Ribs -->
+  <npcdialogsym.fracturedribs_1>Здається, я зламав кілька ребер!</npcdialogsym.fracturedribs_1>
+  <npcdialogsym.fracturedribs_2>У грудях щось гучно хруснуло!</npcdialogsym.fracturedribs_2>
+  <npcdialogsym.fracturedribs_3>Мені болить у ребрах, коли дихаю!</npcdialogsym.fracturedribs_3>
+  <!-- Fractured Skull -->
+  <npcdialogsym.fracturedskull_1>У черепі щось гучно хруснуло!</npcdialogsym.fracturedskull_1>
+  <npcdialogsym.fracturedskull_2>З моєю головою щось негаразд!</npcdialogsym.fracturedskull_2>
+  <npcdialogsym.fracturedskull_3>Здається, я щойно зламав череп!</npcdialogsym.fracturedskull_3>
+  <!-- Fractured Extremity -->
+  <npcdialogsym.fracturedextremity_1>Здається, я зламав кінцівку!</npcdialogsym.fracturedextremity_1>
+  <npcdialogsym.fracturedextremity_2>Одна з кінцівок гучно хруснула!</npcdialogsym.fracturedextremity_2>
+  <npcdialogsym.fracturedextremity_3>Я не можу нормально поворухнути кінцівкою!</npcdialogsym.fracturedextremity_3>
+  <!-- Dislocation -->
+  <npcdialogsym.dislocation_1>Здається, я вивихнув кінцівку!</npcdialogsym.dislocation_1>
+  <npcdialogsym.dislocation_2>Одна з кінцівок вискочила із суглоба!</npcdialogsym.dislocation_2>
+  <npcdialogsym.dislocation_3>Я не можу нормально поворухнути кінцівкою!</npcdialogsym.dislocation_3>
+  <!-- Chest Pain -->
+  <npcdialogsym.chestpain_1>У мене болять груди!</npcdialogsym.chestpain_1>
+  <npcdialogsym.chestpain_2>Груди болісно здавлює!</npcdialogsym.chestpain_2>
+  <npcdialogsym.chestpain_3>У грудях болить!</npcdialogsym.chestpain_3>
+  <!-- Weakness -->
+  <npcdialogsym.weakness_1>Я такий слабкий...</npcdialogsym.weakness_1>
+  <npcdialogsym.weakness_2>М'язи наче не слухаються...</npcdialogsym.weakness_2>
+  <!-- Sweating -->
+  <npcdialogsym.sweating_1>Я обливаюся потом!</npcdialogsym.sweating_1>
+  <npcdialogsym.sweating_2>Я весь мокрий від поту!</npcdialogsym.sweating_2>
+  <npcdialogsym.sweating_3>З мене ллє піт!</npcdialogsym.sweating_3>
+  <!-- Shortness of Breath -->
+  <npcdialogsym.shortnessofbreath_1>Я не можу нормально дихати!</npcdialogsym.shortnessofbreath_1>
+  <npcdialogsym.shortnessofbreath_2>Мені наче нічим дихати!</npcdialogsym.shortnessofbreath_2>
+  <npcdialogsym.shortnessofbreath_3>З моїм диханням щось не так!</npcdialogsym.shortnessofbreath_3>
+  <!-- Bloating -->
+  <npcdialogsym.bloating_1>Живіт неначе роздутий!</npcdialogsym.bloating_1>
+  <npcdialogsym.bloating_2>Живіт наче розпух!</npcdialogsym.bloating_2>
+  <!-- Leg Swelling -->
+  <npcdialogsym.legswelling_1>Моя нога набрякає!</npcdialogsym.legswelling_1>
+  <npcdialogsym.legswelling_2>Нога набагато більша, ніж зазвичай!</npcdialogsym.legswelling_2>
+  <!-- Craving -->
+  <npcdialogsym.craving_1>Мені дуже потрібна доза...</npcdialogsym.craving_1>
+  <npcdialogsym.craving_2>Мені б зараз не завадило підбадьоритися...</npcdialogsym.craving_2>
+  <!-- Palpitations -->
+  <npcdialogsym.palpitations_1>Серце калатає!</npcdialogsym.palpitations_1>
+  <npcdialogsym.palpitations_2>Серце б'ється швидше, ніж зазвичай!</npcdialogsym.palpitations_2>
+  <npcdialogsym.palpitations_3>Серце гупає!</npcdialogsym.palpitations_3>
+  <!-- ================================================= HUI Button Translations ================================================= -->
+  <!-- Surgery Tools Button -->
+  <nt_huibutton_surgerytools>Хірургічні інструменти</nt_huibutton_surgerytools>
+  <!-- Scalpel Button -->
+  <nt_huibutton_enabled_scalpel>Використати скальпель на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖30‖end‖</nt_huibutton_enabled_scalpel>
+  <!-- Hemostat Button -->
+  <nt_huibutton_enabled_hemostat>Використати затискач на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖немає‖end‖</nt_huibutton_enabled_hemostat>
+  <!-- Skin Retractors Button -->
+  <nt_huibutton_enabled_skinretractors>Використати ранорозширювач на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖30‖end‖</nt_huibutton_enabled_skinretractors>
+  <!-- Surgical Drill Button -->
+  <nt_huibutton_enabled_surgicaldrill>Використати хірургічну дриль на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖45‖end‖</nt_huibutton_enabled_surgicaldrill>
+  <!-- Surgery Saw Button -->
+  <nt_huibutton_enabled_surgerysaw>Використати хірургічну пилку на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖50‖end‖</nt_huibutton_enabled_surgerysaw>
+  <!-- Tweezers Button -->
+  <nt_huibutton_enabled_tweezers>Використати пінцет на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖30‖end‖</nt_huibutton_enabled_tweezers>
+  <!-- Trauma Shears Button -->
+  <nt_huibutton_enabled_traumashears>Використати парамедичні ножиці на вибраній кінцівці. \nПотрібна навичка медицини: ‖color:gui.green‖10‖end‖</nt_huibutton_enabled_traumashears>
+  <!-- Organ Scalpel Button -->
+  <nt_huibutton_enabled_organscalpel>Замінити або вилучити певний орган у тулубі чи голові залежно від вибраної кінцівки.</nt_huibutton_enabled_organscalpel>
+  <!-- Disabled Tooltip for Surgery Kit Dependencies -->
+  <nt_huibutton_disabled_surgerykit>Потрібен хірургічний набір в інвентарі!</nt_huibutton_disabled_surgerykit>
+  <!-- ================================================= Config Options ================================================= -->
+  <!-- Pause Menu Button -->
+  <ntconfig.header.pausemenu>Налаштування Neurotrauma</ntconfig.header.pausemenu>
+  <!-- Save Preset -->
+  <ntconfig.tooltip.savepresetbutton>Створити новий пресет із поточними налаштуваннями.</ntconfig.tooltip.savepresetbutton>
+  <ntconfig.header.savepreset>Створити новий пресет</ntconfig.header.savepreset>
+  <!-- Load Preset -->
+  <ntconfig.tooltip.loadpresetbutton>Завантажити наявний пресет і змінити налаштування відповідно до нього.</ntconfig.tooltip.loadpresetbutton>
+  <ntconfig.header.loadpreset>Завантажити наявний пресет</ntconfig.header.loadpreset>
+  <!-- Button Row-->
+  <ntconfig.button.saveexit>Зберегти налаштування в пресет і вийти</ntconfig.button.saveexit>
+  <ntconfig.button.discardexit>Скасувати зміни й вийти</ntconfig.button.discardexit>
+  <ntconfig.button.resetexit>Скинути налаштування до стандартних і вийти</ntconfig.button.resetexit>
+  <ntconfig.resetconfirm.header>Скидання налаштувань Neurotrauma</ntconfig.resetconfirm.header>
+  <ntconfig.resetconfirm.body>Ви впевнені, що хочете скинути налаштування Neurotrauma до стандартних значень?</ntconfig.resetconfirm.body>
+  <ntconfig.resetconfirm.yes>Так</ntconfig.resetconfirm.yes>
+  <ntconfig.resetconfirm.no>Ні</ntconfig.resetconfirm.no>
+  <!-- Default Pages -->
+  <ntconfig.defaultpage.prices>Налаштування цін на предмети</ntconfig.defaultpage.prices>
+  <ntconfig.defaultpage.itemchanges>Налаштування предметів</ntconfig.defaultpage.itemchanges>
+  <ntconfig.defaultpage.afflictionchanges>Налаштування ефектів</ntconfig.defaultpage.afflictionchanges>
+  <ntconfig.defaultpage.experimental>Експериментальні</ntconfig.defaultpage.experimental>
+  <!-- Default Warning -->
+  <ntconfig.body.defaultwarning>Серверні налаштування може змінювати лише хост або авторизовані клієнти.</ntconfig.body.defaultwarning>
+  <!-- Reset Button-->
+  <ntconfig.tooltip.resetbutton>Скинути до стандартного значення</ntconfig.tooltip.resetbutton>
+  <!-- Credits -->
+  <ntconfig.header.credits>Автори</ntconfig.header.credits>
+  <!-- =================== Default Config Content =================== -->
+  <!-- Dislocation chance multiplier -->
+  <ntconfig.entryname.dislocationchance>Множник шансу вивиху</ntconfig.entryname.dislocationchance>
+  <ntconfig.entrydescription.dislocationchance>‖color:gui.green‖Вимкніть вивихи, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що стався вивих. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.dislocationchance>
+  <!-- Fracture chance multiplier -->
+  <ntconfig.entryname.fracturechance>Множник шансу перелому</ntconfig.entryname.fracturechance>
+  <ntconfig.entrydescription.fracturechance>‖color:gui.green‖Вимкніть переломи, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що стався перелом. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.fracturechance>
+  <!-- Pneumothorax chance multiplier -->
+  <ntconfig.entryname.pneumothoraxchance>Множник шансу пневмотораксу</ntconfig.entryname.pneumothoraxchance>
+  <ntconfig.entrydescription.pneumothoraxchance>‖color:gui.green‖Вимкніть пневмоторакс, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що стався пневмоторакс. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.pneumothoraxchance>
+  <!-- Tamponade chance multiplier -->
+  <ntconfig.entryname.tamponadechance>Множник шансу тампонади серця</ntconfig.entryname.tamponadechance>
+  <ntconfig.entrydescription.tamponadechance>‖color:gui.green‖Вимкніть тампонаду серця, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що сталася тампонада серця. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.tamponadechance>
+  <!-- Heart attack chance multiplier -->
+  <ntconfig.entryname.heartattackchance>Множник шансу серцевого нападу</ntconfig.entryname.heartattackchance>
+  <ntconfig.entrydescription.heartattackchance>‖color:gui.green‖Вимкніть серцеві напади, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що стався серцевий напад. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.heartattackchance>
+  <!-- Stroke chance multiplier -->
+  <ntconfig.entryname.strokechance>Множник шансу інсульту</ntconfig.entryname.strokechance>
+  <ntconfig.entrydescription.strokechance>‖color:gui.green‖Вимкніть інсульти, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що стався інсульт. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.strokechance>
+  <!-- Infection rate multiplier -->
+  <ntconfig.entryname.infectionrate>Множник частоти інфекцій</ntconfig.entryname.infectionrate>
+  <ntconfig.entrydescription.infectionrate>‖color:gui.green‖Вимкніть зараження ран, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що рана заразилася. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.infectionrate>
+  <!-- Sepsis rate multiplier -->
+  <ntconfig.entryname.sepsisrate>Множник частоти сепсису</ntconfig.entryname.sepsisrate>
+  <ntconfig.entrydescription.sepsisrate>‖color:gui.green‖Вимкніть сепсис, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що виник сепсис. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.sepsisrate>
+  <!-- CPR fracture chance multiplier -->
+  <ntconfig.entryname.cprfracturechance>Множник шансу перелому від СЛР</ntconfig.entryname.cprfracturechance>
+  <ntconfig.entrydescription.cprfracturechance>‖color:gui.green‖Вимкніть переломи від СЛР, встановивши значення 0.‖end‖\n\nНалаштуйте шанс, що СЛР спричинить переломи. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.cprfracturechance>
+  <!-- Traumatic amputation chance multiplier -->
+  <ntconfig.entryname.traumaticamputationchance>Множник шансу травматичної ампутації</ntconfig.entryname.traumaticamputationchance>
+  <ntconfig.entrydescription.traumaticamputationchance>‖color:gui.green‖Вимкніть травматичні ампутації, встановивши значення 0.‖end‖\n\nНалаштуйте ймовірність того, що сталася травматична ампутація. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.traumaticamputationchance>
+  <!-- Neurotrauma gain rate -->
+  <ntconfig.entryname.neurotraumagain>Швидкість наростання нейротравми</ntconfig.entryname.neurotraumagain>
+  <ntconfig.entrydescription.neurotraumagain>Налаштуйте швидкість, з якою змінюється нейротравма. Множник 0.5 зменшить швидкість на 50%, а 1.5 збільшить її на 50%.</ntconfig.entrydescription.neurotraumagain>
+  <!-- Organ damage gain rate -->
+  <ntconfig.entryname.organdamagegain>Швидкість наростання пошкоджень органів</ntconfig.entryname.organdamagegain>
+  <ntconfig.entrydescription.organdamagegain>Налаштуйте швидкість, з якою змінюється шкода окремим органам. Множник 0.5 зменшить швидкість на 50%, а 1.5 збільшить її на 50%.</ntconfig.entrydescription.organdamagegain>
+  <!-- Fibrillation gain rate -->
+  <ntconfig.entryname.fibrillationspeed>Швидкість наростання аритмії</ntconfig.entryname.fibrillationspeed>
+  <ntconfig.entrydescription.fibrillationspeed>Налаштуйте швидкість, з якою змінюється аритмія. Множник 0.5 зменшить швидкість на 50%, а 1.5 збільшить її на 50%.</ntconfig.entrydescription.fibrillationspeed>
+  <!-- Gangrene gain rate -->
+  <ntconfig.entryname.gangrenespeed>Швидкість наростання гангрени</ntconfig.entryname.gangrenespeed>
+  <ntconfig.entrydescription.gangrenespeed>Налаштуйте швидкість, з якою змінюється гангрена. Множник 0.5 зменшить швидкість на 50%, а 1.5 збільшить її на 50%.</ntconfig.entrydescription.gangrenespeed>
+  <!-- Maximum fall damage multiplier -->
+  <ntconfig.entryname.falldamageceiling>Множник максимальної шкоди від падіння</ntconfig.entryname.falldamageceiling>
+  <ntconfig.entrydescription.falldamageceiling>‖color:gui.green‖Вимкніть шкоду від падіння, встановивши значення 0.‖end‖\n\nНалаштуйте максимальну шкоду, яку можна отримати від падіння. Множник 0.5 зменшить її на 50%, а 1.5 збільшить на 50%.</ntconfig.entrydescription.falldamageceiling>
+  <!-- Falldamage multiplier -->
+  <ntconfig.entryname.falldamage>Множник шкоди від падіння</ntconfig.entryname.falldamage>
+  <ntconfig.entrydescription.falldamage>‖color:gui.green‖Вимкніть шкоду від падіння, встановивши значення 0.‖end‖\n\nНалаштуйте шкоду, яку можна отримати від падіння. Множник 0.5 зменшить її на 50%, а 1.5 збільшить на 50%.</ntconfig.entrydescription.falldamage>
+  <!-- Falldamage serious injury chance multiplier -->
+  <ntconfig.entryname.falldamageseriousinjurychance>Множник шансу важких травм від падіння</ntconfig.entryname.falldamageseriousinjurychance>
+  <ntconfig.entrydescription.falldamageseriousinjurychance>‖color:gui.green‖Встановіть значення 0, щоб падіння завдавало лише легких ушкоджень.‖end‖\n\nНалаштуйте шанс отримати важкі травми від падіння. Множник 0.5 зменшить шанс на 50%, а 1.5 збільшить його на 50%.</ntconfig.entrydescription.falldamageseriousinjurychance>
+  <!-- Clientside: Show HUI Buttons -->
+  <ntconfig.entryname.DoHUIButtons>Показувати кнопки інструментів Neurotrauma</ntconfig.entryname.DoHUIButtons>
+  <ntconfig.entrydescription.DoHUIButtons>‖color:gui.green‖Налаштування клієнта.‖end‖\n\nДодає до інтерфейсу здоров'я додаткове накладення, на яке можна натиснути, щоб використати зображений предмет. Вимкніть, якщо не збираєтеся ними користуватися й вони вас дратують.</ntconfig.entrydescription.DoHUIButtons>
+  <!-- Deterministic Blood Types -->
+  <ntconfig.entryname.DoDeterministicBloodTypes>Детермінована група крові</ntconfig.entryname.DoDeterministicBloodTypes>
+  <ntconfig.entrydescription.DoDeterministicBloodTypes>Якщо ввімкнено, група крові визначається за іменем персонажа, а не випадково. Це означає, що вона не зміниться між життями, і її не можна перегенерувати.</ntconfig.entrydescription.DoDeterministicBloodTypes>
+  <!-- Character calculations -->
+  <ntconfig.entryname.calculations>Робота моду Neurotrauma</ntconfig.entryname.calculations>
+  <ntconfig.entrydescription.calculations>‖color:gui.red‖Якщо вимкнути, мод перестане працювати належним чином.‖end‖\n\nВимикає обчислення моду на кожному оновленні. Робіть це лише за сильної розсинхронізації чи лагів: без розрахунків NT гра може знову стати придатною для ігри.</ntconfig.entrydescription.calculations>
+  <!-- Vanilla skill check formula -->
+  <ntconfig.entryname.vanillaskillcheck>Ванільна формула перевірки навичок</ntconfig.entryname.vanillaskillcheck>
+  <ntconfig.entrydescription.vanillaskillcheck>Використовувати ванільну формулу перевірки навичок замість зміненої формули Neurotrauma. Фактична різниця: Навичка / ПотрібнаНавичка (NTCS) замінюється на 100 - (ПотрібнаНавичка - Навичка) / 100 (ванільна).</ntconfig.entrydescription.vanillaskillcheck>
+  <!-- Disable bot treatment algorithms -->
+  <ntconfig.entryname.disablebotalgorithms>Вимкнути алгоритми лікування ботів</ntconfig.entryname.disablebotalgorithms>
+  <ntconfig.entrydescription.disablebotalgorithms>Забороняє ботам намагатися лікувати ефекти.\nЦе бажано, бо наразі боти лікують погано.</ntconfig.entrydescription.disablebotalgorithms>
+  <!-- Screams -->
+  <ntconfig.entryname.screams>Крики</ntconfig.entryname.screams>
+  <ntconfig.entrydescription.screams>Якщо ввімкнено, персонажі можуть кричати від сильного болю.</ntconfig.entrydescription.screams>
+  <!-- Organ rejection -->
+  <ntconfig.entryname.organrejection>Відторгнення органів</ntconfig.entryname.organrejection>
+  <ntconfig.entrydescription.organrejection>Якщо ввімкнено, пересаджений орган може бути відторгнутий.\n\nЧим вищий імунітет пацієнта на момент пересадки, тим вищий шанс відторгнення.</ntconfig.entrydescription.organrejection>
+  <!-- Fractures remove casts -->
+  <ntconfig.entryname.fracturesremovecasts>Переломи знімають гіпс</ntconfig.entryname.fracturesremovecasts>
+  <ntconfig.entrydescription.fracturesremovecasts>Якщо ввімкнено, шкода, що зламала б кінцівку в гіпсі, замість цього зніме гіпс і знову зламає кінцівку.</ntconfig.entrydescription.fracturesremovecasts>
+  <!-- Fancy Gibbing -->
+  <ntconfig.entryname.fancygibbing>Ефектне розчленування</ntconfig.entryname.fancygibbing>
+  <ntconfig.entrydescription.fancygibbing>Коли людина гине так, що її тіло розірвало (вибух, відірвана голова тощо), на екрані з'являються бризки крові. На слабких комп'ютерах може погіршити FPS.</ntconfig.entrydescription.fancygibbing>
+  <!-- NPC Consent Required -->
+  <ntconfig.entryname.consentrequiredextra>Потреба в згоді НПС на медичні дії</ntconfig.entryname.consentrequiredextra>
+  <ntconfig.entrydescription.consentrequiredextra>Вбудований мод про згоду.\nЯкщо ввімкнено, НПС поза вашою командою чи підводним човном місії дратуватимуться від медичних втручань.</ntconfig.entrydescription.consentrequiredextra>
+  <!-- Excluded creatures that abuse the fall damage mechanic -->
+  <ntconfig.entryname.creaturenofalldamage>Істоти, що зловживають механікою шкоди від падіння (винятки)</ntconfig.entryname.creaturenofalldamage>
+  <ntconfig.style.creaturenofalldamage>SpeciesName,SpeciesName</ntconfig.style.creaturenofalldamage>
+  <ntconfig.entrydescription.creaturenofalldamage>Деякі істоти зловживають розрахунками шкоди від падіння так, що завдають надмірної шкоди; для істот зі списку шкода зменшується, щоб це компенсувати.\n\nМожна додавати чи видаляти істот, налаштовуючи список на свій розсуд. Налагоджувальна команда `nt_listcreatures` виводить SpeciesName істот, для яких ви вносите зміни у своїй грі.\n\nПовідомляйте на сервері Discord про інших істот, що зловживають шкодою від падіння, щоб покращити цей стандартний список.</ntconfig.entrydescription.creaturenofalldamage>
+  <!-- =================== Scanner Settings =================== -->
+  <ntconfig.entryname.header2>Налаштування сканера</ntconfig.entryname.header2>
+  <!-- Colored Scanner -->
+  <ntconfig.entryname.enablecoloredscanner>Кольоровий сканер</ntconfig.entryname.enablecoloredscanner>
+  <ntconfig.entrydescription.enablecoloredscanner>Вмикає кольорові текстові повідомлення сканера здоров'я.</ntconfig.entrydescription.enablecoloredscanner>
+  <!-- Low-Medium Text Threshold -->
+  <ntconfig.entryname.lowmedthreshold>Межа тексту: низький-середній</ntconfig.entryname.lowmedthreshold>
+  <ntconfig.entrydescription.lowmedthreshold>Де закінчується колір низького прогресу й починається колір середнього.</ntconfig.entrydescription.lowmedthreshold>
+  <!-- Medium-High Text Threshold -->
+  <ntconfig.entryname.medhighthreshold>Межа тексту: середній-високий</ntconfig.entryname.medhighthreshold>
+  <ntconfig.entrydescription.medhighthreshold>Де закінчується колір середнього прогресу й починається колір високого.</ntconfig.entrydescription.medhighthreshold>
+  <!-- Base Text Color -->
+  <ntconfig.entryname.basecolor>Базовий колір тексту</ntconfig.entryname.basecolor>
+  <ntconfig.style.basecolor>R,G,B</ntconfig.style.basecolor>
+  <ntconfig.entrydescription.basecolor>Колір тексту сканера.</ntconfig.entrydescription.basecolor>
+  <!-- Name Text Color -->
+  <ntconfig.entryname.namecolor>Колір тексту імен</ntconfig.entryname.namecolor>
+  <ntconfig.style.namecolor>R,G,B</ntconfig.style.namecolor>
+  <ntconfig.entrydescription.namecolor>Колір тексту сканера для імен гравців.</ntconfig.entrydescription.namecolor>
+  <!-- Low Priority Color -->
+  <ntconfig.entryname.lowcolor>Колір низького пріоритету</ntconfig.entryname.lowcolor>
+  <ntconfig.style.lowcolor>R,G,B</ntconfig.style.lowcolor>
+  <ntconfig.entrydescription.lowcolor>Колір тексту сканера для ефектів із низьким прогресом.</ntconfig.entrydescription.lowcolor>
+  <!-- Medium Priority Color -->
+  <ntconfig.entryname.medcolor>Колір середнього пріоритету</ntconfig.entryname.medcolor>
+  <ntconfig.style.medcolor>R,G,B</ntconfig.style.medcolor>
+  <ntconfig.entrydescription.medcolor>Колір тексту сканера для ефектів із середнім прогресом.</ntconfig.entrydescription.medcolor>
+  <!-- High Priority Color -->
+  <ntconfig.entryname.highcolor>Колір високого пріоритету</ntconfig.entryname.highcolor>
+  <ntconfig.style.highcolor>R,G,B</ntconfig.style.highcolor>
+  <ntconfig.entrydescription.highcolor>Колір тексту сканера для ефектів із високим прогресом.</ntconfig.entrydescription.highcolor>
+  <!-- Vital Priority Color -->
+  <ntconfig.entryname.vitalcolor>Колір життєво важливого пріоритету</ntconfig.entryname.vitalcolor>
+  <ntconfig.style.vitalcolor>R,G,B</ntconfig.style.vitalcolor>
+  <ntconfig.entrydescription.vitalcolor>Колір тексту сканера для життєво важливих ефектів (артеріальна кровотеча, травматична ампутація).</ntconfig.entrydescription.vitalcolor>
+  <!-- Removed Organ Color -->
+  <ntconfig.entryname.removalcolor>Колір вилучених органів</ntconfig.entryname.removalcolor>
+  <ntconfig.style.removalcolor>R,G,B</ntconfig.style.removalcolor>
+  <ntconfig.entrydescription.removalcolor>Колір тексту сканера для вилучених органів (серце вилучено, ампутація ноги).</ntconfig.entrydescription.removalcolor>
+  <!-- Custom Category Color -->
+  <ntconfig.entryname.customcolor>Колір власної категорії</ntconfig.entryname.customcolor>
+  <ntconfig.style.customcolor>R,G,B</ntconfig.style.customcolor>
+  <ntconfig.entrydescription.customcolor>Колір тексту сканера для власної категорії.</ntconfig.entrydescription.customcolor>
+  <!-- Included Vital Afflictions -->
+  <ntconfig.entryname.vitalcategory>Включені життєво важливі ефекти</ntconfig.entryname.vitalcategory>
+  <ntconfig.style.vitalcategory>identifier,identifier</ntconfig.style.vitalcategory>
+  <ntconfig.entrydescription.vitalcategory>Можна додавати чи видаляти ефекти, налаштовуючи список на свій розсуд.</ntconfig.entrydescription.vitalcategory>
+  <!-- Included Removal Affictions -->
+  <ntconfig.entryname.removalcategory>Включені ефекти вилучення</ntconfig.entryname.removalcategory>
+  <ntconfig.style.removalcategory>identifier,identifier</ntconfig.style.removalcategory>
+  <ntconfig.entrydescription.removalcategory>Можна додавати чи видаляти ефекти, налаштовуючи список на свій розсуд.</ntconfig.entrydescription.removalcategory>
+  <!-- Custom Affliction Category -->
+  <ntconfig.entryname.customcategory>Власна категорія ефектів</ntconfig.entryname.customcategory>
+  <ntconfig.style.customcategory>identifier,identifier</ntconfig.style.customcategory>
+  <ntconfig.entrydescription.customcategory>Можна додавати чи видаляти ефекти, налаштовуючи список на свій розсуд.</ntconfig.entrydescription.customcategory>
+  <!-- Ignored Afflictions -->
+  <ntconfig.entryname.ignoredcategory>Ігноровані ефекти</ntconfig.entryname.ignoredcategory>
+  <ntconfig.style.ignoredcategory>identifier,identifier</ntconfig.style.ignoredcategory>
+  <ntconfig.entrydescription.ignoredcategory>Ефекти з цієї категорії сканер здоров'я ігноруватиме.</ntconfig.entrydescription.ignoredcategory>
+  <ntconfigname_debugmode>Режим налагодження</ntconfigname_debugmode>
+  <ntconfigdescription_debugmode>БІЛЬШЕ ЛОГІВ! Корисно, якщо ви налагоджуєте або розробляєте доповнення.</ntconfigdescription_debugmode>
+  <!-- =================== Common Item Price Multipliers =================== -->
+  <ntconfig.entryname.header3>Множники цін на звичайні предмети</ntconfig.entryname.header3>
+  <!-- Morphine -->
+  <ntconfig.entryname.itemprice_antidama1>Морфін</ntconfig.entryname.itemprice_antidama1>
+  <!-- Gypsum -->
+  <ntconfig.entryname.itemprice_gypsum>Гіпс</ntconfig.entryname.itemprice_gypsum>
+  <!-- Suture -->
+  <ntconfig.entryname.itemprice_suture>Хірургічні шви</ntconfig.entryname.itemprice_suture>
+  <!-- Tourniquet -->
+  <ntconfig.entryname.itemprice_tourniquet>Турнікет</ntconfig.entryname.itemprice_tourniquet>
+  <!-- Needle -->
+  <ntconfig.entryname.itemprice_needle>Голка</ntconfig.entryname.itemprice_needle>
+  <!-- Drainage -->
+  <ntconfig.entryname.itemprice_drainage>Дренаж</ntconfig.entryname.itemprice_drainage>
+  <!-- Gel Coolant Pack -->
+  <ntconfig.entryname.itemprice_gelipack>Гіпотермічний пакет</ntconfig.entryname.itemprice_gelipack>
+  <!-- Antibiotic Ointment -->
+  <ntconfig.entryname.itemprice_ointment>Антибіотична мазь</ntconfig.entryname.itemprice_ointment>
+  <!-- Bandage -->
+  <ntconfig.entryname.itemprice_antibleeding1>Бинти</ntconfig.entryname.itemprice_antibleeding1>
+  <!-- Plastiseal -->
+  <ntconfig.entryname.itemprice_antibleeding2>Plastiseal</ntconfig.entryname.itemprice_antibleeding2>
+  <!-- Blood Packs -->
+  <ntconfig.entryname.itemprice_bloodpacks>Контейнери з кров'ю</ntconfig.entryname.itemprice_bloodpacks>
+  <!-- Empty Blood Pack -->
+  <ntconfig.entryname.itemprice_emptybloodpack>Порожній контейнер для крові</ntconfig.entryname.itemprice_emptybloodpack>
+  <!-- Osteosynthesis Implants -->
+  <ntconfig.entryname.itemprice_osteosynthesisimplants>Імпланти для остеосинтезу</ntconfig.entryname.itemprice_osteosynthesisimplants>
+  <!-- Spinal Cord Implants -->
+  <ntconfig.entryname.itemprice_spinalimplant>Імпланти хребетного стовпа</ntconfig.entryname.itemprice_spinalimplant>
+  <!-- =================== Bodypart Price Multipliers =================== -->
+  <ntconfig.entryname.header4>Множники цін на частини тіла</ntconfig.entryname.header4>
+  <!-- Arms -->
+  <ntconfig.entryname.itemprice_arms>Руки</ntconfig.entryname.itemprice_arms>
+  <!-- Legs -->
+  <ntconfig.entryname.itemprice_legs>Ноги</ntconfig.entryname.itemprice_legs>
+  <!-- Bionic Arms -->
+  <ntconfig.entryname.itemprice_bionicarms>Біонічні руки</ntconfig.entryname.itemprice_bionicarms>
+  <!-- Bionic Legs -->
+  <ntconfig.entryname.itemprice_bioniclegs>Біонічні ноги</ntconfig.entryname.itemprice_bioniclegs>
+  <!-- Liver Transplant -->
+  <ntconfig.entryname.itemprice_livertransplant>Трансплантат печінки</ntconfig.entryname.itemprice_livertransplant>
+  <!-- Lung Transplant -->
+  <ntconfig.entryname.itemprice_lungtransplant>Трансплантат легенів</ntconfig.entryname.itemprice_lungtransplant>
+  <!-- Kidney Transplant -->
+  <ntconfig.entryname.itemprice_kidneytransplant>Трансплантат нирки</ntconfig.entryname.itemprice_kidneytransplant>
+  <!-- Heart Transplant -->
+  <ntconfig.entryname.itemprice_hearttransplant>Трансплантат серця</ntconfig.entryname.itemprice_hearttransplant>
+  <!-- =================== Gear Price Multipliers =================== -->
+  <ntconfig.entryname.header5>Множники цін на спорядження</ntconfig.entryname.header5>
+  <!-- Health Scanner -->
+  <ntconfig.entryname.itemprice_healthscanner>Сканер здоров'я</ntconfig.entryname.itemprice_healthscanner>
+  <!-- Hematology Analyzer -->
+  <ntconfig.entryname.itemprice_bloodanalyzer>Гематологічний аналізатор</ntconfig.entryname.itemprice_bloodanalyzer>
+  <!-- Manual Defibrillator -->
+  <ntconfig.entryname.itemprice_defibrillator>Ручний дефібрилятор</ntconfig.entryname.itemprice_defibrillator>
+  <!-- Automated External Defibrillator -->
+  <ntconfig.entryname.itemprice_aed>Автоматичний зовнішній дефібрилятор</ntconfig.entryname.itemprice_aed>
+  <!-- BVM -->
+  <ntconfig.entryname.itemprice_bvm>Мішок Амбу</ntconfig.entryname.itemprice_bvm>
+  <!-- AutoPulse -->
+  <ntconfig.entryname.itemprice_autocpr>Автопульс</ntconfig.entryname.itemprice_autocpr>
+  <!-- Refrigerated Crate -->
+  <ntconfig.entryname.itemprice_organcrate>Холодильний ящик</ntconfig.entryname.itemprice_organcrate>
+  <!-- Refrigerated Container -->
+  <ntconfig.entryname.itemprice_organtoolbox>Холодильний контейнер</ntconfig.entryname.itemprice_organtoolbox>
+  <!-- Medical Container -->
+  <ntconfig.entryname.itemprice_medtoolbox>Медичний контейнер</ntconfig.entryname.itemprice_medtoolbox>
+  <!-- Surgery Toolbox -->
+  <ntconfig.entryname.itemprice_surgerytoolbox>Ящик для хірургічних інструментів</ntconfig.entryname.itemprice_surgerytoolbox>
+  <!-- Surgery Toolbox (Kit) -->
+  <ntconfig.entryname.itemprice_surgerytoolboxset>Ящик для хірургічних інструментів (набір)</ntconfig.entryname.itemprice_surgerytoolboxset>
+  <!-- Medical Starter Crate -->
+  <ntconfig.entryname.itemprice_medstartercrate>Стартовий медичний набір</ntconfig.entryname.itemprice_medstartercrate>
+  <!-- Bodybag -->
+  <ntconfig.entryname.itemprice_bodybag>Мішок для трупа</ntconfig.entryname.itemprice_bodybag>
+  <!-- Stasis Bag -->
+  <ntconfig.entryname.itemprice_stasisbag>Стазис-мішок</ntconfig.entryname.itemprice_stasisbag>
+  <!-- Wheelchair -->
+  <ntconfig.entryname.itemprice_wheelchair>Інвалідний візок</ntconfig.entryname.itemprice_wheelchair>
+  <!-- Analgesic Tank -->
+  <ntconfig.entryname.itemprice_analgesictank>Балон з анальгетиками</ntconfig.entryname.itemprice_analgesictank>
+  <!-- Toxin Filter -->
+  <ntconfig.entryname.itemprice_toxfilter>Токсинний фільтр</ntconfig.entryname.itemprice_toxfilter>
+  <!-- Dialyzer -->
+  <ntconfig.entryname.itemprice_dialyzer>Діалізатор</ntconfig.entryname.itemprice_dialyzer>
+  <!-- =================== Other Medicine Items Price Multipliers =================== -->
+  <ntconfig.entryname.header6>Множники цін на інші медичні предмети</ntconfig.entryname.header6>
+  <!-- Saline -->
+  <ntconfig.entryname.itemprice_antibloodloss1>Фізрозчин</ntconfig.entryname.itemprice_antibloodloss1>
+  <!-- Opium -->
+  <ntconfig.entryname.itemprice_opium>Опій</ntconfig.entryname.itemprice_opium>
+  <!-- Fentanyl -->
+  <ntconfig.entryname.itemprice_antidama2>Фентаніл</ntconfig.entryname.itemprice_antidama2>
+  <!-- Ringer's Solution -->
+  <ntconfig.entryname.itemprice_ringerssolution>Розчин Рінгера</ntconfig.entryname.itemprice_ringerssolution>
+  <!-- Mannitol -->
+  <ntconfig.entryname.itemprice_mannitol>Манітол</ntconfig.entryname.itemprice_mannitol>
+  <!-- Azathioprine -->
+  <ntconfig.entryname.itemprice_immunosuppressant>Азатіоприн</ntconfig.entryname.itemprice_immunosuppressant>
+  <!-- Thiamine -->
+  <ntconfig.entryname.itemprice_thiamine>Тіамін</ntconfig.entryname.itemprice_thiamine>
+  <!-- Streptokinase -->
+  <ntconfig.entryname.itemprice_streptokinase>Стрептокіназа</ntconfig.entryname.itemprice_streptokinase>
+  <!-- Naloxone -->
+  <ntconfig.entryname.itemprice_antinarc>Налоксон</ntconfig.entryname.itemprice_antinarc>
+  <!-- Broad-Spectrum Antibiotics -->
+  <ntconfig.entryname.itemprice_antibiotics>Антибіотики широкого спектра дії</ntconfig.entryname.itemprice_antibiotics>
+  <!-- Adrenaline -->
+  <ntconfig.entryname.itemprice_adrenaline>Адреналін</ntconfig.entryname.itemprice_adrenaline>
+  <!-- Liquid Oxygenite -->
+  <ntconfig.entryname.itemprice_liquidoxygenite>Рідкий оксигеніт</ntconfig.entryname.itemprice_liquidoxygenite>
+  <!-- Deusizine -->
+  <ntconfig.entryname.itemprice_deusizine>Деусизин</ntconfig.entryname.itemprice_deusizine>
+  <!-- Antibiotic Glue -->
+  <ntconfig.entryname.itemprice_antibleeding3>Антибіотичний клей</ntconfig.entryname.itemprice_antibleeding3>
+  <!-- Methamphetamine -->
+  <ntconfig.entryname.itemprice_meth>Метамфетамін</ntconfig.entryname.itemprice_meth>
+  <!-- Hyperzine -->
+  <ntconfig.entryname.itemprice_hyperzine>Гіперзин</ntconfig.entryname.itemprice_hyperzine>
+  <!-- Haloperidol -->
+  <ntconfig.entryname.itemprice_antipsychosis>Галоперидол</ntconfig.entryname.itemprice_antipsychosis>
+  <!-- Anaparalyzant -->
+  <ntconfig.entryname.itemprice_antiparalysis>Анапаралізант</ntconfig.entryname.itemprice_antiparalysis>
+  <!-- Nitroglycerin -->
+  <ntconfig.entryname.itemprice_nitroglycerin>Нітрогліцерин</ntconfig.entryname.itemprice_nitroglycerin>
+  <!-- =================== Surgical Tools Price Multipliers =================== -->
+  <ntconfig.entryname.header7>Множники цін на хірургічні інструменти</ntconfig.entryname.header7>
+  <!-- Hemostat -->
+  <ntconfig.entryname.itemprice_advhemostat>Затискач</ntconfig.entryname.itemprice_advhemostat>
+  <!-- Retractors -->
+  <ntconfig.entryname.itemprice_advretractors>Ранорозширювачі</ntconfig.entryname.itemprice_advretractors>
+  <!-- Surgical Drill -->
+  <ntconfig.entryname.itemprice_surgicaldrill>Хірургічна дриль</ntconfig.entryname.itemprice_surgicaldrill>
+  <!-- Surgical Saw -->
+  <ntconfig.entryname.itemprice_surgerysaw>Хірургічна пилка</ntconfig.entryname.itemprice_surgerysaw>
+  <!-- Tweezers -->
+  <ntconfig.entryname.itemprice_tweezers>Пінцет</ntconfig.entryname.itemprice_tweezers>
+  <!-- Trauma Shears -->
+  <ntconfig.entryname.itemprice_traumashears>Парамедичні ножиці</ntconfig.entryname.itemprice_traumashears>
+  <!-- Multipurpose Scalpel -->
+  <ntconfig.entryname.itemprice_advscalpel>Універсальний скальпель</ntconfig.entryname.itemprice_advscalpel>
+  <!-- =================== Item Changes ===================-->
+  <ntconfig.entryname.header8>Налаштування функціональності предметів</ntconfig.entryname.header8>
+  <!-- Osteosynthesis Implant Uses -->
+  <ntconfig.entryname.osteoimplants_uses>Кількість використань імплантів для остеосинтезу</ntconfig.entryname.osteoimplants_uses>
+  <!-- Spinal Cord Implant Uses -->
+  <ntconfig.entryname.spinalimplants_uses>Кількість використань імплантів хребетного стовпа</ntconfig.entryname.spinalimplants_uses>
+  <!-- Enable Sodium Nitroprusside -->
+  <ntconfig.entryname.donitroprusside>Увімкнути нітропрусид натрію</ntconfig.entryname.donitroprusside>
+  <ntconfig.entrydescription.donitroprusside>Цей параметр можна змінювати будь-коли. \n\n‖color:gui.green‖Увімкнено:‖end‖ нітропрусид натрію можна знаходити, купувати та виготовляти. \n\n‖color:gui.red‖Вимкнено:‖end‖ нітропрусид натрію не можна знаходити, купувати чи виготовляти.</ntconfig.entrydescription.donitroprusside>
+  <!-- Enable Organ Scalpels -->
+  <ntconfig.entryname.doorganscalpels>Увімкнути скальпелі для органів</ntconfig.entryname.doorganscalpels>
+  <ntconfig.entrydescription.doorganscalpels>Цей параметр можна змінювати будь-коли. \n\n‖color:gui.green‖Увімкнено:‖end‖ скальпелі для органів можна знаходити, купувати та виготовляти. \n\n‖color:gui.red‖Вимкнено:‖end‖ скальпелі для органів не можна знаходити, купувати чи виготовляти.\n\nНа універсальний скальпель це налаштування не поширюється.</ntconfig.entrydescription.doorganscalpels>
+  <!-- Enable Additional Surgery Table Healing -->
+  <ntconfig.entryname.surgerytablehealsmore>Додаткове лікування на операційному столі</ntconfig.entryname.surgerytablehealsmore>
+  <ntconfig.entrydescription.surgerytablehealsmore>Цей параметр можна змінювати будь-коли. \n\nОпераційний стіл додатково лікує пошкодження органів Neurotrauma, поки ви на ньому лежите.</ntconfig.entrydescription.surgerytablehealsmore>
+  <!-- =================== Affliction Changes =================== -->
+  <ntconfig.entryname.afflictionchanges>Налаштування функціональності ефектів</ntconfig.entryname.afflictionchanges>
+  <!-- Hardmode Aortic Rupture -->
+  <ntconfig.entryname.hardmodeaorticrupture>Складний розрив аорти</ntconfig.entryname.hardmodeaorticrupture>
+  <ntconfig.entrydescription.hardmodeaorticrupture>Цей параметр можна змінювати будь-коли. \n\n‖color:gui.green‖Увімкнено:‖end‖ для лікування розриву аорти потрібні медичний стент та ендоваскулярний балон; ці предмети також можна знаходити, купувати та виготовляти. \n\n‖color:gui.red‖Вимкнено:‖end‖ розрив аорти лікується лише відкритою / закритою операцією; медичні стенти й ендоваскулярні балони не можна знаходити, купувати чи виготовляти.</ntconfig.entrydescription.hardmodeaorticrupture>
+  <!-- Open Close Tamponade -->
+  <ntconfig.entryname.openclosetamponade>Тампонада: відкрита / закрита операція</ntconfig.entryname.openclosetamponade>
+  <ntconfig.entrydescription.openclosetamponade>Цей параметр можна змінювати будь-коли. \n\n‖color:gui.green‖Увімкнено:‖end‖ тампонаду серця можна вилікувати лише відкритою / закритою операцією. \n\n‖color:gui.red‖Вимкнено:‖end‖ тампонаду серця можна вилікувати лише дренажем під час відкритої / закритої операції.</ntconfig.entrydescription.openclosetamponade>
+  <!-- Additional Matriarch Genes Healing -->
+  <ntconfig.entryname.extramatriarchhealing>Додаткове лікування від генів матріарха</ntconfig.entryname.extramatriarchhealing>
+  <ntconfig.entrydescription.extramatriarchhealing>Цей параметр можна змінювати будь-коли. \n\nГени матріарха молотоголова лікують пошкодження органів Neurotrauma залежно від сили гена.</ntconfig.entrydescription.extramatriarchhealing>
+  <!-- =================== EXPERIMENTAL =================== -->
+  <ntconfigname_header9>Експериментальні налаштування</ntconfigname_header9>
+  <ntconfigname_description1>Налаштування нижче визначають час (у тіках, 60 тіків на секунду) між циклами оновлення. Ефекти розділені на рівні пріоритету залежно від їхньої «важливості». Зміна цих значень може спричинити непередбачувану поведінку, тож змінюйте їх, лише якщо знаєте, що робите!</ntconfigname_description1>
+  <ntconfigname_description2></ntconfigname_description2>
+  <ntconfigname_updateinterval_high>Інтервал оновлення (ефекти високого пріоритету)</ntconfigname_updateinterval_high>
+  <ntconfigname_updateinterval_medium>Інтервал оновлення (ефекти середнього пріоритету)</ntconfigname_updateinterval_medium>
+  <ntconfigname_updateinterval_low>Інтервал оновлення (ефекти низького пріоритету)</ntconfigname_updateinterval_low>
+  <ntconfigname_updateinterval_monster>Інтервал оновлення (монстри)</ntconfigname_updateinterval_monster>
+  <ntconfigdescription_updateinterval_high></ntconfigdescription_updateinterval_high>
+  <ntconfigdescription_updateinterval_medium></ntconfigdescription_updateinterval_medium>
+  <ntconfigdescription_updateinterval_low></ntconfigdescription_updateinterval_low>
+  <ntconfigdescription_updateinterval_monster></ntconfigdescription_updateinterval_monster>
+  <ntconfig.entryname.reviveexcluded>Виключені ефекти для команди Revive</ntconfig.entryname.reviveexcluded>
+  <ntconfig.style.reviveexcluded>identifier,identifier</ntconfig.style.reviveexcluded>
+  <ntconfig.entrydescription.reviveexcluded>Ефекти з цього списку ‖color:gui.red‖не‖end‖ будуть видалені під час використання команди Revive.</ntconfig.entrydescription.reviveexcluded>
+</infotexts>

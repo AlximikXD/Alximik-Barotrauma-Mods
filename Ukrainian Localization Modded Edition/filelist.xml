@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Ukrainian Localization Modded Edition" steamworkshopid="3409736669" corepackage="false" modversion="1.1.1" gameversion="1.7.7.0" installtime="1737832743">
+<contentpackage name="Ukrainian Localization Modded Edition" steamworkshopid="3409736669" corepackage="false" modversion="1.3.1" gameversion="1.7.7.0" installtime="1737832743">
   <NPCConversations file="%ModDir%/NpcConversations/NpcConversations_Ukrainian.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanilla.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
@@ -7,6 +7,10 @@
   <Text file="%ModDir%/Texts/UkrainianVanillaEndgame.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaNew.xml" />
+  <!-- Ukrainian DLCCompanionUpdate W.I.P. -->
+  <Text file="%ModDir%/Texts/UkrainianDLCCompanionUpdate.xml" />
+  <!-- Ukrainian DLC W.I.P. -->
+  <Text file="%ModDir%/DLC/UkrainianDLC.xml" />
   <Text file="%ModDir%/Mods/MoreLevelContent.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Missions.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Structures.xml" />
@@ -20,13 +24,16 @@
   <Text file="%ModDir%/Mods/DynamicEuropa/Overrides.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/HungryEuropansFiles.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/SpeacialCharactersEventText.xml" />
-  <Text file="%ModDir%/Mods/Neurotrauma/Neurotrauma.xml" />
+  <!-- Neurotrauma CS & Neurotrauma Addons START -->
+  <!-- W.I.P. -->
+  <Text file="%ModDir%/Mods/Neurotrauma CS/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/NTCyberneticsEnchanced/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/NTSymbiote/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/NTSurgeryPlus/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/NTPharmacy/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/NTPharmacy/Overrides.xml" />
   <Text file="%ModDir%/Mods/NTEyes/Ukrainian.xml" />
+  <!-- Neurotrauma CS & Neurotrauma Addons END -->
   <Text file="%ModDir%/Mods/TraumaticPresence/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/Overrides.xml" />
