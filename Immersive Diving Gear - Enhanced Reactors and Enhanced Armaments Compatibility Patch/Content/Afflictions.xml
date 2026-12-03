@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Override>
   <Afflictions>
-<Affliction name="Pressurized (6500m)" identifier="pressure6500" description="" showiconthreshold="0" showicontoothersthreshold="0" showinhealthscannerthreshold="0" type="pressurization" limbspecific="false" indicatorlimb="Torso" maxstrength="66" healableinmedicalclinic="false" iconcolors="200,200,200,255;200,200,200,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;30,255,30,255">
+<Affliction name="" identifier="pressure6500" description="" showiconthreshold="0" showicontoothersthreshold="0" showinhealthscannerthreshold="0" type="pressurization" limbspecific="false" indicatorlimb="Torso" maxstrength="66" healableinmedicalclinic="false" iconcolors="200,200,200,255;200,200,200,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;60,140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;140,195,255;30,255,30,255">
       <Effect minstrength="0" maxstrength="5" strengthchange="0.0">
         <!-- decrease the affliction if the character doesn't have the "sealed" tag -->
         <StatusEffect type="OnActive" target="Character" multiplyafflictionsbymaxvitality="true">

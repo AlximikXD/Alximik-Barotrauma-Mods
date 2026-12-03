@@ -14,7 +14,7 @@
       <Price storeidentifier="merchantarmory" sold="true" minavailable="0" maxavailable="3" />
     </Price>
     <InventoryIcon texture="%ModDir:2764968387%/Weapons/grenades.png" sourcerect="214,74,60,60" origin="0.5,0.5" />
-    <Sprite texture="grenades.png" depth="0.55" sourcerect="145,77,64,34" origin="0.5,0.5" />
+    <Sprite texture="%ModDir:2764968387%/Weapons/grenades.png" depth="0.55" sourcerect="145,77,64,34" origin="0.5,0.5" />
     <Body width="64" height="34" density="35" />
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="50" />

@@ -120,7 +120,7 @@
 			</StatusEffect>
 			</Wearable>
 		</Item>
-		<!-- Removed CBRN suit -->
+		<!-- Deprecated CBRN suit -->
 		<!--<Item name="" identifier="scp_sevasuit" description="" category="Equipment" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
 			<PreferredContainer primary="armcab" />
 			<Price baseprice="1200" displaynonempty="true" sold="false" />
