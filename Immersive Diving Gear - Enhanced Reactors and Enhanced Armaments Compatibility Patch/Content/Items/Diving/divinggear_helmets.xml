@@ -1312,7 +1312,7 @@
 							<Conditional condition="lte 3.0" targetcontaineditem="true"/>
 							<Conditional timeframe="1"/>
 							<Conditional IsLocalPlayer="true" targetcontainer="true"/>
-							<Sound file="%ModDir:2764968387%/Sounds/suitalarm.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
+							<Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
 						</StatusEffect>
 					</Containable>
 				</SubContainer>
@@ -1320,7 +1320,7 @@
 					<Conditional HasStatusTag="neq sealed" targetcontainer="true"/>
 					<Conditional timeframe="1"/>
 					<Conditional IsLocalPlayer="true" targetcontainer="true"/>
-					<Sound file="%ModDir:2764968387%/Sounds/suitalarm.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
+					<Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
 				</StatusEffect>
 			</ItemContainer>
 		</Item>
@@ -1555,7 +1555,7 @@
 							<Conditional condition="lte 3.0" targetcontaineditem="true"/>
 							<Conditional timeframe="1"/>
 							<Conditional IsLocalPlayer="true" targetcontainer="true"/>
-							<Sound file="%ModDir:2764968387%/Sounds/suitalarm.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
+							<Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
 						</StatusEffect>
 					</Containable>
 				</SubContainer>
@@ -1563,7 +1563,7 @@
 					<Conditional HasStatusTag="neq sealed" targetcontainer="true"/>
 					<Conditional timeframe="1"/>
 					<Conditional IsLocalPlayer="true" targetcontainer="true"/>
-					<Sound file="%ModDir:2764968387%/Sounds/suitalarm.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
+					<Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true" frequencymultiplier="1.8"/>
 				</StatusEffect>
 			</ItemContainer>
 			<aitarget maxsightrange="1500"/>
