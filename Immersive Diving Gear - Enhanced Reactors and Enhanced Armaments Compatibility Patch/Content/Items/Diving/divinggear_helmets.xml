@@ -1404,7 +1404,12 @@
 						<LightTexture texture="Content/Lights/divinghelmetlight.png" origin="0.05, 0.5" size="1.0,1.0"/>
 					</LightComponent>
 				</sprite>
-				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="contamination" probabilitymultiplier="0" damagesound="armourmedimpact"/>
+				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="explosiondamage" damagemultiplier="0.75" damagesound="LimbArmor" deflectprojectiles="true" />
+				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,gunshotwound,bitewounds,lacerations,bleeding" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
+				<damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.5" damagesound="" deflectprojectiles="true" />
+				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,contaminated" damagemultiplier="0.6" damagesound="LimbArmor" />
+				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="huskinfection" probabilitymultiplier="0.5" damagesound="LimbArmor" />
+				<damagemodifier armorsector="0.0,360.0" afflictionidentifiers="overheating" damagemultiplier="0.5" />
 			</Wearable>
 		</Item>
 		<!-- Diving Helmet (Liquidator) -->
