@@ -394,9 +394,9 @@
 				<SkillModifier skillidentifier="mechanical" skillvalue="-50"/>
 				<SkillModifier skillidentifier="electrical" skillvalue="-75"/>
 				<!-- no HMG stun -->
-				<StatusEffect type="OnWearing" target="Character" interval="0.9" disabledeltatime="true">
+				<!-- <StatusEffect type="OnWearing" target="Character" interval="0.9" disabledeltatime="true">
 					<Affliction identifier="recoilstabilized" amount="1" />
-				</StatusEffect>
+				</StatusEffect> -->
 				<!-- TAGS -->
 				<!-- tag the character with "hassuit" if it's a player and wearing a diving suit + diving helmet and apply the corresponding pressure protection affliction -->
 				<StatusEffect type="OnWearing" target="Character" tags="hassuit" interval="0.1" duration="0.2">
