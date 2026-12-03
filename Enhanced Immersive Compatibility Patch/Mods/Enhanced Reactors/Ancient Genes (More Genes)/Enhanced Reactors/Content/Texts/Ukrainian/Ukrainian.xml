@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Ukrainian" nowhitespace="false" translatedname="Українська">
+  <!-- Items -->
+  <!-- Bots Cyborg Helmet -->
+  <entityname.botcyborghelmet>Кіборгівський головний модуль:R1</entityname.botcyborghelmet>
+  <!-- Bots Cyborg Helmet Description -->
+  <entityname.botcyborghelmet.description>Кіборгівський головний модуль, що поєднує людські технології та інопланетну енергетичну систему. Внутрішній оксигенітовий пристрій постачає кисень, тож зовнішнє постачання кисню не потрібне. Має вбудовані режим тепловізора та режим медичного сканування. Обережно: обладнання може завдати власнику серйозних травм, якщо в нього немає кіборгівських генів.</entityname.botcyborghelmet.description>
+</infotexts>

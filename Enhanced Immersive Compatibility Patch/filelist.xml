@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Enhanced Immersive Compatibility Patch" modversion="1.0.0" corepackage="False">
+  <Dependency identifier="Enhanced Reactors" names="Enhanced Reactors" ids="3045796581" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Enhanced Armaments" names="Enhanced Armaments" ids="2764968387" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Immersive Ammunition Boxes" names="Immersive Ammunition Boxes" ids="3089776991" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Immersive Ignitables" names="Immersive Ignitables" ids="3217556378" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Immersive Diving Gear" names="Immersive Diving Gear" ids="3074045632" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Immersive Repairs" names="Immersive Repairs" ids="3114087512" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Baroverhaul" names="Baroverhaul" ids="3279470465" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="More Unique Weapons (v1.1) [ENRU]" names="More Unique Weapons (v1.1) [ENRU]" ids="3249374240" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Ancient Genes (More Genes)" names="Ancient Genes (More Genes)" ids="3812632851" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Anomalous Artefacts" names="Anomalous Artefacts" ids="3169653196" SteamAppIds="" isoptional="True" order="Above" />
+  <!-- Baroverhaul - Enhanced Immersive Patch W.I.P. -->
+  <!-- <Conditional dependencies="ne C" /> -->
+  <FileGroup>
+    <Conditional dependencies="Baroverhaul, Enhanced Reactors, Immersive Repairs, Immersive Diving Gear, Immersive Ammunition Boxes, Immersive Ignitables" operator="and" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Assistant/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Captain/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Engineer/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Medic/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Mechanic/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Security/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Exosuits/Items.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/ammunition.xml" />
+    <Item file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Factions/Items.xml" />
+    <Talents file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Talents/Doctor/TalentsDoctor.xml" />
+    <Talents file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Talents/Engineer/TalentsEngineer.xml" />
+    <Talents file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Talents/Mechanic/TalentsMechanic.xml" />
+    <Talents file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Talents/Security/TalentsSecurity.xml" />
+    <TalentTrees file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Items/Talents/TalentTrees.xml" />
+    <Text file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Texts/English/English.xml" />
+    <Text file="%ModDir%/Mods/Baroverhaul/Enhanced Immersive/Content/Texts/Ukrainian/Ukrainian.xml" />
+  </FileGroup>
+  <!-- Immersive Diving Gear - Enhanced Reactors and Enhanced Armaments Compatibility Patch W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Immersive Diving Gear, Enhanced Reactors, Enhanced Armaments" operator="and" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Diving/divinggear_helmets.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Diving/divinggear_suits.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Jobgear/Engineer/engineer_gear.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Jobgear/Engineer/engineer_talent_items.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Jobgear/misc.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Weapons/explosives.xml" />
+    <Item file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Items/Weapons/railgunshells.xml" />
+    <Afflictions file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Afflictions.xml"/>
+    <Text file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Texts/English/English.xml" />
+    <Text file="%ModDir%/Mods/Immersive Diving Gear/Enhanced Reactors and Enhanced Armaments/Content/Texts/Ukrainian/Ukrainian.xml" />
+  </FileGroup>
+  <!-- Enhanced Reactors - Ancient Genes (More Genes) Compatibility Patch W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Enhanced Reactors, Ancient Genes (More Genes)" operator="and" />
+    <Item file="%ModDir%/Mods/Enhanced Reactors/Ancient Genes (More Genes)/Enhanced Reactors/Content/Items/Diving/divinggear_helmets.xml" />
+    <Item file="%ModDir%/Mods/Enhanced Reactors/Ancient Genes (More Genes)/Enhanced Reactors/Content/Items/Diving/divinggear_suits.xml" />
+    <Text file="%ModDir%/Mods/Enhanced Reactors/Ancient Genes (More Genes)/Enhanced Reactors/Content/Texts/English/English.xml" />
+    <Text file="%ModDir%/Mods/Enhanced Reactors/Ancient Genes (More Genes)/Enhanced Reactors/Content/Texts/Ukrainian/Ukrainian.xml" />
+  </FileGroup>
+  <!-- Enhanced Reactors - More Unique Weapons (v1.1) [ENRU] Compatibility Patch W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Enhanced Reactors, More Unique Weapons (v1.1) [ENRU]" operator="and" />
+    <Item file="%ModDir%/Mods/Enhanced Reactors/More Unique Weapons (v1.1) [ENRU]/Enhanced Reactors/Content/Items/Weapons/Weapon.xml" />
+  </FileGroup>
+</contentpackage>

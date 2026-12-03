@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <!-- Items -->
+  <!-- Bots Diving Helmets -->
+  <entityname.botpucsdivingsuithelmet>Bot Diving Helmet (PUCS)</entityname.botpucsdivingsuithelmet>
+  <entityname.bothazmatdivingsuithelmet>Bot Diving Helmet (Hazmat)</entityname.bothazmatdivingsuithelmet>
+  <entityname.botrenegadedivingsuithelmet>Bot Diving Helmet (Renegade)</entityname.botrenegadedivingsuithelmet>
+  <entityname.botcombathardsuithelmet>Bot Diving Helmet (Combat Hardsuit)</entityname.botcombathardsuithelmet>
+  <entityname.botinterceptordivingsuithelmet>Bot Diving Helmet (Interceptor)</entityname.botinterceptordivingsuithelmet>
+  <entityname.botliquidatordivingsuithelmet>Bot Diving Helmet (Liquidator)</entityname.botliquidatordivingsuithelmet>
+  <!-- Diving Helmets -->
+  <entityname.pucsdivingsuithelmet>Diving Helmet (PUCS)</entityname.pucsdivingsuithelmet>
+  <entityname.hazmatdivingsuithelmet>Diving Helmet (Hazmat)</entityname.hazmatdivingsuithelmet>
+  <entityname.renegadedivingsuithelmet>Diving Helmet (Renegade)</entityname.renegadedivingsuithelmet>
+  <entityname.combathardsuithelmet>Diving Helmet (Combat Hardsuit)</entityname.combathardsuithelmet>
+  <entityname.interceptordivingsuithelmet>Diving Helmet (Interceptor)</entityname.interceptordivingsuithelmet>
+  <entityname.liquidatorsuithelmet>Diving Helmet (Liquidator)</entityname.liquidatorsuithelmet>
+  <!-- W.I.P. -->
+  <!-- Afflictions -->
+  <afflictionname.pressure6500>Pressurized (6500m)</afflictionname.pressure6500>
+	<!--Cheap Railgun Shells-->
+  <entityname.scp_railgunthermoshell_cheap>Thermonuclear Railgun Shell (cheap)</entityname.scp_railgunthermoshell_cheap>
+  <entitydescription.scp_railgunthermoshell_cheap>A heavy shell utilizing a sophisticated implosion type fusion payload for unsurpassable explosive potential, however as a result it has gained a very infamous reputation for being nigh suicide to use. Cheaply crafted by a talented engineer.</entitydescription.scp_railgunthermoshell_cheap>
+  <entityname.scp_railgunerdshell_cheap>Irradiator Railgun Shell (cheap)</entityname.scp_railgunerdshell_cheap>
+  <entitydescription.scp_railgunerdshell_cheap>An unwieldly shell designed to emit an extremely high amount of neutron radiation for a fraction of a second, the resulting immense radiation exposure, material penetration and area contamination invariably fatal to anyone without significant protection. Truely an instrument of suffering. Cheaply crafted by a talented engineer.</entitydescription.scp_railgunerdshell_cheap>
+  <entityname.scp_railgunnukemirvshell_cheap>Railgun Nuclear MIRV Shell (cheap)</entityname.scp_railgunnukemirvshell_cheap>
+  <entitydescription.scp_railgunnukemirvshell_cheap>A railgun shell that houses 6 low yield Fission warheads, separating from the main shell and dispersing, making it extremely effective against large groups and medium subs. Cheaply crafted by a talented engineer.</entitydescription.scp_railgunnukemirvshell_cheap>
+</infotexts>
