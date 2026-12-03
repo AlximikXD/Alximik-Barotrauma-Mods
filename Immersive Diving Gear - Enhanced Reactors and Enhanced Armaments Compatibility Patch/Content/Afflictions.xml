@@ -458,7 +458,7 @@
           <Conditional HasStatusTag="neq sonarprotection" />
         </StatusEffect>-->
 	</Effect>
-      <Effect minstrength="60" maxstrength="66" strengthchange="0.0">
+      <Effect minstrength="65" maxstrength="66" strengthchange="0.0">
         <!-- apply pressure protection to the character -->
         <StatusEffect type="OnActive" target="Character" tags="pressurized" PressureProtection="6500.0" setvalue="true" duration="0.1" disabledeltatime="true" />
         <!-- damage the character and fully remove the affliction if the character doesn't have the "hassuit" tag -->
