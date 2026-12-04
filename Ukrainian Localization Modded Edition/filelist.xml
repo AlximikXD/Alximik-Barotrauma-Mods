@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <contentpackage name="Ukrainian Localization Modded Edition" steamworkshopid="3409736669" corepackage="false" modversion="1.3.1" gameversion="1.7.7.0" installtime="1737832743">
+  <Dependency identifier="Hungry Europans" names="Hungry Europans" ids="2954998725" SteamAppIds="" isoptional="True" order="None" />
   <NPCConversations file="%ModDir%/NpcConversations/NpcConversations_Ukrainian.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanilla.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
@@ -8,9 +9,9 @@
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaNew.xml" />
   <!-- Ukrainian DLCCompanionUpdate W.I.P. -->
-  <Text file="%ModDir%/Texts/UkrainianDLCCompanionUpdate.xml" />
+  <!-- <Text file="%ModDir%/Texts/UkrainianDLCCompanionUpdate.xml" /> -->
   <!-- Ukrainian DLC W.I.P. -->
-  <Text file="%ModDir%/DLC/UkrainianDLC.xml" />
+  <!-- <Text file="%ModDir%/DLC/UkrainianDLC.xml" /> -->
   <Text file="%ModDir%/Mods/MoreLevelContent.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Missions.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Structures.xml" />
@@ -39,8 +40,6 @@
   <Text file="%ModDir%/Mods/HuntersHuskJob/Overrides.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/HHConversations.xml" />
   <Text file="%ModDir%/Mods/ImprovedHusks/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/HungryEuropans/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/HungryEuropans/Overrides.xml" />
   <Text file="%ModDir%/Mods/Baroverhaul/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/RealSonar/Conversations_Ukrainian.xml" />
   <Text file="%ModDir%/Mods/RealSonar/Info_Ukrainian.xml" />
@@ -68,4 +67,12 @@
   <Text file="%ModDir%/Mods/More Content for Europa/Ukrainian_submarines.xml" />
   <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian_mission.xml" />
+  <!-- Hungry Europans W.I.P. -->
+  <Text file="%ModDir%/Mods/HungryEuropans/Ukrainian.xml" />
+  <Text file="%ModDir%/Mods/HungryEuropans/Overrides.xml" />
+  <Text file="%ModDir%/Mods/HungryEuropans/NpcConversations_Ukrainian.xml" />
+  <FileGroup>
+    <Conditional dependencies="Hungry Europans" operator="Or" />
+    <Text file="%ModDir%/Mods/HungryEuropans/Loadingtips_Ukrainian.xml" />
+  </FileGroup>
 </contentpackage>

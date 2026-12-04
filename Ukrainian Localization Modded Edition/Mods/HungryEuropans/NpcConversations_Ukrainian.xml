@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Conversations identifier="hungryeuropansconversations" Language="Ukrainian" nowhitespace="False">
+  <!-- 
+
+Flags can be defined inside affliction effects using     dialogflag="xxxxx"
+you can combine flags 
+
+Hardcoded flags:
+-Casual (intensity under 0.2)
+-Initial (30 seconds into new cave)
+-EnterOutpost
+-HighReputation (>60, revered)
+-LowReputation (<-60, hostile)
+-SubmarineDeep (crush depth, it's useless)
+-Underwater
+-Bandit (teamid="None")
+-Hostage
+-Escort
+-InRadiation
+-EndLevel
+
+Personality traits:
+-professional"       alloweddialogtags="professional,none"
+-laid-back"          alloweddialogtags="laid-back,none"
+-rude"               alloweddialogtags="rude,none"
+-tough"              alloweddialogtags="tough,none"
+-joker"              alloweddialogtags="joker,none" 
+-brokenenglish"      alloweddialogtags="brokenenglish" 
+-fearful"            alloweddialogtags="fearful,none" 
+-crazy"              alloweddialogtags="crazy,none" 
+
+FLAGS include affliction
+SPEAKERTAG includes personality
+AllOWEDJOBS include jobs
+
+<Conversation line="xxxxx" speaker="x" flags="xxxx" speakertag="xxxxx" allowedjobs="xxxx" maxintensity="0.2">
+
+ -->
+  <!-- NPC IS - different levels -->
+  <!-- Light -->
+  <!-- medium -->
+  <!-- heavy -->
+  <!-- TODO: Bot support is dead and these conversations are almost impossible to trigger, shift these conversations to outpostNPC  -->
+  <!-- GENERAL CONVERSATIONS -->
+  <Conversation line="Не можу дочекатися улову дня!" speaker="0" flags="Initial" allowedjobs="chef">
+    <Conversation line="Хаскову інфекцію — ось що ти зловиш, якщо вийдеш туди." speaker="1">
+      <Conversation line="Не зловиш, якщо все як слід проварити." speaker="0" />
+      <Conversation line="Не забудь випити антибіотики" speaker="2" allowedjobs="medicaldoctor" />
+    </Conversation>
+    <Conversation line="Усе це забава, поки улов не опиниться ВСЕРЕДИНІ субмарини" speaker="1">
+      <Conversation line="Мені ж легше." speaker="0" />
+      <Conversation line="Поки я на варті, ніщо не прорветься." speaker="2" allowedjobs="security" />
+    </Conversation>
+    <Conversation line="Сподіваюся, це молотоголовий!" speaker="1">
+      <Conversation line="Сподіваюся, це НЕ молотоголовий!" speaker="2" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Щоб приправити добру страву, потрібні лише сіль, перець і моторна олія." speaker="0" allowedjobs="chef">
+    <Conversation line="То ось чому я її не міг знайти!" speaker="1" allowedjobs="mechanic" />
+    <Conversation line="Мені й пайків вистачить." speaker="1" flags="Tough">
+      <Conversation line="У вас, пане, дерев'яне піднебіння. Може, замість їжі давати вам погризти дошку для нарізання?" speaker="0" />
+    </Conversation>
+    <Conversation line="Стеж за споживанням солі. Великі дози можуть підняти тиск і призвести до передчасної смерті." speaker="1" allowedjobs="medicaldoctor">
+      <Conversation line="А про олію ми згадувати не будемо?" speaker="2" />
+      <Conversation line="Пощастить, якщо мене вб'є лише сіль." speaker="2" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Чув про рецепт, який зараз усіх зводить з розуму на Новому Япеті." speaker="0" allowedjobs="chef">
+    <Conversation line="Я весь увага..." speaker="1">
+      <Conversation line="Солиш рибу й кладеш у банку. Потім кілька днів витримуєш у радіації, щоб заферментувалась." speaker="0">
+        <Conversation line="Рибні консерви в мій реактор ти НЕ покладеш." speaker="2" allowedjobs="engineer" />
+        <Conversation line="Бачив таке одного разу. Півкімнати знепритомніло, а я так і не зрозумів, від радіації чи від сморіду." speaker="2" allowedjobs="engineer" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <!-- NPC IS HUNGRY - different levels -->
+  <!-- Light -->
+  <Conversation line="Відколи ми залишили станцію, мене все тягне щось пожувати" speaker="0" flags="hungrylight,initial">
+    <Conversation line="" speaker="1" />
+    <Conversation line="Терпи. Розум сильніший за шлунок." speaker="1" speakertags="tough" />
+    <Conversation line="Я теж. Але в нас є робота. Зосередься." speaker="1" flags="hungrylight" speakertags="professional" />
+    <Conversation line="Ми що, помремо з голоду? Я не хочу помирати з голоду!" speaker="1" speakertags="fearful">
+      <Conversation line="Голосую першим з'їсти капітана!" speakertags="joker" speaker="2" allowedjobs="security,medicaldoctor,engineer,mechanic,assistant,chef" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Є щось перекусити?" speaker="0" flags="hungrylight">
+    <Conversation line="Може, й є. Зазирни в комору." speaker="1" allowedjobs="chef" />
+    <Conversation line="Попробуй чизбурхер, воно дуже смачний." speaker="1" speakertag="brokenenglish" />
+  </Conversation>
+  <Conversation line="У мене напад жору..." speaker="0" flags="hungrylight">
+    <Conversation line="А в мене напад дикунства." speaker="1" flags="crazy" />
+    <Conversation line="Напад жору? Це серйозний стан. Хочеш дозу морфію?" speaker="1" allowedjobs="medicaldoctor">
+      <Conversation line="Не все ж можна лікувати морфієм..." speaker="2">
+        <Conversation line="Цього вчать у медичному." speaker="1" allowedjobs="medicaldoctor" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <!-- medium -->
+  <Conversation line="Я голодний..." speaker="0" flags="hungrymedium">
+    <Conversation line="Не хвилюйся, я не дам тобі померти з голоду." speaker="1" allowedjobs="medicaldoctor" />
+    <Conversation line="Твоя правда, я б зараз не відмовився від нагетсів." speaker="1">
+      <Conversation line="Я лише й бачу, як ти їси фастфуд. Так скоро станеш круглішим за Юпітер." speaker="2" />
+    </Conversation>
+    <Conversation line="Соковитий бургер із товстими скибками сиру молоха..." speaker="1">
+      <Conversation line="Сама думка про доїння молоха мене лякає..." speaker="2" />
+    </Conversation>
+    <Conversation line="Я б проковтнув хот-дог за один укус." speaker="1" />
+  </Conversation>
+  <Conversation line="Я такий голодний, що з'їв би барракуду..." speaker="0" flags="hungrymedium">
+    <Conversation line="Барра-кого?" speaker="1">
+      <Conversation line="Стародавній земний вид. Швидкі хижаки з паскудними зубами." speaker="0">
+        <Conversation line="Гірше за плазуна не буде." speaker="1">
+          <Conversation line="" speaker="0" />
+          <Conversation line="Це Європа, плазуни — найменша з моїх проблем!" speaker="2" speakertags="fearful" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="Я такий голодний, що з'їв би ламантина..." speaker="1" flags="hungrylight,hungrymedium,hungryheavy">
+      <Conversation line="Це вигадані риби." speaker="2" />
+    </Conversation>
+    <Conversation line="Ага, ходімо в бар!" speaker="1" flags="DrunkMedium,DrunkHigh" />
+  </Conversation>
+  <Conversation line="Мені дуже кортить щось куснути..." speaker="0" flags="hungrymedium">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Чого ти хотіти кусати люди?" speaker="1" speakertag="brokenenglish" />
+    <Conversation line="Пробував бутерброд із варенням із булькоягоди? Смакота." speaker="1" />
+    <Conversation line="Гарний омлет. Яйця Помаранчевого хлопчика хрумтять незрівнянно." speaker="1" />
+    <Conversation line="Товсті скибки печеного багнораптора — моя їжа для душі." speaker="1">
+      <Conversation line="З підсмаженими раптороми точно комфортніше..." speaker="0" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Я голодозлий..." speaker="0" flags="hungrymedium" speakertag="brokenenglish">
+    <Conversation line="Не злись. Радій." speaker="1" speakertags="laid-back" />
+  </Conversation>
+  <!-- heavy -->
+  <Conversation line="Я тут помираю з голоду!" speaker="0" flags="hungryheavy">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Нехай їдять тістечка." speaker="1" allowedjobs="captain" />
+    <Conversation line="Забув поїсти? А дихати теж забуваєш?" speaker="1" speakertag="rude" />
+    <Conversation line="Пригощайся!" speaker="1" allowedjobs="chef" />
+  </Conversation>
+  <Conversation line="Якщо я не поїм, то зомлію!" speaker="0" flags="hungryheavy">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Потрібна термінова кулінарна допомога!" speaker="1" allowedjobs="medicaldoctor" />
+  </Conversation>
+  <Conversation line="Мені треба їсти, їсти, їсти!" speaker="0" flags="hungryheavy" speakertags="crazy">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Не їж мене!" speaker="1" flags="fearful" />
+  </Conversation>
+  <!-- NPC IS Thirsty - different levels -->
+  <!-- Light -->
+  <Conversation line="Не відмовився б від чогось холодного." speaker="0" flags="thirstylight">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Вистачить і звичайної води." speaker="1" speakertags="professional" />
+    <Conversation line="Клоунський сік робить мене кумедним!" speaker="1" speakertags="joker">
+      <Conversation line="Це єдиний спосіб, щоб ти хоч колись був кумедним." speaker="2" speakertags="rude" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Свіжий напій був би якраз до речі." speaker="0" flags="thirstylight">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Пиво — це відповідь, завжди!" speaker="1" />
+    <Conversation line="Витриманий віскі ллється легко." speaker="1" />
+    <Conversation line="Склянка рому — від твоїх бід і моїх." speaker="1" />
+    <Conversation line="Солодка банка коли!" speaker="1" />
+  </Conversation>
+  <!-- Medium -->
+  <Conversation line="Здається, мені треба випити..." speaker="0" flags="thirstymedium">
+    <Conversation line="Ще й як мені треба випити!" speaker="1" flags="alcoholiclight,alcoholicmedium,alcoholicheavy" />
+  </Conversation>
+  <Conversation line="Язик пересох..." speaker="0" flags="thirstymedium">
+    <Conversation line="" speaker="0" />
+    <Conversation line="То полижи стіни." speaker="1" />
+  </Conversation>
+  <!-- Heavy -->
+  <Conversation line="Води... Мені потрібна вода!" speaker="0" flags="thirstyheavy">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Зовні води повно, якщо наважишся!" speaker="1" speakertag="joker" />
+  </Conversation>
+  <Conversation line="Я вмираю від спраги!" speaker="0" flags="thirstyheavy">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Це легко вирішити." speaker="1" speakertag="laid-back" />
+  </Conversation>
+  <!-- NPC is STUFFED -->
+  <!-- Light -->
+  <Conversation line="Ааа, здається, я наївся, треба трохи перетравити." speaker="0" flags="stuffedheavy">
+    <Conversation line="Виконуй свої завдання, і ті калорії самі зникнуть." speaker="1" speakertag="professional" />
+    <Conversation line="Радий, що тобі смакувало." speaker="1" allowedjobs="Chef" />
+    <Conversation line="Пляшка алкоголю мала б допомогти!" speaker="1" flags="alcoholiclight,alcoholicmedium,alcoholicheavy">
+      <Conversation line="Припини. Пити." speaker="2" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Непогана вечеря, але трохи важка для шлунка." speaker="0" flags="stuffedheavy">
+    <Conversation line="Може, наступного разу салат?" speaker="1" allowedjobs="Chef" />
+  </Conversation>
+  <!-- Heavy -->
+  <Conversation line="Я забагато з'їв... Мене може знудити." speaker="0" flags="stuffedheavy">
+    <Conversation line="Зробиш це на моєму кораблі — і я викину тебе зі шлюзу." speaker="1" allowedjobs="captain" />
+    <Conversation line="Тримай усередині, я завжди той, хто потім витирає!" speaker="1" allowedjobs="Assistant" />
+    <Conversation line="Певно ж, на десерт місце ще є?" speaker="1" allowedjobs="Chef" />
+    <Conversation line="Годі напихатись, огидна свиня." speaker="1" speakertags="rude" />
+  </Conversation>
+  <!-- STOMACHACHE -->
+  <Conversation line="Моє пузечко болить..." speaker="0" flags="stomachache">
+    <Conversation line="" speaker="0" />
+  </Conversation>
+  <!-- NPC IS MOODY - different levels -->
+  <!-- good -->
+  <Conversation line="У мене добре передчуття щодо всієї цієї пригоди." speaker="0" flags="goodmood">
+    <Conversation line="Усе буде гаразд." speaker="1" speakertags="laid-back" />
+    <Conversation line="А в мене погане передчуття!" speaker="1" speakertags="fearful">
+      <Conversation line="У тебе завжди погане передчуття. Пам'ятаєш, як ти злякався погладити псиложабу?" speaker="2" />
+    </Conversation>
+    <Conversation line="Ага, поки що досить спокійно." speaker="1" flags="goodmood" />
+    <Conversation line="Сподіваюся, це іржаве корито дотягне до кінця." speaker="1" allowedjobs="captain" />
+  </Conversation>
+  <Conversation line="А екіпаж, виявляється, не такий уже й поганий..." speaker="0" flags="goodmood">
+    <Conversation line="Ознаки добре змащеного механізму." speaker="1" speakertag="professional" />
+    <Conversation line="Не звикай." speaker="1" speakertags="rude" />
+    <Conversation line="О, значить, він увесь поганий? Хе-хе." speaker="1" speakertags="joker" />
+  </Conversation>
+  <!-- medium -->
+  <Conversation line="Ця робота важча, ніж я думав. Починаю відчувати тиск." speaker="0" flags="mediummood">
+    <Conversation line="Якби ти справді відчував тиск, ти б імплодував!" speaker="1" />
+    <Conversation line="Це означає, що ти вкладаєш у справу всі нутрощі." speaker="1" speakertag="professional" />
+    <Conversation line="Тут ніякого тиску. Спокійний як удав." speaker="1" speakertag="laid-back" flags="goodmood" />
+  </Conversation>
+  <Conversation line="Цей старий мотлох, а не корабель — одна проблема за одною. Мені це зовсім не до вподоби." speaker="0" flags="mediummood">
+    <Conversation line="Зачекай, поки побачиш, як спалахне електрика." speaker="1" allowedjobs="engineer" />
+    <Conversation line="Поки помпи качають, я не скаржусь." speaker="1" allowedjobs="engineer" />
+    <Conversation line="Пам'ятай: екіпаж ламається раніше за субмарину. Завжди." speaker="1" speakertag="Tough" />
+  </Conversation>
+  <!-- bad -->
+  <Conversation line="Хочу якнайшвидше обсохнути на станції. Вода холодна, волога й лізе всюди..." speaker="0" flags="badmood">
+    <Conversation line="Підводник не повинен скаржитися на мокрий одяг." speaker="1" speakertag="tough" />
+    <Conversation line="Вона іноді лізе мені в голову — і всі голоси разом із нею!" speaker="1" speakertag="Crazy" />
+    <Conversation line="А ти хіба не знав цього, коли підписувався?" speaker="1" allowedjobs="captain" />
+  </Conversation>
+  <Conversation line="Мені не подобається це місце, ця місія, і я не відчуваю пальців на ногах." speaker="0" flags="badmood">
+    <Conversation line="На сьогодні досить скаржитись." speaker="1" />
+    <Conversation line="Може, доведеться їх ампутувати. Де моя пилка?" speaker="1" allowedjobs="medicaldoctor" />
+    <Conversation line="Принаймні тобі платять. Тобі ж платять, правда?" speaker="1" allowedjobs="assistant" />
+  </Conversation>
+  <!-- awful -->
+  <Conversation line="До біса це місце! Я більше не хочу працювати!" speaker="0" flags="awfulmood">
+    <Conversation line="Роби свою юпітерозвану роботу й не відлинюй." speaker="1" speakertag="professional" />
+    <Conversation line="Ей, у всіх нас бувають злети й падіння. Не нервуйся." speaker="1" speakertag="laid-back" />
+    <Conversation line="Я люблю це місце! Я люблю смертельні підводні пригоди!" speaker="1" speakertags="crazy" />
+  </Conversation>
+  <Conversation line="До дупи це! Коли це вже закінчиться?" speaker="0" flags="awfulmood">
+    <Conversation line="" speaker="0" />
+    <Conversation line="Гей, візьми себе в руки, великий хлопче. Ми майже на місці." speaker="1" speakertag="tough" />
+    <Conversation line="Це ніколи не скінчиться, ніколи не скінчиться, ніколи не скінчиться..." speaker="1" speakertags="crazy" />
+  </Conversation>
+  <!-- xxxxxxxxxxxxxxxxxxxxx -->
+  <Conversation line="Один вибуховий гранат на день — і лікаря не треба..." speaker="0" flags="OutpostNPC">
+    <Conversation line="Це не медична порада. Будь ласка, регулярно консультуйтеся з кваліфікованим фахівцем." speaker="1" allowedjobs="medicaldoctor" />
+    <Conversation line="Один мутований фрукт на день — і субмарини немає." speaker="1" />
+  </Conversation>
+  <Conversation line="Гей, я завжди дивувався, як роблять Ковола-колу." speaker="0" flags="OutpostNPC">
+    <Conversation line="Рецепт тримають у таємниці." speaker="1">
+      <Conversation line="Либонь, солона вода, пропущена через стару шкарпетку моряка..." speaker="2" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Мій батько одного дня пішов по молоко. І не повернувся." speaker="0" flags="OutpostNPC">
+    <Conversation line="Ще б пак. Треба бути схибленим, щоб заробляти на життя доїнням молохів. Один хибний рух — і тобі кінець." speaker="1" flags="OutpostNPC" />
+    <Conversation line="Чорт, що сталося?" speaker="1" flags="OutpostNPC">
+      <Conversation line="Працював пастухом молохів. Один новачок вирішив, що буде дуже смішно засигналити велосипедним гудком під час вилазки... Решту ти знаєш." speaker="0" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Кава на цій станції бридка..." speaker="0" flags="OutpostNPC">
+    <Conversation line="З мого досвіду, так на кожній станції." speaker="1" flags="OutpostNPC" />
+    <Conversation line="Ти п'єш промислову. Мій колишній бос брав свою з гідротермального відвару в пустках — найсмачніша, яку я пив." speaker="1" flags="OutpostNPC">
+      <Conversation line="Певно, страшенно дорого..." speaker="0" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Мені потрібні твої дослідження зі схрещування фруктів." speaker="0" flags="researcher">
+    <Conversation line="Звісно, а навіщо?" speaker="1" flags="researcher">
+      <Conversation line="Діти Гудкоматері попросили спробувати вивести банан, який виробляє лише шкірку." speaker="0">
+        <Conversation line="Звучить як зброя масових збурень..." speaker="1" flags="researcher" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Ну, прийшли твої аналізи крові, і в мене кілька запитань... Скільки ж хот-догів ти з'їдаєш на день?" flags="OutpostNPC" speaker="0" allowedjobs="medicaldoctor">
+    <Conversation line="Ну... Зазвичай беру хот-дог на сніданок. А якщо проходжу повз їдальню, можу взяти салат, а у вихідний іноді ще один-два хот-доги." speaker="1" flags="OutpostNPC">
+      <Conversation line="Три. Хот-доги. На день. Сподіваюся, далі хот-догів немає..." speaker="0" />
+    </Conversation>
+  </Conversation>
+  <Conversation line="Рівень вашого холестерину тривожний. Раджу низькожирову дієту на два місяці." flags="OutpostNPC" speaker="0" allowedjobs="medicaldoctor">
+    <Conversation line="Як мені тягнути навантаження, якщо ви змушуєте мене щодня їсти самі водорості?" speaker="1" flags="OutpostNPC">
+      <Conversation line="Ми не можемо дозволити, щоб ви померли від серцевого нападу." speaker="0">
+        <Conversation line="А від виснаження помирати можна?" speaker="1" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Ці військові пайки на смак як картон..." speaker="0" flags="OutpostNPC" allowedjobs="security">
+    <Conversation line="Не жуй обгортку." speaker="1" flags="OutpostNPC" allowedjobs="security" />
+  </Conversation>
+  <Conversation line="То що ж НАСПРАВДІ сталося в Тормсдейлі..." speaker="0" flags="OutpostNPC" allowedjobs="engineer">
+    <Conversation line="Тільки не кажи, що це чергова теорія змови з радіо." speaker="1" flags="OutpostNPC">
+      <Conversation line="Кажуть, інженер на зміні того дня намагався засмажити сосиски в головному реакторі за допомогою радіації. Це й спричинило розплавлення." speaker="0">
+        <Conversation line="Яке безглуздя." speaker="1">
+          <Conversation line="Якщо ти мені не віриш, може, спробуємо..." speaker="0">
+            <Conversation line="Ні в якому разі." speaker="1">
+              <Conversation line="Отже, ти ВСЕ Ж віриш мені!" speaker="0" />
+            </Conversation>
+          </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Ще ротів годувати, саме те, що нам було потрібно..." speaker="0" flags="EnterOutpost,LowReputation,OutpostNPC" />
+  <Conversation line="Мені набридло щодня їсти цю бурду..." speaker="0" flags="OutpostNPC">
+    <Conversation line="Не дай начальству тебе почути. І так важко набрати повну тарілку." speaker="1" flags="OutpostNPCCoalition" />
+    <Conversation line="Так і бачу тих коаліційних товстосумів, що об'їдаються вином і масляним м'ясом богомола..." speaker="1" flags="OutpostNPCSeparatists" />
+  </Conversation>
+  <Conversation line="Як думаєш, що їли стародавні?" speaker="0" flags="OutpostNPC">
+    <Conversation line="Те саме, що й усе на цьому місяці. Рибу." speaker="1" flags="OutpostNPC">
+      <Conversation line="А якби риби не було, коли вони прибули? Раптом вони їли каміння?" speaker="0">
+        <Conversation line="Ти й сам схожий на того, хто їсть каміння." speaker="1" alloweddialogtags="rude" />
+        <Conversation line="Не думаю, що раса, здатна маніпулювати гравітацією, мала б проблеми з харчуванням." speaker="1">
+          <Conversation line="Тоді як вони всі повимирали?" speaker="0">
+            <Conversation line="Як і все інше... Їх з'їла більша риба." speaker="1" />
+            <Conversation line="Я не поспішаю з'ясовувати." speaker="1" />
+            <Conversation line="Радіація, забруднення, віруси, війна, нудьга... Боюся, ми наступні." speaker="1" />
+          </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Отже, цей вантажний корабель, на якому я служив, — справжнє іржаве корито. Одного дня кухар вирішив приготувати звичайне смажене сміття. Плазун, молотар — хіба я скажу, чиє то було м'ясо." speaker="0" flags="OutpostNPC">
+    <Conversation line="Так чи інакше, ми запізнювалися з доставкою. Капітан надто налягав на пляшку й врізався в айсберг. Нічого такого, з чим корабель не впорався б, але обертаюся — а вся кухня в полум'ї." speaker="0">
+      <Conversation line="Олія розлетілася скрізь. Кухар став живим смолоскипом. Я побіг по вогнегасник, але їх не було або вони були порожні. Згодом з'ясувалося, що начальник охорони потай заклав наші припаси під час гри в покер." speaker="0">
+        <Conversation line="Щодня дізнаєшся про нові способи померти..." speaker="1" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="У мене пронос уже два тижні. Що вони додають у воду?" speaker="0" flags="OutpostNPC"></Conversation>
+  <Conversation line="Ви не бачили мого улюбленця? Він малий, помаранчевий і муркоче." speaker="0" flags="EnterOutpost,OutpostNPC"></Conversation>
+</Conversations>

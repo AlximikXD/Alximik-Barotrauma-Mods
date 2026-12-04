@@ -1352,4 +1352,711 @@ SEARCH FOR THE FOLLOWING:                                                       
   <!--Patch 10-->
   <roomname.restroom>Вбиральня</roomname.restroom>
   <!--Patch 13-->
+  <!-- NEW IN LATEST PATCH (translated) -->
+  <displayname.returnitem>[itemname] (Повернути предмет)</displayname.returnitem>
+  <displayname.clean>[itemname] (Очистити)</displayname.clean>
+  <displayname.fill>[itemname] (Наповнити)</displayname.fill>
+  <displayname.empty>[itemname] (Спорожнити)</displayname.empty>
+  <displayname.vegetarian>[itemname] (Вегетаріанське)</displayname.vegetarian>
+  <displayname.sharpen>[itemname] (Нагострити)</displayname.sharpen>
+  <entityname.he-preparedwatchersteak>Підсмажені стейки наглядача</entityname.he-preparedwatchersteak>
+  <entitydescription.he-preparedwatchersteak>Після такого смаку дивишся в порожнечу й не кліпаєш.</entitydescription.he-preparedwatchersteak>
+  <entityname.he-cookedhumanlimbs>Варені людські кінцівки</entityname.he-cookedhumanlimbs>
+  <entitydescription.he-cookedhumanlimbs>Головне — переконайся, що це не хтось із твого екіпажу...</entitydescription.he-cookedhumanlimbs>
+  <entityname.he-preparedmudraptorroast>Запечена печеня з багнораптора</entityname.he-preparedmudraptorroast>
+  <entitydescription.he-preparedmudraptorroast>Здоровенний шмат печені з багнораптора.</entitydescription.he-preparedmudraptorroast>
+  <entityname.he-preparedhammerheadroast>Запечена печеня з молотоголового</entityname.he-preparedhammerheadroast>
+  <entitydescription.he-preparedhammerheadroast>Здоровенний шмат печені з молотоголового.</entitydescription.he-preparedhammerheadroast>
+  <entityname.he-mantismeatchunk>Шматок м'яса богомола</entityname.he-mantismeatchunk>
+  <entitydescription.he-mantismeatchunk>Вибірний відруб європанського ракоподібного: хрусткий зовні, ніжний всередині. Псується без холодильника.</entitydescription.he-mantismeatchunk>
+  <entityname.he-boiledmantismeat>Варене м'ясо богомола</entityname.he-boiledmantismeat>
+  <entitydescription.he-boiledmantismeat>Від варіння червоніє.</entitydescription.he-boiledmantismeat>
+  <entityname.he-mantistempuraraw>Заготовка темпури з богомола</entityname.he-mantistempuraraw>
+  <entitydescription.he-mantistempuraraw>Ніжне м'ясо богомола в борошняно-яєчному клярі, готове до смаження.</entitydescription.he-mantistempuraraw>
+  <entityname.he-mantistempurafried>Темпура з богомола</entityname.he-mantistempurafried>
+  <entitydescription.he-mantistempurafried>Хрустка зовні, ніжна всередині — достоту як могутній богомол.</entitydescription.he-mantistempurafried>
+  <entityname.he-mantisthermidor>Богомол термідор</entityname.he-mantisthermidor>
+  <entitydescription.he-mantisthermidor>Приправлене м'ясо богомола просто в панцирі, розрізане навпіл і залите розплавленим сиром. Богомолів так важко знайти, що це справжній рідкісний делікатес.</entitydescription.he-mantisthermidor>
+  <entitydescription.badpopnut>Цей горіх лускає трохи гучніше, ніж хотілося б.</entitydescription.badpopnut>
+  <entitydescription.badtobaccobud>Мутований різновид тютюнового бутона з драглистим наростом, схожим на око, і повним психоактивних речовин.</entitydescription.badtobaccobud>
+  <entitydescription.badsaltbulb>Мутований різновид сольової цибулини. Вкрай нестабільна.</entitydescription.badsaltbulb>
+  <entityname.he-blueprintglass>Креслення склянки</entityname.he-blueprintglass>
+  <entitydescription.he-blueprintglass>Креслення склянки. Можна використати у склодуві для пляшок.</entitydescription.he-blueprintglass>
+  <entityname.he-dishwashertablet>Таблетка для посудомийки</entityname.he-dishwashertablet>
+  <entitydescription.he-dishwashertablet>Хімічна таблетка для посудомийних машин, що виїдає навіть найуперші плями з посуду.\n- Не для вживання\n- Зберігати лише в сухому місці</entitydescription.he-dishwashertablet>
+  <entityname.he-dishwashertabletbag>Пакет таблеток для посудомийки</entityname.he-dishwashertabletbag>
+  <entitydescription.he-dishwashertabletbag>Пакет із 10 хімічних таблеток для посудомийних машин, що виїдають навіть найуперші плями з посуду.\n- Не для вживання</entitydescription.he-dishwashertabletbag>
+  <entityname.he-cardboardbox>Картонна коробка</entityname.he-cardboardbox>
+  <entitydescription.he-cardboardbox>Картонна коробка, зазвичай для доставки.</entitydescription.he-cardboardbox>
+  <entityname.he-refrigeratornobattery>Холодильник</entityname.he-refrigeratornobattery>
+  <entitydescription.he-refrigeratornobattery>Варіант холодильника без вбудованого акумулятора для редактора субмарин. Запобігає псуванню. Зберігає лише їжу та напої. Потребує живлення.</entitydescription.he-refrigeratornobattery>
+  <entityname.sink_installation>Раковина (для вбудови)</entityname.sink_installation>
+  <entitydescription.sink_installation>Дає свіжу воду та миє посуд.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.sink_installation>
+  <entityname.sink>Раковина</entityname.sink>
+  <entitydescription.sink>Дає свіжу воду та миє посуд.</entitydescription.sink>
+  <entityname.coffeemachine_installation>Кавоварка (для вбудови)</entityname.coffeemachine_installation>
+  <entitydescription.coffeemachine_installation>Вариться смачна чашка кави.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.coffeemachine_installation>
+  <entityname.coffeemachine>Кавоварка</entityname.coffeemachine>
+  <entitydescription.coffeemachine>Вариться смачна чашка кави.</entitydescription.coffeemachine>
+  <entityname.he-stove_installation>Кухонна плита (для вбудови)</entityname.he-stove_installation>
+  <entitydescription.he-stove_installation>Для готування. Потребує живлення.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.he-stove_installation>
+  <entityname.he-oven_installation>Духова піч (для вбудови)</entityname.he-oven_installation>
+  <entitydescription.he-oven_installation>Для випікання. Потребує живлення.\n- Встановлюється в кухонний стіл.</entitydescription.he-oven_installation>
+  <entityname.he-dishwasher_installation>Посудомийка (для вбудови)</entityname.he-dishwasher_installation>
+  <entitydescription.he-dishwasher_installation>Миє посуд.\n- Встановлюється в кухонний стіл.</entitydescription.he-dishwasher_installation>
+  <entityname.he-dishwasher>Посудомийка</entityname.he-dishwasher>
+  <entitydescription.he-dishwasher>Миє посуд. Потребує живлення та таблеток для посудомийки.</entitydescription.he-dishwasher>
+  <entityname.he-dishwashermobile>Мобільна посудомийка</entityname.he-dishwashermobile>
+  <entitydescription.he-dishwashermobile>Трохи менша за звичайну посудомийку, зате її можна поставити де завгодно. Потребує живлення та таблеток для посудомийки.</entitydescription.he-dishwashermobile>
+  <entityname.he-cuttingboard_installation>Дошка для нарізання (для вбудови)</entityname.he-cuttingboard_installation>
+  <entitydescription.he-cuttingboard_installation>Для підготовки інгредієнтів.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.he-cuttingboard_installation>
+  <entityname.he-fryer_installation>Фритюрниця (для вбудови)</entityname.he-fryer_installation>
+  <entitydescription.he-fryer_installation>Для смаження у фритюрі. Потребує живлення.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.he-fryer_installation>
+  <entityname.he-electricgrill_installation>Електрогриль (для вбудови)</entityname.he-electricgrill_installation>
+  <entitydescription.he-electricgrill_installation>Для смаження м'яса на грилі. Потребує живлення.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.he-electricgrill_installation>
+  <entityname.he-electricgrill>Електрогриль</entityname.he-electricgrill>
+  <entitydescription.he-electricgrill>Для смаження м'яса на грилі. Потребує живлення.</entitydescription.he-electricgrill>
+  <entityname.he-blender_installation>Блендер (для вбудови)</entityname.he-blender_installation>
+  <entitydescription.he-blender_installation>Блендер для соків і смузі. Потребує живлення.\n- Встановлюється в кухонний стіл або кухонну шафу.</entitydescription.he-blender_installation>
+  <entityname.he-blender>Блендер</entityname.he-blender>
+  <entitydescription.he-blender>Блендер для соків і смузі. Потребує живлення.</entitydescription.he-blender>
+  <entityname.installationblocker>Заглушка</entityname.installationblocker>
+  <entitydescription.installationblocker>Займає слот, щоб у нього не можна було встановити (або з нього зняти) інші кухонні елементи.</entitydescription.installationblocker>
+  <talentname.he-filthyeuropan>Брудний Європеєць</talentname.he-filthyeuropan>
+  <talentdescription.he-filthyeuropan>Ти особливий європеєць, тож доведеться регулярно ходити до вбиральні — залежно від того, що ти їси та п'єш.</talentdescription.he-filthyeuropan>
+  <talentname.he-farmersmarket>Фермерський ринок</talentname.he-farmersmarket>
+  <talentdescription.he-farmersmarket>Готову їжу можна продавати дорожче на [amount]%.</talentdescription.he-farmersmarket>
+  <talentdescription.fooditemscostless>‖color:gui.orange‖Їжу‖end‖ можна купувати дешевше на [amount]%.</talentdescription.fooditemscostless>
+  <talentname.he-anatomystudy>Вивчення анатомії</talentname.he-anatomystudy>
+  <talentname.he-thirstforknowledge>Спрага до знань</talentname.he-thirstforknowledge>
+  <talentname.he-steadyhands>Тверда рука</talentname.he-steadyhands>
+  <talentdescription.he-steadyhands>Коли цілишся зброєю ближнього бою, отримуєш [amount]% стійкості до оглушення.</talentdescription.he-steadyhands>
+  <talentname.he-foodtrucking>Їжа на колесах</talentname.he-foodtrucking>
+  <talentdescription.he-foodtrucking>Отримуєш бонус [helmbonus] до навички ‖color:gui.orange‖Кермування‖end‖.\nПри вході на дружній житловий форпост отримуєш [outpost]мк.</talentdescription.he-foodtrucking>
+  <talentname.he-smellslikeabrewery>Пахне броварнею</talentname.he-smellslikeabrewery>
+  <talentname.he-dietarypreference>Дієтичні вподобання</talentname.he-dietarypreference>
+  <talentdescription.he-dietarypreferencebase>Обери один вид ворогів і завдавай їм на [amount]% більше шкоди. \nКоли їси, отримуєш на [percent]% сильніші бонуси від їжі.</talentdescription.he-dietarypreferencebase>
+  <talentdescription.he-dietarypreferencemudraptor>Обери ‖color:gui.orange‖багнорапторів‖end‖ як улюблену здобич і завдавай їм на [amount]% більше шкоди.</talentdescription.he-dietarypreferencemudraptor>
+  <talentdescription.he-dietarypreferencecrawler>Обери ‖color:gui.orange‖плазунів‖end‖ як улюблену здобич і завдавай їм на [amount]% більше шкоди.</talentdescription.he-dietarypreferencecrawler>
+  <talentdescription.he-dietarypreferencethresher>Обери ‖color:gui.orange‖молотарів‖end‖ як улюблену здобич і завдавай їм на [amount]% більше шкоди.</talentdescription.he-dietarypreferencethresher>
+  <talentdescription.he-dietarypreferencespineling>Обери ‖color:gui.orange‖шпильчаків‖end‖ як улюблену здобич і завдавай їм на [amount]% більше шкоди.</talentdescription.he-dietarypreferencespineling>
+  <talentdescription.he-dietarypreferencehusk>Обери ‖color:gui.orange‖хасків‖end‖ як улюблену здобич і завдавай їм на [amount]% більше шкоди.</talentdescription.he-dietarypreferencehusk>
+  <talentname.he-culinaryschool>Кулінарна школа</talentname.he-culinaryschool>
+  <talentdescription.he-culinaryschool>Після завершення місії перша ‖color:gui.orange‖вишукана‖end‖ страва, яку ти приготуєш, принесе тобі ‖color:gui.orange‖відзнаку‖end‖.</talentdescription.he-culinaryschool>
+  <talentname.he-thinnerslices>Тонші скибочки</talentname.he-thinnerslices>
+  <talentdescription.he-thinnerslices>Маєш [chance]% шансу не витратити сире м'ясо під час готування.\n‖color:gui.orange‖Гострі інструменти‖end‖, які ти виготовляєш, на ‖color:gui.green‖1‖end‖ вищої якості.</talentdescription.he-thinnerslices>
+  <talentname.he-dryaging>Сухе визрівання</talentname.he-dryaging>
+  <talentname.he-slaughterhouse>Бійня</talentname.he-slaughterhouse>
+  <talentname.he-seafoodsamurai>Самурай морепродуктів</talentname.he-seafoodsamurai>
+  <talentdescription.he-seafoodsamurai>Якщо ти у відкритому морі, отримуєш додатково [amount]% до [stattype].</talentdescription.he-seafoodsamurai>
+  <talentname.he-parttimejob>Підробіток</talentname.he-parttimejob>
+  <talentname.he-dinnertheater>Вечеря з виставою</talentname.he-dinnertheater>
+  <talentdescription.he-dinnertheater>Гра на ‖color:gui.orange‖інструменті‖end‖ подовжує дію бонусів від їжі та напоїв для тебе й товаришів поблизу.\nЯкщо в них низький ‖color:gui.orange‖стрес‖end‖, вони також отримують +[skillbonus] до всіх навичок і вчаться на [skilllearnspeed]% швидше (до [duration] с).</talentdescription.he-dinnertheater>
+  <afflictionname.he-dinnertheaterbuff>Вечеря з виставою</afflictionname.he-dinnertheaterbuff>
+  <afflictiondescription.he-dinnertheaterbuff>Щасливий екіпаж — ефективний екіпаж.</afflictiondescription.he-dinnertheaterbuff>
+  <talentname.he-teppanyaki>Теппанякі</talentname.he-teppanyaki>
+  <talentdescription.he-teppanyaki>Щоразу, коли ти отримуєш бал навички [skillname1] чи [skillname2], твій екіпаж теж отримує бал.\nЗавдавай на [powerincrease]% більше шкоди ‖color:gui.orange‖сковорідками‖end‖.</talentdescription.he-teppanyaki>
+  <talentname.he-workpromotion>Підвищення</talentname.he-workpromotion>
+  <talentname.he-headchef>Старший кухар</talentname.he-headchef>
+  <talentdescription.he-headchef>Товариші в тому ж приміщенні отримують [amount]% [stattype].</talentdescription.he-headchef>
+  <talentname.he-huskegghunt>Полювання на хаскові яйця</talentname.he-huskegghunt>
+  <talentdescription.he-huskegghunt>З хасків випадає на одне [item] більше.</talentdescription.he-huskegghunt>
+  <talentname.he-creamery>Молочарня</talentname.he-creamery>
+  <talentdescription.he-creamery>Рецепти, що споживають [item], мають [chance]% шансу не витратити один екземпляр.\n‖color:gui.orange‖Молохи‖end‖ менш агресивні до тебе.</talentdescription.he-creamery>
+  <talentname.he-shortorderchef>Кухар швидкого приготування</talentname.he-shortorderchef>
+  <talentdescription.he-shortorderchef>Ти не можеш зупинитися. Після приготування страви отримуєш [amount]% стійкості до фізичної шкоди й не можеш втратити ‖color:gui.orange‖свідомість‖end‖ протягом [duration] с.</talentdescription.he-shortorderchef>
+  <afflictionname.he-shortorderflow>Гаряче замовлення</afflictionname.he-shortorderflow>
+  <afflictiondescription.he-shortorderflow>Треба. Продовжувати. Готувати.</afflictiondescription.he-shortorderflow>
+  <talentname.he-psycookinesis>Кулінарокінез</talentname.he-psycookinesis>
+  <talentdescription.he-psycookinesis>Коли ти ‖color:gui.orange‖в маренні‖end‖, можеш користуватись найближчою ‖color:gui.orange‖дошкою для нарізання‖end‖... силою власної думки!</talentdescription.he-psycookinesis>
+  <afflictionname.he-psycookinesisbuff>Кулінарокінез</afflictionname.he-psycookinesisbuff>
+  <afflictiondescription.he-psycookinesisbuff>Керуй ножем силою думки!</afflictiondescription.he-psycookinesisbuff>
+  <afflictiondescription.hunger>Шлунок задоволений.</afflictiondescription.hunger>
+  <afflictioncauseofdeath.hunger>Помер від голоду.</afflictioncauseofdeath.hunger>
+  <afflictioncauseofdeathself.hunger>Ти помер від голоду.</afflictioncauseofdeathself.hunger>
+  <afflictiondescription.hunger.self>Шлунок бурчить!</afflictiondescription.hunger.self>
+  <afflictiondescription.hunger.lethal.self>Ще трохи — і помреш з голоду...</afflictiondescription.hunger.lethal.self>
+  <afflictiondescription.hunger.other.low>Пацієнт починає потроху відчувати голод.</afflictiondescription.hunger.other.low>
+  <afflictiondescription.hunger.other>Пацієнт голодний.</afflictiondescription.hunger.other>
+  <afflictiondescription.hunger.lethal.other>Пацієнт починає помирати з голоду.</afflictiondescription.hunger.lethal.other>
+  <afflictiondescription.thirst>Ти освіжився.</afflictiondescription.thirst>
+  <afflictioncauseofdeath.thirst>Помер від спраги.</afflictioncauseofdeath.thirst>
+  <afflictioncauseofdeathself.thirst>Ти помер від спраги.</afflictioncauseofdeathself.thirst>
+  <afflictiondescription.thirst.self>В горлі пересохло.</afflictiondescription.thirst.self>
+  <afflictiondescription.thirst.lethal.self>Починаєш помирати від спраги...</afflictiondescription.thirst.lethal.self>
+  <afflictiondescription.thirst.other.low>Пацієнт починає відчувати спрагу.</afflictiondescription.thirst.other.low>
+  <afflictiondescription.thirst.other>Пацієнт хоче пити.</afflictiondescription.thirst.other>
+  <afflictiondescription.thirst.lethal.other>Пацієнт починає помирати від спраги.</afflictiondescription.thirst.lethal.other>
+  <afflictionname.he-sleep>Сон</afflictionname.he-sleep>
+  <afflictiondescription.he-sleep>Ти спиш і швидше відновлюєшся після травм, алкоголю та втоми.</afflictiondescription.he-sleep>
+  <afflictiondescription.he-sleep.others>Людина спить.</afflictiondescription.he-sleep.others>
+  <afflictionname.he-exhaustedsleep>Сон</afflictionname.he-exhaustedsleep>
+  <afflictiondescription.he-exhaustedsleep>Ти відключився від виснаження.</afflictiondescription.he-exhaustedsleep>
+  <afflictiondescription.he-exhaustedsleep.others>Людина виснажена до краю й відрубилася.</afflictiondescription.he-exhaustedsleep.others>
+  <afflictionname.he-clownjuice>Клоунський сік</afflictionname.he-clownjuice>
+  <afflictiondescription.he-clownjuice>Ти відчуваєш благодать Гудкоматері.</afflictiondescription.he-clownjuice>
+  <advancedafflictiondescription.self.he-hungryforhumanmeat.3>Ти нестримно хочеш вгризтися в товаришів по екіпажу. Це єдиний спосіб вгамувати голод.</advancedafflictiondescription.self.he-hungryforhumanmeat.3>
+  <advancedafflictiondescription.others.he-hungryforhumanmeat.3>У пацієнта з'явилася тяга до людського м'яса. Не підсувайте руку, якщо хочете зберегти пальці.</advancedafflictiondescription.others.he-hungryforhumanmeat.3>
+  <afflictionname.he-internalburn>Внутрішні опіки</afflictionname.he-internalburn>
+  <afflictionname.he-drankpaint>Нанюхався фарби</afflictionname.he-drankpaint>
+  <afflictiondescription.he-drankpaint.self>Оооох, ну й міцна ж ця фарба!</afflictiondescription.he-drankpaint.self>
+  <afflictiondescription.he-drankpaint.others>Чомусь пацієнт вирішив, що вдихати промислову фарбу — чудова ідея. Скажімо так: він не при своєму розумі.</afflictiondescription.he-drankpaint.others>
+  <afflictionname.he-apprenticechef>Учень кухаря</afflictionname.he-apprenticechef>
+  <afflictiondescription.he-apprenticechef>Ти готовий готувати під керівництвом досвідченого кухаря.</afflictiondescription.he-apprenticechef>
+  <afflictionname.he-steadyhands>Тверда рука</afflictionname.he-steadyhands>
+  <afflictiondescription.he-steadyhands>Руки не тремтять, нерви — як канати.</afflictiondescription.he-steadyhands>
+  <itemmsgdetachcrowbar>[[use]] Від'єднати (монтування)</itemmsgdetachcrowbar>
+  <itemmsgopenuse>[[Use]] Відкрити</itemmsgopenuse>
+  <bottleprinter.infotext.glass>МАТЕРІАЛ ВСТАВЛЕНО\nКРЕСЛЕННЯ ВСТАВЛЕНО\nГОТОВИЙ ДО ДРУКУ СКЛЯНОК.</bottleprinter.infotext.glass>
+  <bottleprinter.blueprintselection>Оберіть модель креслення</bottleprinter.blueprintselection>
+  <bottleprinter.pickblueprint>Обрати креслення</bottleprinter.pickblueprint>
+  <distiller.flourmixture>ГОТОВИЙ ДО ДИСТИЛЯЦІЇ СИНТЕТИЧНОЇ БОРОШНЯНОЇ СУМІШІ</distiller.flourmixture>
+  <distiller.missingitem.sulphuricacid>ПАКЕТ ПОДРІБНЕНОГО НАСІННЯ ВСТАВЛЕНО\nПОМИЛКА: КИСЛОТУ НЕ ЗНАЙДЕНО! ВСТАВТЕ 1X СІРЧАНУ КИСЛОТУ.</distiller.missingitem.sulphuricacid>
+  <interaction.emptyglass>Спорожнити склянку</interaction.emptyglass>
+  <interaction.emptyshaker>Спорожнити шейкер</interaction.emptyshaker>
+  <interaction.disassemble>Розібрати</interaction.disassemble>
+  <interaction.start>Запустити</interaction.start>
+  <interaction.cancel>Скасувати</interaction.cancel>
+  <roomname.bathroom>Ванна кімната</roomname.bathroom>
+  <itemmsgnomeatleft>На цьому трупі вже не лишилось м'яса...</itemmsgnomeatleft>
+  <researchstation.crossbreed>Схрестити</researchstation.crossbreed>
+  <researchstation.crossbreed.infotext>Виявлено можливе схрещування.</researchstation.crossbreed.infotext>
+  <researchstation.crossbreed.missingitem>Неприпустима комбінація. Спробуйте іншу рослину.</researchstation.crossbreed.missingitem>
+  <entitydescription.popnutleaf>Придатний для заварювання чаю.</entitydescription.popnutleaf>
+  <entitydescription.bubbleberryleaf>Придатний для заварювання чаю.</entitydescription.bubbleberryleaf>
+  <entityname.bananaseed>Скибка банана</entityname.bananaseed>
+  <entitydescription.bananaseed>Скибка звичайнісінького європанського банана. Можна посадити.</entitydescription.bananaseed>
+  <entityname.pomacco>Гранатютюн</entityname.pomacco>
+  <entitydescription.pomacco>Трохи бридке, але затягує: суміш вибухового граната з тютюном. Заспокоює і нерви, і шлунок.</entitydescription.pomacco>
+  <entityname.pomaccoseed>Насіння гранатютюну</entityname.pomaccoseed>
+  <entitydescription.pomaccoseed>Генетично модифіковане насіння гібридної рослини гранатютюн.</entitydescription.pomaccoseed>
+  <entityname.saltgrenade>Сольогранат</entityname.saltgrenade>
+  <entitydescription.saltgrenade>Солоний і соковитий гібрид вибухового граната та сольової цибулини. Допомагає при крововтраті. Тримати подалі від води.</entitydescription.saltgrenade>
+  <entityname.saltgrenadeseed>Насіння сольограната</entityname.saltgrenadeseed>
+  <entitydescription.saltgrenadeseed>Генетично модифіковане насіння гібридної рослини сольогранат.</entitydescription.saltgrenadeseed>
+  <entityname.raptorpom>Принада для раптора</entityname.raptorpom>
+  <entitydescription.raptorpom>Соковитий, як вибуховий гранат, і отруйний, як погибель раптора. Сморід приваблює монстрів і зводить їх з глузду.</entitydescription.raptorpom>
+  <entityname.raptorpomseed>Насіння принади для раптора</entityname.raptorpomseed>
+  <entitydescription.raptorpomseed>Генетично модифіковане насіння гібридної рослини, відомої як принада для раптора.</entitydescription.raptorpomseed>
+  <entityname.raptorbacco>Рапторова м'ята</entityname.raptorbacco>
+  <entitydescription.raptorbacco>Токсичність погибелі раптора плюс тютюн: цей психоактивний плід підвищує фізичну форму, але коштом твого глузду.</entitydescription.raptorbacco>
+  <entityname.raptorbaccoseed>Насіння рапторової м'яти</entityname.raptorbaccoseed>
+  <entitydescription.raptorbaccoseed>Генетично модифіковане насіння гібридної рослини рапторова м'ята.</entitydescription.raptorbaccoseed>
+  <entityname.bananacigar>Банансигара</entityname.bananacigar>
+  <entitydescription.bananacigar>Порожнистий банан із сухим тютюновим листям, який можна курити як є. Серед клоунів ти виглядатимеш круто, а серед усіх інших — як клоун...</entitydescription.bananacigar>
+  <entityname.bananacigarseed>Скибка бананютюну</entityname.bananacigarseed>
+  <entitydescription.bananacigarseed>Генетично модифікована скибка гібридної рослини бананютюн. Можна посадити.</entitydescription.bananacigarseed>
+  <entityname.bananagun>Бананоцибулина</entityname.bananagun>
+  <entitydescription.bananagun>Начинений міцним натрієм, цей банан можна стиснути — і він вистрілить залпом фруктової шрапнелі.</entitydescription.bananagun>
+  <entityname.bananagunseed>Скибка бананоцибулини</entityname.bananagunseed>
+  <entitydescription.bananagunseed>Генетично модифікована скибка гібридної рослини бананоцибулина. Можна посадити.</entitydescription.bananagunseed>
+  <entityname.bananafuelrod>Радіоактивний банан</entityname.bananafuelrod>
+  <entitydescription.bananafuelrod>Цей банан дивним чином опромінений: теплий на дотик і твердий на зуб. Клоуни, кажуть, використовують такі як аварійне паливо для реактора...</entitydescription.bananafuelrod>
+  <fabricationheader.fertilizeringredient>Інгредієнт для добрива</fabricationheader.fertilizeringredient>
+  <fabricationdescription.fertilizeringredient>Органічні відходи, які можна переробити на інгредієнти для добрива.</fabricationdescription.fertilizeringredient>
+  <fabricationheader.tobaccoingredient>Тютюновий інгредієнт</fabricationheader.tobaccoingredient>
+  <fabricationdescription.tobaccoingredient>Рослини, з яких можна отримати тютюн.</fabricationdescription.tobaccoingredient>
+  <afflictionname.mood>Стрес</afflictionname.mood>
+  <afflictiondescription.mood.goodmood>Розслаблений і зібраний.</afflictiondescription.mood.goodmood>
+  <afflictiondescription.mood.mediummood>Замотаний, але ще тримається.</afflictiondescription.mood.mediummood>
+  <afflictiondescription.mood.badmood>Один злий європеєць.</afflictiondescription.mood.badmood>
+  <afflictiondescription.mood.awfulmood>Пригнічений і без жодної мотивації.</afflictiondescription.mood.awfulmood>
+  <afflictionname.hygiene>Особиста гігієна</afflictionname.hygiene>
+  <afflictiondescription.hygiene>Не будь брудним європейцем.</afflictiondescription.hygiene>
+  <afflictiondescription.hygiene.self.medium>Почуваєшся замурзаним.</afflictiondescription.hygiene.self.medium>
+  <afflictiondescription.hygiene.self.high>Від тебе смердить, а шкіра вкрита шаром бруду.</afflictiondescription.hygiene.self.high>
+  <afflictiondescription.hygiene.other.low>Пацієнт чистий, наскільки це взагалі можливо для моряка.</afflictiondescription.hygiene.other.low>
+  <afflictiondescription.hygiene.other.medium>Пацієнту не завадило б гарненько вимитися.</afflictiondescription.hygiene.other.medium>
+  <afflictiondescription.hygiene.other.high>Від пацієнта несе жахливим смородом через його огидну гігієну.</afflictiondescription.hygiene.other.high>
+  <afflictionname.fatigue>Втома</afflictionname.fatigue>
+  <afflictiondescription.fatigue>Втомлений працівник — поганий працівник.</afflictiondescription.fatigue>
+  <afflictiondescription.fatigue.self.medium>Тіло починає здавати.</afflictiondescription.fatigue.self.medium>
+  <afflictiondescription.fatigue.self.high>Можеш заснути будь-якої миті.</afflictiondescription.fatigue.self.high>
+  <afflictiondescription.fatigue.other.low>Пацієнт повний сил.</afflictiondescription.fatigue.other.low>
+  <afflictiondescription.fatigue.other.medium>Пацієнту, певно, не завадить відпочинок.</afflictiondescription.fatigue.other.medium>
+  <afflictiondescription.fatigue.other.high>Пацієнт страждає від гострого недосипу.</afflictiondescription.fatigue.other.high>
+  <afflictionname.he-calciumrich>Дієта, багата на кальцій</afflictionname.he-calciumrich>
+  <afflictiondescription.he-calciumrich>Зміцнює кістки та допомагає травленню.</afflictiondescription.he-calciumrich>
+  <afflictionname.he-fatrich>Дієта, багата на жири</afflictionname.he-fatrich>
+  <afflictiondescription.he-fatrich>Корисний жир змащує суглоби! Ти рухаєшся швидше.</afflictiondescription.he-fatrich>
+  <afflictionname.he-proteinrich>Дієта, багата на білок</afflictionname.he-proteinrich>
+  <afflictiondescription.he-proteinrich>Наростив м'язи! Б'єш сильніше й відчуваєш, що можеш підняти зброю.</afflictiondescription.he-proteinrich>
+  <afflictionname.he-vitaminrich>Дієта, багата на вітаміни</afflictionname.he-vitaminrich>
+  <afflictiondescription.he-vitaminrich>Стимулює еритроцити. Довше тримаєш дихання й потроху відновлюєш кров.</afflictiondescription.he-vitaminrich>
+  <afflictionname.he-sugarrich>Дієта, багата на цукор</afflictionname.he-sugarrich>
+  <afflictiondescription.he-sugarrich>Цукровий приплив тримає тебе в тонусі. Швидше навчаєшся, краще настрій і менше втоми.</afflictiondescription.he-sugarrich>
+  <afflictionname.he-fiberrich>Дієта, багата на клітковину</afflictionname.he-fiberrich>
+  <afflictiondescription.he-fiberrich>Клітковина допомагає травленню та від болю в животі.</afflictiondescription.he-fiberrich>
+  <afflictionname.he-watchermindsense>Чуття наглядача</afflictionname.he-watchermindsense>
+  <afflictiondescription.he-watchermindsense>Соки наглядача течуть по твоїх жилах. Швидше навчаєшся, бачиш приховану правду світу, а зір не страждає від перешкод.</afflictiondescription.he-watchermindsense>
+  <afflictionname.he-tobaccoaddiction>Тютюнова залежність</afflictionname.he-tobaccoaddiction>
+  <afflictiondescription.he-tobaccoaddiction>Це шкодить легеням. Тобі бракує повітря.</afflictiondescription.he-tobaccoaddiction>
+  <afflictionname.caffeinated>Кофеїн</afflictionname.caffeinated>
+  <afflictiondescription.caffeinated>Менше хочеться спати й ти трохи швидший.</afflictiondescription.caffeinated>
+  <afflictionname.he-chewinggumbuff>Повний жуйки</afflictionname.he-chewinggumbuff>
+  <afflictiondescription.he-chewinggumbuff>Голод турбує менше, але кишки в тебе скручуються в вузол.</afflictiondescription.he-chewinggumbuff>
+  <afflictionname.worminfection>Паразитичні черви</afflictionname.worminfection>
+  <afflictiondescription.worminfection>Ти з'їв щось не те, і тепер у животі звиваються черви. Лікувати антибіотиками.</afflictiondescription.worminfection>
+  <afflictionname.tapeworminfection>Стьожковий черв'як</afflictionname.tapeworminfection>
+  <afflictiondescription.tapeworminfection>Дуже голодний ціп'як оселився в кишках, і від цього тебе постійно тягне щось погризти. Лікувати антибіотиками.</afflictiondescription.tapeworminfection>
+  <fabricationheader.sugary>Солодкий інгредієнт</fabricationheader.sugary>
+  <fabricationdescription.sugary>Будь-який інгредієнт солодкого смаку.</fabricationdescription.sugary>
+  <fabricationheader.salty>Солоний інгредієнт</fabricationheader.salty>
+  <fabricationdescription.salty>Будь-який інгредієнт солоного смаку.</fabricationdescription.salty>
+  <fabricationheader.smallegg>Мале яйце</fabricationheader.smallegg>
+  <fabricationdescription.smallegg>Будь-яке інопланетне яйце малого калібру.</fabricationdescription.smallegg>
+  <fabricationheader.largeegg>Велике яйце</fabricationheader.largeegg>
+  <fabricationdescription.largeegg>Будь-яке інопланетне яйце великого калібру.</fabricationdescription.largeegg>
+  <entityname.he-freshness>Свіжість</entityname.he-freshness>
+  <entityname.money_5mk>5 мк</entityname.money_5mk>
+  <entitydescription.money_5mk>Додає 5 мк на ваш банківський рахунок.</entitydescription.money_5mk>
+  <entityname.money_25mk>25 мк</entityname.money_25mk>
+  <entitydescription.money_25mk>Додає 25 мк на ваш банківський рахунок.</entitydescription.money_25mk>
+  <entityname.money_50mk>50 мк</entityname.money_50mk>
+  <entitydescription.money_50mk>Додає 50 мк на ваш банківський рахунок.</entitydescription.money_50mk>
+  <entityname.money_75mk>75 мк</entityname.money_75mk>
+  <entitydescription.money_75mk>Додає 75 мк на ваш банківський рахунок.</entitydescription.money_75mk>
+  <entityname.shotgunshellsalt>Дробовий патрон із сіллю</entityname.shotgunshellsalt>
+  <entitydescription.shotgunshellsalt>Саморобний патрон для дробовика зі старою доброю сіллю. Посипле рану сіллю — буквально.</entitydescription.shotgunshellsalt>
+  <entityname.he-omelette>Омлет</entityname.he-omelette>
+  <entitydescription.he-omelette>Багатий на білок і без пташенят.</entitydescription.he-omelette>
+  <entityname.he-popnutbubblesalad>Ягідно-горіховий салат</entityname.he-popnutbubblesalad>
+  <entitydescription.he-popnutbubblesalad>Корисний і кольоровий фруктовий салат з лускогоріха та булькоягоди.</entitydescription.he-popnutbubblesalad>
+  <entityname.he-huskcaviarnori>Ікра хаска з норі</entityname.he-huskcaviarnori>
+  <entitydescription.he-huskcaviarnori>Яйця хаска ніжно лежать на листах норі. Тобі казали, що краплина оцту стерилізує паразита.</entitydescription.he-huskcaviarnori>
+  <entityname.he-potcrawyum>Каструля «Плазун-ням»</entityname.he-potcrawyum>
+  <entitydescription.he-potcrawyum>Густий суп із вареного плазуна. Іноді на поверхню спливають очні яблука.</entitydescription.he-potcrawyum>
+  <entityname.he-crawyumsoup>Плазун-ням</entityname.he-crawyumsoup>
+  <entitydescription.he-crawyumsoup>Густий суп із вареного плазуна. Іноді на поверхню спливають очні яблука.</entitydescription.he-crawyumsoup>
+  <entityname.he-potbonebroth>Каструля кісткового бульйону</entityname.he-potbonebroth>
+  <entitydescription.he-potbonebroth>М'ясо молоха, зварене разом із кісткою. Ідеальне ліки від похмілля.</entitydescription.he-potbonebroth>
+  <entityname.he-bonebroth>Кістковий бульйон</entityname.he-bonebroth>
+  <entitydescription.he-bonebroth>М'ясо молоха, зварене разом із кісткою. Ідеальне ліки від похмілля.</entitydescription.he-bonebroth>
+  <entityname.he-potseaweedsoup>Каструля супу з водоростей</entityname.he-potseaweedsoup>
+  <entitydescription.he-potseaweedsoup>Вегетаріанський суп із вареного норі та насіння. Чудово втамовує спрагу.</entitydescription.he-potseaweedsoup>
+  <entityname.he-seaweedsoup>Суп із водоростей</entityname.he-seaweedsoup>
+  <entitydescription.he-seaweedsoup>Вегетаріанський суп із вареного норі та насіння. Чудово втамовує спрагу.</entitydescription.he-seaweedsoup>
+  <entityname.he-potfondue>Каструля фондю</entityname.he-potfondue>
+  <entitydescription.he-potfondue>Ситна страва: шматочки хліба вмочаєш у розтоплений сир і насолоджуєшся.</entitydescription.he-potfondue>
+  <entityname.he-fondue>Фондю</entityname.he-fondue>
+  <entitydescription.he-fondue>Ситна страва: шматочки хліба вмочаєш у розтоплений сир і насолоджуєшся.</entitydescription.he-fondue>
+  <entityname.he-mrepacket>Сухпайок — пакет</entityname.he-mrepacket>
+  <entitydescription.he-mrepacket>Розпакуй, щоб отримати 2 сухі пайки.</entitydescription.he-mrepacket>
+  <entityname.he-mreration>Сухпайок — зневоднений раціон</entityname.he-mreration>
+  <entitydescription.he-mreration>Готова до вживання їжа невідомого складу, яка не псується. Просто залий водою й насолоджуйся вологою кашею.</entitydescription.he-mreration>
+  <entityname.he-fermentedcabbage>Квашена капуста</entityname.he-fermentedcabbage>
+  <entitydescription.he-fermentedcabbage>Вибілені та заквашені листя овочів набувають особливо кислого смаку.</entitydescription.he-fermentedcabbage>
+  <entityname.he-fermentedraptorbane>Квашена погибель раптора</entityname.he-fermentedraptorbane>
+  <entitydescription.he-fermentedraptorbane>Під час ферментації погибель раптора втрачає токсичність і стає ніжною та гіркуватою. Таке навіть раптор з'їсть.</entitydescription.he-fermentedraptorbane>
+  <entityname.he-fermentedsaltbulb>Квашена сольова цибулина</entityname.he-fermentedsaltbulb>
+  <entitydescription.he-fermentedsaltbulb>У правильному середовищі бактерії розкладають сольові цибулини, прибираючи всю їхню смертельну солоність і додаючи ледь вловиму кислинку.</entitydescription.he-fermentedsaltbulb>
+  <entityname.he-molochefort>Молошфор</entityname.he-molochefort>
+  <entitydescription.he-molochefort>Напівгнилий блакитний сир із молока молоха, який віддали на поталу бактеріям. Дивовижно, але результат не смертельний. Зміцнює імунітет.</entitydescription.he-molochefort>
+  <entityname.he-sauerkraut>Квашена капуста з ковбасками</entityname.he-sauerkraut>
+  <entitydescription.he-sauerkraut>Ковбаски з квашеною капустою. Найкраще смакують із пивом і тирольським співом.</entitydescription.he-sauerkraut>
+  <entityname.he-molochtartare>Тартар із молоха</entityname.he-molochtartare>
+  <entitydescription.he-molochtartare>Мелене м'ясо молоха, подане сирим, зі свіжим яйцем зверху.</entitydescription.he-molochtartare>
+  <entityname.he-preparedmolochsteak>Обсмажений стейк із молоха</entityname.he-preparedmolochsteak>
+  <entitydescription.he-preparedmolochsteak>Стейк із молоха, обсмажений на найбільшій сковорідці, яка в тебе є. Псується без холодильника.</entitydescription.he-preparedmolochsteak>
+  <entityname.he-rawoffal>Сирі субпродукти</entityname.he-rawoffal>
+  <entitydescription.he-rawoffal>Дрібні шматочки й обрізки нутрощів. Псуються без холодильника.</entitydescription.he-rawoffal>
+  <entityname.he-emptyglass>Порожня склянка</entityname.he-emptyglass>
+  <entitydescription.he-emptyglass>Не забувай пити воду.</entitydescription.he-emptyglass>
+  <entityname.he-dirtyglass>Брудна склянка</entityname.he-dirtyglass>
+  <entitydescription.he-dirtyglass>Брудна склянка. Помий її в раковині чи посудомийці.</entitydescription.he-dirtyglass>
+  <entityname.he-waterglass>Склянка води</entityname.he-waterglass>
+  <entitydescription.he-waterglass>Склянка свіжої води.</entitydescription.he-waterglass>
+  <entityname.he-pomberryjuiceglass>Склянка соку «ГранатоЯгода»</entityname.he-pomberryjuiceglass>
+  <entitydescription.he-pomberryjuiceglass>Склянка свіжого соку з вибухового граната та булькоягоди. Солодкий, без штучних смакових добавок.</entitydescription.he-pomberryjuiceglass>
+  <entityname.he-raptorzinejuiceglass>Склянка розчину «Раптозін»</entityname.he-raptorzinejuiceglass>
+  <entitydescription.he-raptorzinejuiceglass>Міцний проносний напій, щоб заспокоїти біль у шлунку та налагодити травлення.</entitydescription.he-raptorzinejuiceglass>
+  <entityname.he-bananashakeglass>Склянка бананового шейка</entityname.he-bananashakeglass>
+  <entitydescription.he-bananashakeglass>Вершковий банановий молочний коктейль із шоколадною посипкою.</entitydescription.he-bananashakeglass>
+  <entityname.he-sparkbulbjuiceglass>Склянка екстракту іскроцибулини</entityname.he-sparkbulbjuiceglass>
+  <entitydescription.he-sparkbulbjuiceglass>Екстракт мутованої сольової цибулини неймовірно бадьорить тіло, якщо не вибухає. На щастя, цукор знижує ризик детонації.</entitydescription.he-sparkbulbjuiceglass>
+  <entityname.he-bloodytobyjuiceglass>Склянка «Кривавого Тобі»</entityname.he-bloodytobyjuiceglass>
+  <entitydescription.he-bloodytobyjuiceglass>Цей коктейль із мутованого тютюну чистить кров від домішок. Він так добре лікує залежності, що деякі мешканці форпостів почали грабувати банки крові, аби швидше дістатися до наступного кайфу.</entitydescription.he-bloodytobyjuiceglass>
+  <entityname.he-seawaterglass>Склянка води</entityname.he-seawaterglass>
+  <entitydescription.he-seawaterglass>На смак солона.</entitydescription.he-seawaterglass>
+  <entityname.he-toiletwaterglass>Склянка води</entityname.he-toiletwaterglass>
+  <entitydescription.he-toiletwaterglass>На смак якась дивна.</entitydescription.he-toiletwaterglass>
+  <entityname.he-glassofmilk>Склянка молока молоха</entityname.he-glassofmilk>
+  <entitydescription.he-glassofmilk>Склянка молока молоха.</entitydescription.he-glassofmilk>
+  <entityname.he-glassofrum>Склянка рому</entityname.he-glassofrum>
+  <entitydescription.he-glassofrum>Склянка рому.</entitydescription.he-glassofrum>
+  <entityname.he-glassofpiraterum>Склянка піратського рому</entityname.he-glassofpiraterum>
+  <entitydescription.he-glassofpiraterum>Склянка піратського рому.</entitydescription.he-glassofpiraterum>
+  <entityname.he-glassofwhiskey>Склянка віскі</entityname.he-glassofwhiskey>
+  <entitydescription.he-glassofwhiskey>Склянка віскі.</entitydescription.he-glassofwhiskey>
+  <entityname.he-glassofhalucinova>Склянка галюцинови</entityname.he-glassofhalucinova>
+  <entitydescription.he-glassofhalucinova>Склянка галюцинови.</entitydescription.he-glassofhalucinova>
+  <entityname.he-glassofcoalitionpremiumbeer>Склянка «Коаліційного преміального»</entityname.he-glassofcoalitionpremiumbeer>
+  <entitydescription.he-glassofcoalitionpremiumbeer>Склянка пива «Коаліційне преміальне».</entitydescription.he-glassofcoalitionpremiumbeer>
+  <entityname.he-glassofjovianforcebeer>Склянка «Юпітерської сили»</entityname.he-glassofjovianforcebeer>
+  <entitydescription.he-glassofjovianforcebeer>Склянка пива «Юпітерська сила».</entitydescription.he-glassofjovianforcebeer>
+  <entityname.he-glassofliquidascensionbeer>Склянка «Рідкого вознесіння»</entityname.he-glassofliquidascensionbeer>
+  <entitydescription.he-glassofliquidascensionbeer>Склянка пива «Рідке вознесіння».</entitydescription.he-glassofliquidascensionbeer>
+  <entityname.he-glassofclownjuicebeer>Склянка «Клоунського соку»</entityname.he-glassofclownjuicebeer>
+  <entitydescription.he-glassofclownjuicebeer>Склянка пива «Клоунський сік».</entitydescription.he-glassofclownjuicebeer>
+  <entityname.he-glassofreaperstributebeer>Склянка «Триб'юту Жнеця»</entityname.he-glassofreaperstributebeer>
+  <entitydescription.he-glassofreaperstributebeer>Склянка пива «Триб'ют Жнеця».</entitydescription.he-glassofreaperstributebeer>
+  <entityname.he-glassofcouwolacola>Склянка ковола-коли</entityname.he-glassofcouwolacola>
+  <entitydescription.he-glassofcouwolacola>Склянка ковола-коли.</entitydescription.he-glassofcouwolacola>
+  <entityname.he-glassofcouwolacolazero>Склянка ковола-коли без цукру</entityname.he-glassofcouwolacolazero>
+  <entitydescription.he-glassofcouwolacolazero>Склянка ковола-коли без цукру.</entitydescription.he-glassofcouwolacolazero>
+  <entityname.he-glassofcouwolacolaradiant>Склянка сяючої ковола-коли</entityname.he-glassofcouwolacolaradiant>
+  <entitydescription.he-glassofcouwolacolaradiant>Склянка сяючої ковола-коли.</entitydescription.he-glassofcouwolacolaradiant>
+  <forcesay.eatingsound>*Ням-ням-ням...*</forcesay.eatingsound>
+  <displayname.boil>[itemname] (Варити)</displayname.boil>
+  <interaction.emptypot>Спорожнити каструлю</interaction.emptypot>
+  <entityname.he-spoon>Ложка</entityname.he-spoon>
+  <entitydescription.he-spoon>Для черпання.</entitydescription.he-spoon>
+  <entityname.he-fork>Виделка</entityname.he-fork>
+  <entitydescription.he-fork>Такий собі міні-тризуб.</entitydescription.he-fork>
+  <entityname.he-dirtyspoon>Брудна ложка</entityname.he-dirtyspoon>
+  <entitydescription.he-dirtyspoon>Помий у раковині.</entitydescription.he-dirtyspoon>
+  <entityname.he-dirtyfork>Брудна виделка</entityname.he-dirtyfork>
+  <entitydescription.he-dirtyfork>Помий у раковині.</entitydescription.he-dirtyfork>
+  <entityname.he-pot>Каструля</entityname.he-pot>
+  <entitydescription.he-pot>Каструля з нержавійки.</entitydescription.he-pot>
+  <entityname.he-dirtypot>Брудна каструля</entityname.he-dirtypot>
+  <entitydescription.he-dirtypot>Каструля заляпана сажею та залишками їжі. Помий у раковині.</entitydescription.he-dirtypot>
+  <entityname.he-potwithwater>Каструля з водою</entityname.he-potwithwater>
+  <entitydescription.he-potwithwater>Каструля, повна води.</entitydescription.he-potwithwater>
+  <entityname.he-emptybowl>Миска</entityname.he-emptybowl>
+  <entitydescription.he-emptybowl>Керамічна миска. Не впусти її. \n‖color:70,70,70,255‖Примітка: перед крафтом дістаньте миски з вмісту, інакше вони зникнуть!‖end‖</entitydescription.he-emptybowl>
+  <entityname.he-dirtybowl>Брудна миска</entityname.he-dirtybowl>
+  <entitydescription.he-dirtybowl>Миска заляпана залишками їжі. Помий у раковині. \n‖color:70,70,70,255‖Примітка: перед крафтом дістаньте миски з вмісту, інакше вони зникнуть!‖end‖</entitydescription.he-dirtybowl>
+  <entityname.he-emptyplate>Тарілка</entityname.he-emptyplate>
+  <entitydescription.he-emptyplate>Керамічна тарілка. Не жбурляй її. \n‖color:70,70,70,255‖Примітка: перед крафтом дістаньте тарілки з вмісту, інакше вони зникнуть!‖end‖</entitydescription.he-emptyplate>
+  <entityname.he-dirtyplate>Брудна тарілка</entityname.he-dirtyplate>
+  <entitydescription.he-dirtyplate>Тарілка заляпана залишками їжі. Помий у раковині. \n‖color:70,70,70,255‖Примітка: перед крафтом дістаньте тарілки з вмісту, інакше вони зникнуть!‖end‖</entitydescription.he-dirtyplate>
+  <entityname.he-pan>Сковорідка</entityname.he-pan>
+  <entitydescription.he-pan>Готуй на плиті їжу, а на екіпажі — дисципліну.</entitydescription.he-pan>
+  <entityname.he-milkingtool>Доїльник молохів</entityname.he-milkingtool>
+  <entitydescription.he-milkingtool>Заспокійливий інструмент, яким водолази видобувають молочні виділення з живих молохів. Сумно відомий серед самотніх доглядачів маяків...</entitydescription.he-milkingtool>
+  <entityname.he-rawfries>Сира картопля фрі</entityname.he-rawfries>
+  <entitydescription.he-rawfries>Кидай картоплину у фритюрницю.</entitydescription.he-rawfries>
+  <entityname.he-fries>Картопля фрі</entityname.he-fries>
+  <entitydescription.he-fries>Хрустка й солона картопля фрі з юпітерської картоплі.</entitydescription.he-fries>
+  <entityname.he-poutine>Путін</entityname.he-poutine>
+  <entitydescription.he-poutine>Картопля фрі, залита розтопленим сиром і густим соусом. Така ж жирна, як і смачна.</entitydescription.he-poutine>
+  <entityname.he-rawnuggets>Купка сирих нагетсів</entityname.he-rawnuggets>
+  <entitydescription.he-rawnuggets>Купка сирих нагетсів. Кинь у фритюрницю.</entitydescription.he-rawnuggets>
+  <entityname.he-cookednugget>Нагетс</entityname.he-cookednugget>
+  <entitydescription.he-cookednugget>М'ясна бовтанка в клярі, смажена у фритюрі.</entitydescription.he-cookednugget>
+  <entityname.he-burger>Бургер</entityname.he-burger>
+  <entitydescription.he-burger>Кулінарна класика, цеглинка космічної колонізації. Подейкують, здоровий європеєць наполовину складається з води, наполовину — з бургерів.</entitydescription.he-burger>
+  <entityname.he-hotdog>Хот-дог</entityname.he-hotdog>
+  <entitydescription.he-hotdog>Перекуси, поки дивишся перегони на багнорапторах.</entitydescription.he-hotdog>
+  <entityname.he-pizza>Піца</entityname.he-pizza>
+  <entitydescription.he-pizza>Пласка основа з тіста, добра порція сиру, шматочки м'яса й, найважливіше, солодкі скибочки фруктів — на пошану стародавнього земного рецепта. Відріж собі шматок!</entitydescription.he-pizza>
+  <entityname.he-pizzaslice>Шматок піци</entityname.he-pizzaslice>
+  <entitydescription.he-pizzaslice>Каваабанґа!</entitydescription.he-pizzaslice>
+  <entityname.he-madnessmeal>Набір «Божевілля»</entityname.he-madnessmeal>
+  <entitydescription.he-madnessmeal>Вміст:\n - 1x Бургер\n - 8x Нагетсів\n - 1x Банка ковола-коли\n - 1x Випадкова іграшка</entitydescription.he-madnessmeal>
+  <entityname.he-rawsausage>Сира сосиска</entityname.he-rawsausage>
+  <entitydescription.he-rawsausage>Смаж на грилі або вари. Псується без холодильника.</entitydescription.he-rawsausage>
+  <entityname.he-sausage>Приготована сосиска</entityname.he-sausage>
+  <entitydescription.he-sausage>Сосиска — вона й в Європі сосиска!</entitydescription.he-sausage>
+  <entityname.he-burnedsausage>Згоріла сосиска</entityname.he-burnedsausage>
+  <entitydescription.he-burnedsausage>Приготована до стану вугілля.</entitydescription.he-burnedsausage>
+  <entityname.he-endwormsausage>Сосиска з черва безодні</entityname.he-endwormsausage>
+  <entitydescription.he-endwormsausage>Сосиска з черва безодні — бездонна насолода!</entitydescription.he-endwormsausage>
+  <entityname.he-burnedendwormsausage>Згоріла сосиска</entityname.he-burnedendwormsausage>
+  <entitydescription.he-burnedendwormsausage>Приготована до стану вугілля.</entitydescription.he-burnedendwormsausage>
+  <entityname.he-rawmeatpatty>Сира котлета</entityname.he-rawmeatpatty>
+  <entitydescription.he-rawmeatpatty>Засмаж на грилі. Псується без холодильника.</entitydescription.he-rawmeatpatty>
+  <entityname.he-meatpatty>Приготована котлета</entityname.he-meatpatty>
+  <entitydescription.he-meatpatty>Засмажена до досконалості.</entitydescription.he-meatpatty>
+  <entityname.he-burnedmeatpatty>Згоріла котлета</entityname.he-burnedmeatpatty>
+  <entitydescription.he-burnedmeatpatty>Приготована до стану вугілля.</entitydescription.he-burnedmeatpatty>
+  <entityname.he-rawspinelingslices>Сирі скибки шпильчака</entityname.he-rawspinelingslices>
+  <entitydescription.he-rawspinelingslices>Нарізаний шпильчак. Смаж на грилі або обсмаж. Псується без холодильника.</entitydescription.he-rawspinelingslices>
+  <entityname.he-spinelingslices>Приготовані скибки шпильчака</entityname.he-spinelingslices>
+  <entitydescription.he-spinelingslices>Приготований шпильчак. Псується без холодильника.</entitydescription.he-spinelingslices>
+  <entityname.he-burnedspinelingslices>Згорілі скибки шпильчака</entityname.he-burnedspinelingslices>
+  <entitydescription.he-burnedspinelingslices>Приготовані до стану вугілля.</entitydescription.he-burnedspinelingslices>
+  <entityname.he-proteinalgaecake>Білково-водоростевий корж</entityname.he-proteinalgaecake>
+  <entitydescription.he-proteinalgaecake>Водоростей тут значно більше, ніж білка. Можна сказати, що корж — це брехня.</entitydescription.he-proteinalgaecake>
+  <entitydescription.he-teamixbubbleberry>Дрібно нарізане листя булькоягоди. Завари в чайнику.</entitydescription.he-teamixbubbleberry>
+  <entitydescription.he-teamixpopnut>Дрібно нарізане листя лускогоріха. Завари в чайнику.</entitydescription.he-teamixpopnut>
+  <entityname.he-coffeemix>Кавова суміш</entityname.he-coffeemix>
+  <entitydescription.he-coffeemix>Кажуть, на Землі кава була така затягуюча, що її замінили здоровішою альтернативою — подрібненими тютюновими бутонами.</entitydescription.he-coffeemix>
+  <entityname.he-chocolatemix>Шоколадна суміш</entityname.he-chocolatemix>
+  <entitydescription.he-chocolatemix>Додай багато молока й цукру, щоб забути, що на Європі справжнє какао закінчилося пів століття тому.</entitydescription.he-chocolatemix>
+  <entityname.he-cupcoffee>Чашка кави</entityname.he-cupcoffee>
+  <entitydescription.he-cupcoffee>Пий до гіркого кінця. Не дає хотіти пити й спати.</entitydescription.he-cupcoffee>
+  <entityname.he-mugcoffee>Кухоль кави</entityname.he-mugcoffee>
+  <entitydescription.he-mugcoffee>Пий до гіркого кінця. Не дає хотіти пити й спати.</entitydescription.he-mugcoffee>
+  <entityname.he-coffeetogo>Кава з собою</entityname.he-coffeetogo>
+  <entitydescription.he-coffeetogo>Пий до гіркого кінця. Не дає хотіти пити й спати.</entitydescription.he-coffeetogo>
+  <entityname.he-cuphotchocolate>Чашка гарячого шоколаду</entityname.he-cuphotchocolate>
+  <entitydescription.he-cuphotchocolate>Зігріє навіть найзамерзлішого моряка. Не дає хотіти пити.</entitydescription.he-cuphotchocolate>
+  <entityname.he-mughotchocolate>Кухоль гарячого шоколаду</entityname.he-mughotchocolate>
+  <entitydescription.he-mughotchocolate>Зігріє навіть найзамерзлішого моряка. Не дає хотіти пити.</entitydescription.he-mughotchocolate>
+  <entityname.he-rawcrawlerfilets>Сире філе плазуна</entityname.he-rawcrawlerfilets>
+  <entitydescription.he-rawcrawlerfilets>Скибки м'яса плазуна. Псуються без холодильника.</entitydescription.he-rawcrawlerfilets>
+  <entityname.he-preparedcrawlerfilets>Приготоване філе плазуна</entityname.he-preparedcrawlerfilets>
+  <entitydescription.he-preparedcrawlerfilets>Філе плазуна, запечене в духовці.</entitydescription.he-preparedcrawlerfilets>
+  <entityname.he-rawhumanfilets>Сире людське філе</entityname.he-rawhumanfilets>
+  <entitydescription.he-rawhumanfilets>Скибки людського м'яса. Псуються без холодильника.</entitydescription.he-rawhumanfilets>
+  <entityname.he-preparedhumanfilets>Приготоване людське філе</entityname.he-preparedhumanfilets>
+  <entitydescription.he-preparedhumanfilets>Людське філе, запечене в духовці.</entitydescription.he-preparedhumanfilets>
+  <entityname.he-rawthresherfilets>Сире філе молотаря</entityname.he-rawthresherfilets>
+  <entitydescription.he-rawthresherfilets>Скибки м'яса молотаря. Псуються без холодильника.</entitydescription.he-rawthresherfilets>
+  <entityname.he-preparedthresherfilets>Приготоване філе молотаря</entityname.he-preparedthresherfilets>
+  <entitydescription.he-preparedthresherfilets>Філе молотаря, запечене в духовці.</entitydescription.he-preparedthresherfilets>
+  <entityname.he-rawhuskfilets>Сирий шмат хаска</entityname.he-rawhuskfilets>
+  <entitydescription.he-rawhuskfilets>Відбірні шматки хаска, жал не входить у комплект. Псуються без холодильника.</entitydescription.he-rawhuskfilets>
+  <entityname.he-preparedhuskfilets>Варений шмат хаска</entityname.he-preparedhuskfilets>
+  <entitydescription.he-preparedhuskfilets>Вари, поки не перестане звиватися.</entitydescription.he-preparedhuskfilets>
+  <talentname.he-sleepyeuropan>Сонний Європеєць</talentname.he-sleepyeuropan>
+  <talentdescription.he-sleepyeuropan>Не забувай час від часу відпочивати в ліжку.</talentdescription.he-sleepyeuropan>
+  <talentname.he-moodyeuropan>Мінливий Європеєць</talentname.he-moodyeuropan>
+  <talentdescription.he-moodyeuropan>Тримай стрес на низькому рівні. Задовольняй свої забаганки й давай собі перепочити.</talentdescription.he-moodyeuropan>
+  <seleectpreferredfood>Оберіть улюблену їжу:</seleectpreferredfood>
+  <seleectpreferreddrink>Оберіть улюблений напій:</seleectpreferreddrink>
+  <randomizelikedfood>Випадково (оберуться 2 випадкові страви)</randomizelikedfood>
+  <randomizelikeddrink>Випадково (обереться 1 випадковий напій)</randomizelikeddrink>
+  <talentname.he-trait_likes_friedfoods>Любить смажену їжу</talentname.he-trait_likes_friedfoods>
+  <talentdescription.he-trait_likes_friedfoods>Ти любиш їсти смажену їжу.</talentdescription.he-trait_likes_friedfoods>
+  <talentname.he-trait_likes_burgers>Любить бургери</talentname.he-trait_likes_burgers>
+  <talentdescription.he-trait_likes_burgers>Ти любиш їсти бургери.</talentdescription.he-trait_likes_burgers>
+  <talentname.he-trait_likes_hotdogs>Любить хот-доги</talentname.he-trait_likes_hotdogs>
+  <talentdescription.he-trait_likes_hotdogs>Ти любиш їсти хот-доги.</talentdescription.he-trait_likes_hotdogs>
+  <talentname.he-trait_likes_filets>Любить філе</talentname.he-trait_likes_filets>
+  <talentdescription.he-trait_likes_filets>Ти любиш їсти філе.</talentdescription.he-trait_likes_filets>
+  <talentname.he-trait_likes_roasts>Любить печеню</talentname.he-trait_likes_roasts>
+  <talentdescription.he-trait_likes_roasts>Ти любиш їсти печеню.</talentdescription.he-trait_likes_roasts>
+  <talentname.he-trait_likes_sandwiches>Любить бутерброди</talentname.he-trait_likes_sandwiches>
+  <talentdescription.he-trait_likes_sandwiches>Ти любиш їсти бутерброди.</talentdescription.he-trait_likes_sandwiches>
+  <talentname.he-trait_likes_omelettes>Любить омлет</talentname.he-trait_likes_omelettes>
+  <talentdescription.he-trait_likes_omelettes>Ти любиш їсти омлет.</talentdescription.he-trait_likes_omelettes>
+  <talentname.he-trait_likes_soups>Любить суп</talentname.he-trait_likes_soups>
+  <talentdescription.he-trait_likes_soups>Ти любиш їсти суп.</talentdescription.he-trait_likes_soups>
+  <talentname.he-trait_likes_salads>Любить салат</talentname.he-trait_likes_salads>
+  <talentdescription.he-trait_likes_salads>Ти любиш їсти салат.</talentdescription.he-trait_likes_salads>
+  <talentname.he-trait_likes_sweets>Любить солодощі</talentname.he-trait_likes_sweets>
+  <talentdescription.he-trait_likes_sweets>Ти любиш їсти солодощі.</talentdescription.he-trait_likes_sweets>
+  <talentname.he-trait_likes_pizza>Любить піцу</talentname.he-trait_likes_pizza>
+  <talentdescription.he-trait_likes_pizza>Ти любиш їсти піцу.</talentdescription.he-trait_likes_pizza>
+  <talentname.he-trait_likes_pasta>Любить пасту</talentname.he-trait_likes_pasta>
+  <talentdescription.he-trait_likes_pasta>Ти любиш їсти пасту.</talentdescription.he-trait_likes_pasta>
+  <talentname.he-trait_likes_fruits>Любить фрукти</talentname.he-trait_likes_fruits>
+  <talentdescription.he-trait_likes_fruits>Ти любиш їсти фрукти.</talentdescription.he-trait_likes_fruits>
+  <talentname.he-trait_likes_beer>Любить пиво</talentname.he-trait_likes_beer>
+  <talentdescription.he-trait_likes_beer>Ти любиш пити пиво.</talentdescription.he-trait_likes_beer>
+  <talentname.he-trait_likes_rum>Любить ром</talentname.he-trait_likes_rum>
+  <talentdescription.he-trait_likes_rum>Ти любиш пити ром.</talentdescription.he-trait_likes_rum>
+  <talentname.he-trait_likes_whiskey>Любить віскі</talentname.he-trait_likes_whiskey>
+  <talentdescription.he-trait_likes_whiskey>Ти любиш пити віскі.</talentdescription.he-trait_likes_whiskey>
+  <talentname.he-trait_likes_tea>Любить чай</talentname.he-trait_likes_tea>
+  <talentdescription.he-trait_likes_tea>Ти любиш пити чай.</talentdescription.he-trait_likes_tea>
+  <talentname.he-trait_likes_cola>Любить колу</talentname.he-trait_likes_cola>
+  <talentdescription.he-trait_likes_cola>Ти любиш пити колу.</talentdescription.he-trait_likes_cola>
+  <afflictionname.trait_likes_friedfoods>Тяга до смаженої їжі</afflictionname.trait_likes_friedfoods>
+  <afflictiondescription.trait_likes_friedfoods>Ти зголоднів: хочеться смаженої їжі.</afflictiondescription.trait_likes_friedfoods>
+  <afflictionname.trait_likes_burgers>Тяга до бургерів</afflictionname.trait_likes_burgers>
+  <afflictiondescription.trait_likes_burgers>Ти зголоднів: хочеться бургерів.</afflictiondescription.trait_likes_burgers>
+  <afflictionname.trait_likes_hotdogs>Тяга до хот-догів</afflictionname.trait_likes_hotdogs>
+  <afflictiondescription.trait_likes_hotdogs>Ти зголоднів: хочеться хот-догів.</afflictiondescription.trait_likes_hotdogs>
+  <afflictionname.trait_likes_filets>Тяга до філе</afflictionname.trait_likes_filets>
+  <afflictiondescription.trait_likes_filets>Ти зголоднів: хочеться філе.</afflictiondescription.trait_likes_filets>
+  <afflictionname.trait_likes_roasts>Тяга до печені</afflictionname.trait_likes_roasts>
+  <afflictiondescription.trait_likes_roasts>Ти зголоднів: хочеться печені.</afflictiondescription.trait_likes_roasts>
+  <afflictionname.trait_likes_sandwiches>Тяга до бутербродів</afflictionname.trait_likes_sandwiches>
+  <afflictiondescription.trait_likes_sandwiches>Ти зголоднів: хочеться бутербродів.</afflictiondescription.trait_likes_sandwiches>
+  <afflictionname.trait_likes_omelettes>Тяга до омлету</afflictionname.trait_likes_omelettes>
+  <afflictiondescription.trait_likes_omelettes>Ти зголоднів: хочеться омлету.</afflictiondescription.trait_likes_omelettes>
+  <afflictionname.trait_likes_soups>Тяга до супу</afflictionname.trait_likes_soups>
+  <afflictiondescription.trait_likes_soups>Ти зголоднів: хочеться супу.</afflictiondescription.trait_likes_soups>
+  <afflictionname.trait_likes_salads>Тяга до салату</afflictionname.trait_likes_salads>
+  <afflictiondescription.trait_likes_salads>Ти зголоднів: хочеться салату.</afflictiondescription.trait_likes_salads>
+  <afflictionname.trait_likes_sweets>Тяга до солодкого</afflictionname.trait_likes_sweets>
+  <afflictiondescription.trait_likes_sweets>Ти зголоднів: хочеться солодкого.</afflictiondescription.trait_likes_sweets>
+  <afflictionname.trait_likes_pizza>Тяга до піци</afflictionname.trait_likes_pizza>
+  <afflictiondescription.trait_likes_pizza>Ти зголоднів: хочеться піци.</afflictiondescription.trait_likes_pizza>
+  <afflictionname.trait_likes_pasta>Тяга до пасти</afflictionname.trait_likes_pasta>
+  <afflictiondescription.trait_likes_pasta>Ти зголоднів: хочеться пасти.</afflictiondescription.trait_likes_pasta>
+  <afflictionname.trait_likes_fruits>Тяга до фруктів</afflictionname.trait_likes_fruits>
+  <afflictiondescription.trait_likes_fruits>Ти зголоднів: хочеться фруктів.</afflictiondescription.trait_likes_fruits>
+  <afflictionname.trait_likes_beer>Тяга до пива</afflictionname.trait_likes_beer>
+  <afflictiondescription.trait_likes_beer>Тебе мучить спрага: хочеться пива.</afflictiondescription.trait_likes_beer>
+  <afflictionname.trait_likes_rum>Тяга до рому</afflictionname.trait_likes_rum>
+  <afflictiondescription.trait_likes_rum>Тебе мучить спрага: хочеться рому.</afflictiondescription.trait_likes_rum>
+  <afflictionname.trait_likes_whiskey>Тяга до віскі</afflictionname.trait_likes_whiskey>
+  <afflictiondescription.trait_likes_whiskey>Тебе мучить спрага: хочеться віскі.</afflictiondescription.trait_likes_whiskey>
+  <afflictionname.trait_likes_tea>Тяга до чаю</afflictionname.trait_likes_tea>
+  <afflictiondescription.trait_likes_tea>Тебе мучить спрага: хочеться чаю.</afflictiondescription.trait_likes_tea>
+  <afflictionname.trait_likes_cola>Тяга до коли</afflictionname.trait_likes_cola>
+  <afflictiondescription.trait_likes_cola>Тебе мучить спрага: хочеться коли.</afflictiondescription.trait_likes_cola>
+  <eventtext.he-hirechef.freechef>«О, привіт! Ви з тієї субмарини, що щойно пристикувалась, так? Вам, часом, не потрібен новий кухар? Шукаю роботу, а на цій станції я нікому не здався.»</eventtext.he-hirechef.freechef>
+  <eventtext.he-hirechef.expensivechef>«Гей, ви з тієї субмарини, що щойно пристикувалась, так? Ця срана станція щойно розірвала мій контракт, і я шукаю екіпаж.»</eventtext.he-hirechef.expensivechef>
+  <eventtext.he-hirechef.howmuch>«Нам би не завадив кухар. Скільки це буде коштувати?»</eventtext.he-hirechef.howmuch>
+  <eventtext.he-hirechef.joinfree>«Я приєднаюся до вашого екіпажу задарма! Тільки витягніть мене з цієї діри, мені потрібні лише кухонні інструменти — і я візьмусь до роботи.»</eventtext.he-hirechef.joinfree>
+  <eventtext.he-hirechef.joinexpensive>«Усього 1250 мк. Цього вистачить, щоб покрити мої борги за азартні ігри та майбутні витрати на випивку.»</eventtext.he-hirechef.joinexpensive>
+  <eventtext.he-hirechef.welcome>«Ласкаво просимо на борт.»</eventtext.he-hirechef.welcome>
+  <eventtext.he-hirechef.thinkaboutit>«Я подумаю.»</eventtext.he-hirechef.thinkaboutit>
+  <eventtext.he-hirechef.chefhired>«Чудово, піду нагострю ножі!»</eventtext.he-hirechef.chefhired>
+  <eventtext.he-hirechef.givemoney>Віддати 1250 мк</eventtext.he-hirechef.givemoney>
+  <eventtext.he-hirechef.nomoney>«Вибачте, але задарма я не працюю. Повертайтеся, коли зможете дозволити собі мої послуги.»</eventtext.he-hirechef.nomoney>
+  <eventtext.he-hirechef.nothiring>«Зараз ми нікого не наймаємо.»</eventtext.he-hirechef.nothiring>
+  <eventtext.he-hirechef.changeyourmind>«Серйозно? Ех, а я так сподівався нарешті забратися звідси... Ну що ж, я тут, якщо передумаєте.»</eventtext.he-hirechef.changeyourmind>
+  <eventtext.he-hirechef.nokitchen>«На нашій субмарині немає кухні.»</eventtext.he-hirechef.nokitchen>
+  <eventtext.he-hirechef.buykitchen>«Шкода. Зазирніть у магазин, там може бути все необхідне: дошка для нарізання, раковина...»</eventtext.he-hirechef.buykitchen>
+  <eventtext.he-hirechef.nevermind>«Забудьте.»</eventtext.he-hirechef.nevermind>
+  <entityname.he-enablesleep>Увімкнути Сонного Європейця</entityname.he-enablesleep>
+  <entitydescription.he-enablesleep>[ПКМ + E] ДОДАТКОВО: вмикає втому для користувача, через що йому доведеться регулярно спати. Увага: після ввімкнення для поточного персонажа вимкнути не можна.</entitydescription.he-enablesleep>
+  <entityname.he-enablemood>Увімкнути Мінливого Європейця</entityname.he-enablemood>
+  <entitydescription.he-enablemood>[ПКМ + E] ДОДАТКОВО: вмикає настрій для користувача, через що він нервуватиме від роботи. Знижуй стрес, їдячи улюблену їжу, випиваючи, вживаючи наркотики чи просто відпочиваючи. Увага: після ввімкнення для поточного персонажа вимкнути не можна.</entitydescription.he-enablemood>
+  <entityname.he-dirtycup>Брудна чашка</entityname.he-dirtycup>
+  <entitydescription.he-dirtycup>Брудна. Помий у раковині.</entitydescription.he-dirtycup>
+  <entityname.he-emptymug>Порожній кухоль</entityname.he-emptymug>
+  <entitydescription.he-emptymug>Порожній кухоль для напоїв. Можна кинути або наповнити гарячим напоєм.</entitydescription.he-emptymug>
+  <entityname.he-dirtymug>Брудний кухоль</entityname.he-dirtymug>
+  <entitydescription.he-dirtymug>Брудний. Помий у раковині.</entitydescription.he-dirtymug>
+  <entityname.he-emptycocktailglass>Порожній келих для коктейлів</entityname.he-emptycocktailglass>
+  <entitydescription.he-emptycocktailglass>Не завадило б його наповнити.</entitydescription.he-emptycocktailglass>
+  <entityname.he-dirtycocktailglass>Брудний келих для коктейлів</entityname.he-dirtycocktailglass>
+  <entitydescription.dirtycocktailglass>Помий у раковині.</entitydescription.dirtycocktailglass>
+  <entityname.he-canopener>Консервний ніж</entityname.he-canopener>
+  <entitydescription.he-canopener>Може відкрити відкриту банку.</entitydescription.he-canopener>
+  <entityname.he-cannedcorn>Консервована кукурудза</entityname.he-cannedcorn>
+  <entitydescription.he-cannedcorn>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedcorn>
+  <entityname.he-cannedcornopen>Консервована кукурудза</entityname.he-cannedcornopen>
+  <entitydescription.he-cannedcornopen>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedcornopen>
+  <entityname.he-cannedmushrooms>Консервовані гриби</entityname.he-cannedmushrooms>
+  <entitydescription.he-cannedmushrooms>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedmushrooms>
+  <entityname.he-cannedmushroomssopen>Консервовані гриби</entityname.he-cannedmushroomssopen>
+  <entitydescription.he-cannedmushroomssopen>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedmushroomssopen>
+  <entityname.he-cannedpotatoes>Консервована картопля</entityname.he-cannedpotatoes>
+  <entitydescription.he-cannedpotatoes>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedpotatoes>
+  <entityname.he-cannedpotatoesopen>Консервована картопля</entityname.he-cannedpotatoesopen>
+  <entitydescription.he-cannedpotatoesopen>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedpotatoesopen>
+  <entityname.he-cannedtomatoes>Консервовані помідори</entityname.he-cannedtomatoes>
+  <entitydescription.he-cannedtomatoes>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedtomatoes>
+  <entityname.he-cannedtomatoesopen>Консервовані помідори</entityname.he-cannedtomatoesopen>
+  <entitydescription.he-cannedtomatoesopen>Рідкісна бляшанка старих земних овочів з часів, коли припаси ще возили з космосу.</entitydescription.he-cannedtomatoesopen>
+  <entityname.he-dough>Тісто</entityname.he-dough>
+  <entitydescription.he-dough>Кулька тіста, розкатана, сподіваємося, чистими руками.</entitydescription.he-dough>
+  <entityname.he-fishtailcocktail>Коктейль «Риб'ячий хвіст»</entityname.he-fishtailcocktail>
+  <entitydescription.he-fishtailcocktail>Святковий алкогольний напій, щоб забути про всі негаразди.</entitydescription.he-fishtailcocktail>
+  <entityname.he-nuggetpack>Пачка нагетсів</entityname.he-nuggetpack>
+  <entitydescription.he-nuggetpack>Коробка з 8 нагетсами.</entitydescription.he-nuggetpack>
+  <entitydescription.he-seaweed>Звичайні водорості, які ростуть навколо Європи.</entitydescription.he-seaweed>
+  <entitydescription.he-shivcommon>Гостра розбита пляшка — зброя для барних бійок.</entitydescription.he-shivcommon>
+  <entitydescription.he-whoopeecushion>Збентеж своїх друзів!</entitydescription.he-whoopeecushion>
+  <entityname.monsterdoner>Донер із монстра</entityname.monsterdoner>
+  <entitydescription.monsterdoner>Величезна купа не першої свіжості м'яса монстра: їсти небезпечно, зате можна викинути з торпедного апарата як саморобну приманку.</entitydescription.monsterdoner>
+  <entityname.monsterdonermeatpiece>Донер із монстра (снаряд)</entityname.monsterdonermeatpiece>
+  <entitydescription.monsterdonermeatpiece>Шматок донера з монстра. НЕ ПОВИННО БУТИ ІНТЕРАКТИВНИМ</entitydescription.monsterdonermeatpiece>
+  <entityname.he-fibermueslibowl>Мюслі з клітковиною</entityname.he-fibermueslibowl>
+  <entitydescription.he-fibermueslibowl>Волокниста рослина з лускогоріхами, змішані в корисний сніданок із пластівців, щоб почати день. Особливо хрусткі.</entitydescription.he-fibermueslibowl>
+  <entityname.he-spam>Банка «Особливого інопланетного м'яса»</entityname.he-spam>
+  <entitydescription.he-spam>Те, що виробники пайків називають «Особливим інопланетним м'ясом», — суміш неякісних відрубів і залишків, визнаних непридатними до вживання. Отриману бовтанку пакують у банку й подають лише найпокірнішим морякам.</entitydescription.he-spam>
+  <entityname.idcardshredded>Подрібнити ID-картку</entityname.idcardshredded>
+  <entitydescription.idcardshredded>Чудовий спосіб позбутися доказів.</entitydescription.idcardshredded>
+  <entityname.he-thresherbufopuree>Молотар із буфо-пюре</entityname.he-thresherbufopuree>
+  <entitydescription.he-thresherbufopuree>Стейк із молотаря з пюре з буфотоксину. Буфотоксин як інгредієнт розколов кулінарних експертів: його цінують за пікантність і ненавидять за психічні епізоди, що за цим слідують.</entitydescription.he-thresherbufopuree>
+  <entityname.he-mudraptorandshrooms>Соте «Грибораптор»</entityname.he-mudraptorandshrooms>
+  <entitydescription.he-mudraptorandshrooms>Багнораптор із грибами, сотейований в оцтовому соусі. Більшість етанолу з грибів випаровується, підсилюючи смак страви.</entitydescription.he-mudraptorandshrooms>
+  <entityname.he-radsausage>РадКовбаса</entityname.he-radsausage>
+  <entitydescription.he-radsausage>Просякла гамма-випромінюванням, ця сосиска набубнявіла до вражаючих розмірів. Лишається лише сподіватися, що це не наштовхне інженера на дивні ідеї...</entitydescription.he-radsausage>
+  <entityname.he-spinelingdip>Шпильчак із BBQ-діпом</entityname.he-spinelingdip>
+  <entitydescription.he-spinelingdip>Обсмажені скибки шпильчака з гіркою домашнього BBQ-соусу для вмочування. Оманливо проста страва: багато кухарів залишали шпильчака без нагляду на грилі й відчували наслідки носом.</entitydescription.he-spinelingdip>
+  <entityname.he-cookiejar>Банка з печивом</entityname.he-cookiejar>
+  <entitydescription.he-cookiejar>Повна печива, повна смаколиків.</entitydescription.he-cookiejar>
+  <entityname.he-cookie>Печиво</entityname.he-cookie>
+  <entitydescription.he-cookie>Хрустке шоколадне печиво, випечене до досконалості. Прощавайте, зуби!</entitydescription.he-cookie>
+  <charactername.he-auntdoris>Євген Клопотенко</charactername.he-auntdoris>
+  <charactername.tutorial_masterchef>Шеф Козюля</charactername.tutorial_masterchef>
+  <charactername.tutorial_deliveryguy>Джонні Боброві Цицьки</charactername.tutorial_deliveryguy>
+  <entityname.nutberrybrushseed>Насіння кущика «Горіхоягідка»</entityname.nutberrybrushseed>
+  <entitydescription.nutberrybrushseed>Посади в садку. Виростає лише лист лускогоріха та булькоягоди.</entitydescription.nutberrybrushseed>
+  <entityname.he-fruitybowl>Фруктова миска</entityname.he-fruitybowl>
+  <entitydescription.he-fruitybowl>Салат із бананів і фруктів. Корисний і багатий на вітаміни.</entitydescription.he-fruitybowl>
+  <entityname.he-elastingum>Еластинова жуйка</entityname.he-elastingum>
+  <entitydescription.he-elastingum>Солодка паста з еластину, яку деякі моряки жують у довгих рейсах, щоб перебити голод. Від надмірного вживання бувають запори.</entitydescription.he-elastingum>
+  <entityname.he-hygienehintitem>Прийняти ванну</entityname.he-hygienehintitem>
+  <entitydescription.he-hygienehintitem>Зануртеся у воду без одягу, щоб змити бруд.</entitydescription.he-hygienehintitem>
+  <afflictionname.milkextraction>Доїння</afflictionname.milkextraction>
+  <afflictiondescription.milkextraction>Доїш молоха.</afflictiondescription.milkextraction>
+  <afflictionname.milkingimmunity>Видоєний досуха</afflictionname.milkingimmunity>
+  <afflictiondescription.milkingimmunity>У молоха закінчується молоко.</afflictiondescription.milkingimmunity>
+  <entityname.he-sippycap>Кепка-напувалка</entityname.he-sippycap>
+  <entitydescription.he-sippycap>Головний убір під спонсорством Ковола-коли, який зазвичай носять на спортивних подіях. Дозволяє втамовувати спрагу без зусиль, зате ціною сорому.</entitydescription.he-sippycap>
+  <entityname.he-spork>Дементонітова ложковилка</entityname.he-spork>
+  <entitydescription.he-spork>Цей заборонений столовий прилад постійно змінюється. Він набуває форми виделки або ложки залежно від того, який образ у голові тримає користувач. На жаль, така неприродна зручність коштує розуму.</entitydescription.he-spork>
+  <entityname.he-embarrassmenthintitem>Напитися</entityname.he-embarrassmenthintitem>
+  <entitydescription.he-embarrassmenthintitem>Напийся й забудь про всі свої клопоти.</entitydescription.he-embarrassmenthintitem>
+  <entityname.he-moodhintitem>Розслабитися</entityname.he-moodhintitem>
+  <entitydescription.he-moodhintitem>Кури, пий, грай в азартні ігри... покращуй настрій побічними заняттями та улюбленою їжею.</entitydescription.he-moodhintitem>
+  <entityname.he-rawpasta>Сира паста</entityname.he-rawpasta>
+  <entitydescription.he-rawpasta>Жменя сирої пасти, якій можна надати різних форм. Мамма міа!</entitydescription.he-rawpasta>
+  <entityname.he-potmudramensoup>Каструля «Брудного рамену»</entityname.he-potmudramensoup>
+  <entitydescription.he-potmudramensoup>Гарячий суп із локшиною, печенею з багнораптора та вареним яйцем окремо. Багато моряків заїжджали на станцію Ямато скуштувати цю страву — ще до того, як гігантський радіоактивний монстр спустошив форпост.</entitydescription.he-potmudramensoup>
+  <entityname.he-mudramensoup>Брудний рамен</entityname.he-mudramensoup>
+  <entitydescription.he-mudramensoup>Гарячий суп із локшиною, печенею з багнораптора та вареним яйцем окремо. Багато моряків заїжджали на станцію Ямато скуштувати цю страву — ще до того, як гігантський радіоактивний монстр спустошив форпост.</entitydescription.he-mudramensoup>
+  <entityname.he-spaghettimeatballs>Спагеті з фрикадельками</entityname.he-spaghettimeatballs>
+  <entitydescription.he-spaghettimeatballs>М'ясо, дрібно змелене й скочене в кульки, з al dente спагеті. Вибір кетчупу як приправи став предметом запеклих суперечок у кулінарних колах.</entitydescription.he-spaghettimeatballs>
+  <entityname.he-macandmoloch>Макарони з сиром молоха</entityname.he-macandmoloch>
+  <entitydescription.he-macandmoloch>Макарони, що тонуть у щедрій порції розплавленого сиру молоха. Хоч це один з найпростіших рецептів, дехто досі вважає за краще купувати готове з коробки, стираючи межу між зручністю та лінощами...</entitydescription.he-macandmoloch>
+  <entityname.he-ailoravioli>Підсмажені равіолі з айолі</entityname.he-ailoravioli>
+  <entitydescription.he-ailoravioli>Закуска з равіолі, начинених дрібно розтертою сольовою цибулиною й смажених в олії. Кажуть, на смак як часник.</entitydescription.he-ailoravioli>
+  <eventtext.couwolaprize.accostyou>До вас підходить роздратований технік. «Ви ж із тих мандрівників, що щойно пристикувалися? Мені треба вам дещо розповісти.»</eventtext.couwolaprize.accostyou>
+  <eventtext.couwolaprize.luckywinner>«Я вже майже місяць застряг тут на ремонті. Два дні тому в обідню перерву дістав із автомата особливу банку. Виявилося, що я щасливий власник 1 000 000-ї банки Ковола, і виграв унікальний приз! Уявляєте?»</eventtext.couwolaprize.luckywinner>
+  <eventtext.couwolaprize.prizeyousay>«Приз, кажете?»</eventtext.couwolaprize.prizeyousay>
+  <eventtext.couwolaprize.shitluck>«Ну, а мені, по правді, ні біса не пощастило. Коли прийшов час забирати нагороду, прийшла звістка, що станцію, куди я мав дістатися, евакуювали... \nОт і стою я тут — великий переможець нічого. Покинути це місце до кінця контракту не можу, а навіть якби й міг, Юпітер його знає, що чекає на тій покинутій станції.»</eventtext.couwolaprize.shitluck>
+  <eventtext.couwolaprize.tiplocation>«Тож ось пропозиція: я підкажу вам, де це, за 300 мк. Мені це все одно дорожче за якийсь мотлох із мерчу Ковола в кінці Європи.»</eventtext.couwolaprize.tiplocation>
+  <eventtext.couwolaprize.payup>Заплатити 300 мк</eventtext.couwolaprize.payup>
+  <eventtext.couwolaprize.nomoney>«Приходьте з грошима або валіть геть.»</eventtext.couwolaprize.nomoney>
+  <eventtext.couwolaprize.gooddeal>«Добра угода. Приз ваш, якщо не стечете кров'ю по дорозі...»</eventtext.couwolaprize.gooddeal>
+  <missionname.gotocouwolaraffle>Велика лотерея Ковола</missionname.gotocouwolaraffle>
+  <missiondescription.gotocouwolaraffle>Вам розповіли, що на цій станції є лімітований мерч Ковола. Може, варто глянути...</missiondescription.gotocouwolaraffle>
+  <missionsuccess.gotocouwolaraffle>Ви знайшли лімітований екзокостюм Ковола-коли!</missionsuccess.gotocouwolaraffle>
+  <missionfailure.gotocouwolaraffle>Ви не знайшли мерч Ковола.</missionfailure.gotocouwolaraffle>
+  <eventtext.spawncouwolasuit.cleanthesuit>Схоже, ви знайшли омріяний костюм Ковола, але його давно покинули, і тепер він заліплений брудом. Спробуйте зрізати все це інструментом.</eventtext.spawncouwolasuit.cleanthesuit>
+  <entityname.he-blubber>Жир</entityname.he-blubber>
+  <entitydescription.he-blubber>Жирова тканина, видобута з морського монстра. Можна використати для виготовлення мила.</entitydescription.he-blubber>
+  <entityname.he-soap>Моряцьке мило</entityname.he-soap>
+  <entitydescription.he-soap>Шматок мила, яким екіпажі субмарин відтирають мастило, олію й плями крові.</entitydescription.he-soap>
+  <afflictionname.he-washedwithsoap>Чистий і пахучий</afflictionname.he-washedwithsoap>
+  <afflictiondescription.he-washedwithsoap>Шкіра бездоганна й приємно пахне. Чистий моряк — щасливий моряк.</afflictiondescription.he-washedwithsoap>
+  <entityname.he-prostheticspatula>Бургер-Фліпер-3000</entityname.he-prostheticspatula>
+  <entitydescription.he-prostheticspatula>Протез-лопатка з необмеженим обертанням на 360°, що значно покращує вміння перевертати бургери. Не рекомендується виконувати ремонт чи битися з одягненою лопаткою.</entitydescription.he-prostheticspatula>
+  <entityname.he-thalameat>Таламом'ясо</entityname.he-thalameat>
+  <entitydescription.he-thalameat>Пульсуючий шматок ще живої печінки таламуса. Невже її... можна приготувати?</entitydescription.he-thalameat>
+  <entityname.he-thalamisalami>Таламі-салямі</entityname.he-thalamisalami>
+  <entitydescription.he-thalamisalami>Змелена кров'яна ковбаса з таламуса, витримана зі спеціями й щільно загорнута. Таку незвичну страву здатні оцінити лише найвідчайдушніші водолази...</entitydescription.he-thalamisalami>
+  <entityname.he-eggplant>Овофлора</entityname.he-eggplant>
+  <entitydescription.he-eggplant>Дивна рослина-паразит, що вражає яйцекладних істот і замінює їхні ембріони яйцеподібними плодами. Заражена особина відкладає рослину серед яєць, доки вона не лопне й цикл не повториться. Але для голодного європейця це такий самий інгредієнт, як і будь-який інший...</entitydescription.he-eggplant>
+  <entityname.he-jotatobush>Кущ юпітерської картоплі</entityname.he-jotatobush>
+  <entitydescription.he-jotatobush>Дикий кущ юпітерської картоплі. Росте лише в природі.</entitydescription.he-jotatobush>
+  <entityname.he-jotato>Юпітерська картопля</entityname.he-jotato>
+  <entitydescription.he-jotato>Культура, що століття тому врятувала Землю, дісталася й Європи, але радіація Юпітера зробила вирощування цієї рослини неможливим.</entitydescription.he-jotato>
+  <entityname.he-potgulash>Каструля гуляшу</entityname.he-potgulash>
+  <entitydescription.he-potgulash>Тушковані субпродукти й овочі з доброю порцією спецій. Гуляш не надто популярний у великих колоніях, бо його часто пов'язують зі скупими мисливськими сезонами та нормуванням.</entitydescription.he-potgulash>
+  <entityname.he-gulashsoup>Гуляш</entityname.he-gulashsoup>
+  <entitydescription.he-gulashsoup>Тушковані субпродукти й овочі з доброю порцією спецій. Гуляш не надто популярний у великих колоніях, бо його часто пов'язують зі скупими мисливськими сезонами та нормуванням.</entitydescription.he-gulashsoup>
+  <entityname.he-pierogiraw>Вареники (сирі)</entityname.he-pierogiraw>
+  <entitydescription.he-pierogiraw>Вареники з м'ясом і юпітерською картоплею та тертим сиром. Потрібно засмажити.</entitydescription.he-pierogiraw>
+  <entityname.he-pierogifried>Вареники</entityname.he-pierogifried>
+  <entitydescription.he-pierogifried>Вареники з м'ясом і юпітерською картоплею та тертим сиром, смажені в олії. Тепла й ситна закуска для довгих рейсів.</entitydescription.he-pierogifried>
+  <entityname.he-jotatopancake>Деруни з юпітерської картоплі</entityname.he-jotatopancake>
+  <entitydescription.he-jotatopancake>Натерта юпітерська картопля, розплющена й засмажена на сковорідці з шматочками нарізаного норі. Легко готувати, але не надто поживно.</entitydescription.he-jotatopancake>
+  <entityname.he-vodka>Горілка «Ванпост»</entityname.he-vodka>
+  <entitydescription.he-vodka>Найдешевший і найміцніший алкоголь, який можна випити, не обпікши горло. Швидкоплинне відчуття сили від цього напою штовхнуло багатьох станційних працівників у прірву залежності.</entitydescription.he-vodka>
+  <entityname.he-kegvodka>Кега горілки «Ванпост»</entityname.he-kegvodka>
+  <entitydescription.he-kegvodka>Кега, повна горілки «Ванпост». Можна використати для наповнення пляшок на розливній станції.</entitydescription.he-kegvodka>
+  <entityname.he-glassofvodka>Склянка горілки «Ванпост»</entityname.he-glassofvodka>
+  <entitydescription.he-glassofvodka>Склянка горілки «Ванпост».</entitydescription.he-glassofvodka>
+  <entityname.he-lardjotatoes>Картопля, смажена на салі</entityname.he-lardjotatoes>
+  <entitydescription.he-lardjotatoes>Товсті скибки юпітерської картоплі, засмажені на тваринному жирі та прикрашені грибами. Ця страва безвідповідально жирна, але на щастя, ніхто на Європі не живе достатньо довго, щоб померти від забитих артерій.</entitydescription.he-lardjotatoes>
+  <entityname.invisibleholder>Взяти предмет</entityname.invisibleholder>
+  <entitydescription.invisibleholder>Невидимий тримач предметів, який зникає при взаємодії. Зручно, щоб предмети трималися на місці без платформ.</entitydescription.invisibleholder>
+  <entityname.spawner>Предмет-спавнер</entityname.spawner>
+  <entitydescription.spawner>Простий спавнер, який можна підключити проводами й створювати предмети за сигналом.</entitydescription.spawner>
+  <npctitle.merchantbutcher>М'ясник</npctitle.merchantbutcher>
+  <eventtext.manualenforceinfo>Список команд для примусового вмикання потреб\n(діють лише на ГРАВЦІВ, не на ботів):\n\n‖color:gui.yellow‖manualenforcehungry‖end‖ (голод і спрага)\n\n‖color:gui.yellow‖manualenforcefilthy‖end‖ (сечовий міхур, дефекація, гігієна)\n\n‖color:gui.yellow‖manualenforcesleepy‖end‖ (втома, сон)\n\n‖color:gui.yellow‖manualenforcemoody‖end‖ (стрес. НЕ РЕКОМЕНДУЄТЬСЯ. Краще використати шприц)\n\n‖color:gui.red‖manualenforceallneeds‖end‖ (усе вищезазначене)</eventtext.manualenforceinfo>
 </infotexts>
