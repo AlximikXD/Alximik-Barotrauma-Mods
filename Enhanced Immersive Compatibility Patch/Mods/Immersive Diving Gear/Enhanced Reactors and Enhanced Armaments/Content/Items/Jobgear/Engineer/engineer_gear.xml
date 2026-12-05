@@ -323,8 +323,8 @@
 				<Item identifier="titaniumaluminiumalloy" amount="1" />
 				<Item identifier="rubber" amount="2" />
 			</Fabricate>
-			<InventoryIcon name="Engineer Hazmat Inventory" texture="%ModDir%/Content/Items/Jobgear/Engineer/Hazmat_Suit_Item.png" sourcerect="9,112,183,117" origin="0.5,0.5" />
-			<Sprite name="Engineer Hazmat Item" texture="%ModDir%/Content/Items/Jobgear/Engineer/Hazmat_Suit_Item.png" sourcerect="10,23,180,75" depth="0.6" origin="0.5,0.5" />
+			<InventoryIcon name="Engineer Hazmat Inventory" texture="%ModDir%/Mods/Enhanced Reactors and Enhanced Armaments/Content/Items/Jobgear/Engineer/Hazmat_Suit_Item.png" sourcerect="9,112,183,117" origin="0.5,0.5" />
+			<Sprite name="Engineer Hazmat Item" texture="%ModDir%/Mods/Enhanced Reactors and Enhanced Armaments/Content/Items/Jobgear/Engineer/Hazmat_Suit_Item.png" sourcerect="10,23,180,75" depth="0.6" origin="0.5,0.5" />
 			<ContainedSprite name="Respawn Diving Suit In Vertical Locker" allowedcontainertags="divingsuitcontainervertical" texture="Content/Items/Diving/RespawnSuit_Items.png" sourcerect="181,0,70,192" depth="0.55" origin="0.5,0.5" />
 			<ContainedSprite name="Respawn Diving Suit Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir:3045796581%/Content/Items/Jobgear/Engineer/HazmatSuit.png" sourcerect="523,21,77,214" depth="0.55" origin="-0.12,-0.13" />
 			<ContainedSprite name="Respawn Diving Suit In Horizontal Locker" allowedcontainertags="divingsuitcontainerhorizontal" texture="Content/Items/Diving/RespawnSuit_Items.png" sourcerect="0,193,230,63" depth="0.55" origin="0.6,0.5" />
