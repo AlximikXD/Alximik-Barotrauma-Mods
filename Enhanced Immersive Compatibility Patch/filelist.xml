@@ -6,10 +6,13 @@
   <Dependency identifier="Immersive Ignitables" names="Immersive Ignitables" ids="3217556378" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="Immersive Diving Gear" names="Immersive Diving Gear" ids="3074045632" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="Immersive Repairs" names="Immersive Repairs" ids="3114087512" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Hungry Europans" names="Hungry Europans" ids="2954998725" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="Baroverhaul" names="Baroverhaul" ids="3279470465" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="More Unique Weapons (v1.1) [ENRU]" names="More Unique Weapons (v1.1) [ENRU]" ids="3249374240" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="Ancient Genes (More Genes)" names="Ancient Genes (More Genes)" ids="3812632851" SteamAppIds="" isoptional="True" order="Above" />
   <Dependency identifier="Anomalous Artefacts" names="Anomalous Artefacts" ids="3169653196" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="Deep sea Warfare" names="Deep sea Warfare" ids="3147664299" SteamAppIds="" isoptional="True" order="Above" />
+  <Dependency identifier="T.S.M MISSIONS-问君此去几时还" names="T.S.M MISSIONS-问君此去几时还" ids="2852411866" SteamAppIds="" isoptional="True" order="Above" />
   <!-- Baroverhaul - Enhanced Immersive Patch W.I.P. -->
   <!-- <Conditional dependencies="ne C" /> -->
   <FileGroup>
@@ -57,5 +60,15 @@
   <FileGroup>
     <Conditional dependencies="Enhanced Reactors, More Unique Weapons (v1.1) [ENRU]" operator="and" />
     <Item file="%ModDir%/Mods/Enhanced Reactors/More Unique Weapons (v1.1) [ENRU]/Enhanced Reactors/Content/Items/Weapons/Weapon.xml" />
+  </FileGroup>
+  <!-- Hungry Europans - Deep sea Warfare Compatibility Patch W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Hungry Europans, Deep sea Warfare" operator="and" />
+    <Item file="%ModDir%/Mods/Hungry Europans/Deep sea Warfare/medicalitems.xml" />
+  </FileGroup>
+  <!-- Immersive Ignitables - T.S.M MISSIONS Compatibility Patch W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Immersive Ignitables, T.S.M MISSIONS-问君此去几时还" operator="and" />
+    <Item file="%ModDir%/Mods/Immersive Ignitables/T.S.M MISSIONS/smoking.xml" />
   </FileGroup>
 </contentpackage>

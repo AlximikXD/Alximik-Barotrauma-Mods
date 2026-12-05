@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Override>
+    <Item name="Crystal Whiskey" identifier="crystalwhiskeybottle" category="Misc" subcategory="Drinks" maxstacksize="4" maxstacksizecharacterinventory="1" cargocontaineridentifier="he-liquorcrate" description="Bottle of expensive whiskey cherished amongst submarine captains." Tags="smallitem,drinkitem,alcoholitem,bottle" useinhealthinterface="false" scale="0.4" impactsoundtag="impact_bottle_glass" impacttolerance="5.5" isshootable="true" requireaimtouse="true">
+      <PreferredContainer secondary="wreckmedcab,abandonedmedcab,piratemedcab" amount="1" spawnprobability="0.02" />
+      <PreferredContainer secondary="abandonedcrewcab,piratecrewcab" minamount="1" maxamount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.1" notcampaign="true" notpvp="true" />
+      <PreferredContainer primary="medfabcab" secondary="medcab" />
+      <Price baseprice="350" sold="false">
+        <Price storeidentifier="merchantclown" minavailable="0" maxavailable="3" sold="true">
+          <Reputation faction="clowns" min="30" />
+        </Price>
+        <Price storeidentifier="merchantnightclub" minavailable="20" sold="true" />
+      </Price>
+      <Fabricate suitablefabricators="vendingmachine" requiredtime="1" requiredmoney="350" fabricationlimitmin="2" fabricationlimitmax="6" />
+      <Deconstruct time="10">
+        <Item identifier="crystalwhiskeyglass" amount="4" />
+      </Deconstruct>
+      <Sprite texture="%ModDir:3147664299%/Items/items4.png" sourcerect="13,9,54,111" depth="0.6" origin="0.5,0.5" />
+      <InventoryIcon texture="%ModDir:3147664299%/Items/items4.png" sourcerect="135,3,67,139" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir:3147664299%/Items/items4.png" sourcerect="229,11,54,111" depth="0.6" maxcondition="99" />
+      <Body width="27" height="66" density="15" />
+      <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="30,29" holdpos="30,-15" holdangle="0" aimangle="120" aimable="false" swingwhenaiming="true" swingamount="3,9" swingspeed="0.2" msg="ItemMsgPickUpSelect">
+        <StatusEffect type="OnSecondaryUse" target="This" Condition="99" setvalue="true">
+          <Conditional Condition="equals 100" />
+          <Sound file="Content/Items/Medical/ITEM_bottleOpen.ogg" loop="false" range="200" volume="5.0" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="This" Condition="-6.0">
+          <ParticleEmitter particle="juicedrop" particlespersecond="10" scalemin="1" scalemax="1.5" distancemin="20" distancemax="25" anglemin="80" anglemax="100" velocitymin="40" velocitymax="60" copyentityangle="true" lifetimemultiplier="0.10" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character">
+          <Affliction identifier="psychosisresistance" amount="6" />
+          <Affliction identifier="drunk" amount="3" />
+          <ReduceAffliction identifier="hallucinating" amount="2.0" />
+          <ReduceAffliction identifier="psychosis" amount="2.0" />
+          <ReduceAffliction identifier="nausea" amount="2" />
+          <ReduceAffliction identifier="chemaddiction" amount="0.5" />
+          <ReduceAffliction type="damage" amount="0.2" />
+          <Sound file="%ModDir:3147664299%/Sounds/Bottledrinking.ogg" loop="true" range="200" volume="5.0" />
+        </StatusEffect>
+        <StatusEffect type="OnImpact" target="This">
+          <Explosion range="0.0" structuredamage="0" itemdamage="0" force="0.0" severlimbsprobability="0.0" decal="fruitsplatter1" decalsize="1.0" />
+          <ParticleEmitter particle="whitegoosplash" anglemin="0" anglemax="360" particleamount="2" velocitymin="0" velocitymax="0" scalemin="0.5" scalemax="1" />
+          <Sound file="Content/Sounds/Damage/GlassImpact1.ogg" selectionmode="Random" range="600" />
+          <Sound file="Content/Sounds/Damage/GlassImpact2.ogg" selectionmode="Random" range="600" />
+          <Sound file="Content/Sounds/Damage/GlassImpact3.ogg" selectionmode="Random" range="600" />
+          <Sound file="Content/Sounds/Damage/GlassImpact4.ogg" selectionmode="Random" range="600" />
+          <Remove />
+        </StatusEffect>
+        <StatusEffect type="OnBroken" target="This">
+          <Remove />
+        </StatusEffect>
+      </Holdable>
+    </Item>
+    <Item name="Crystal Whiskey Glass" identifier="crystalwhiskeyglass" category="Misc" subcategory="Drinks" maxstacksize="8" cargocontaineridentifier="he-liquorcrate" description="A glass of expensive whiskey." Tags="smallitem,drinkitem,alcoholitem,glass,fullglass" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_bottle_glass">
+      <PreferredContainer secondary="wreckmedcab,abandonedmedcab,piratemedcab" amount="1" spawnprobability="0.05" />
+      <PreferredContainer secondary="abandonedcrewcab,piratecrewcab" minamount="1" maxamount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.1" notcampaign="true" notpvp="true" />
+      <PreferredContainer primary="medfabcab" secondary="medcab" />
+      <Sprite texture="%ModDir:3147664299%/Items/items4.png" sourcerect="13,136,27,34" depth="0.6" origin="0.5,0.5" />
+      <InventoryIcon texture="%ModDir:3147664299%/Items/items4.png" sourcerect="76,81,48,58" origin="0.5,0.5" />
+      <SuitableTreatment type="psychosis" suitability="12" />
+      <Body width="20" height="20" density="20" />
+      <!-- characterusable="false" because the "Use" action is triggered via a status effect when the bottle is empty, can't be done just by hitting E -->
+      <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" characterusable="false" aimpos="31,28" holdpos="30,-15" holdangle="0" aimangle="120" aimable="false" swingwhenaiming="true" swingamount="3,9" swingspeed="0.2" msg="ItemMsgPickUpSelect">
+        <StatusEffect type="OnSecondaryUse" target="This" Condition="-30.0" />
+        <StatusEffect type="OnSecondaryUse" target="This">
+          <Conditional Condition="gte 99" />
+        </StatusEffect>
+        <StatusEffect type="OnSecondaryUse" target="This">
+          <Conditional Condition="lt 95" />
+          <Sound file="Content/Items/Medical/ITEM_drinkingLoop.ogg" range="250" loop="true" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="This" Condition="-100.0" setvalue="true">
+          <Conditional Condition="gt 1" />
+          <Sound file="Content/Items/Medical/ITEM_drinkingQuick.ogg" range="250" />
+        </StatusEffect>
+        <!-- When beer is drunk -->
+        <StatusEffect type="OnSecondaryUse" target="This,UseTarget" duration="10" disabledeltatime="true">
+          <Conditional Condition="lte 1" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnSecondaryUse" target="This">
+          <ParticleEmitter particle="juicedrop" particlespersecond="10" scalemin="1" scalemax="1.5" distancemin="20" distancemax="25" anglemin="80" anglemax="100" velocitymin="40" velocitymax="60" copyentityangle="true" lifetimemultiplier="0.10" />
+        </StatusEffect>
+        <!-- When beer is used in Health GUI -->
+        <StatusEffect type="OnUse" target="UseTarget" duration="24" stackable="false">
+          <Affliction identifier="psychosisresistance" amount="6" />
+          <Affliction identifier="drunk" amount="3" />
+          <ReduceAffliction identifier="hallucinating" amount="2.0" />
+          <ReduceAffliction identifier="psychosis" amount="2.0" />
+          <ReduceAffliction identifier="nausea" amount="2" />
+          <ReduceAffliction identifier="chemaddiction" amount="0.5" />
+          <ReduceAffliction type="damage" amount="0.2" />
+        </StatusEffect>
+        <StatusEffect type="OnBroken" target="This">
+          <Remove />
+        </StatusEffect>
+      </Holdable>
+    </Item>
+  </Override>
+</Items>
