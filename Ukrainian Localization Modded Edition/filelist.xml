@@ -10,7 +10,8 @@
   <Text file="%ModDir%/Texts/UkrainianVanillaNew.xml" />
   <!-- Ukrainian DLCCompanionUpdate W.I.P. -->
   <Text file="%ModDir%/Texts/UkrainianDLCCompanionUpdate.xml" />
-  <!-- <Text file="%ModDir%/DLC/UkrainianDLC.xml" /> -->
+  <!-- DLC W.I.P. -->
+  <Text file="%ModDir%/DLC/UkrainianDLC.xml" />
   <Text file="%ModDir%/Mods/MoreLevelContent.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Missions.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Structures.xml" />
