@@ -8,6 +8,13 @@
   <missionheader0.tsmmission11>Записано в Архіві Безодні № 011</missionheader0.tsmmission11>
   <missionmessage0.tsmmission11>Ми ніколи не дозволимо нікому ступити на нашу землю!</missionmessage0.tsmmission11>
   <missionsonarlabel.tsmmission11>Блукаючі зорі</missionsonarlabel.tsmmission11>
+  <!-- tsmmission11_easy -->
+  <missionname.tsmmission11_easy>Межовий випадок*Один</missionname.tsmmission11_easy>
+  <missiondescription.tsmmission11_easy>Після відкриття дверей Безодні звідти з'явилося багато відвідувачів. Ми позначили їх на відстані, але тепер виявили сигнали в районі T.S.M. Ми будемо битися з ними з мечами в руках!</missiondescription.tsmmission11_easy>
+  <missionsuccess.tsmmission11_easy>Падіння зірок</missionsuccess.tsmmission11_easy>
+  <missionheader0.tsmmission11_easy>Записано в Архіві Безодні № 011</missionheader0.tsmmission11_easy>
+  <missionmessage0.tsmmission11_easy>Ми ніколи не дозволимо нікому ступити на нашу землю!</missionmessage0.tsmmission11_easy>
+  <missionsonarlabel.tsmmission11_easy>Блукаючі зорі</missionsonarlabel.tsmmission11_easy>
   <!-- tsmmission12 -->
   <missionname.tsmmission12>Небесний Пес пожирає сонце світлом згасаючого майбутнього</missionname.tsmmission12>
   <missiondescription.tsmmission12>T.S.M веде бій на передовій № 73 і не має зайвих сил для зачистки цього сектора, але гарантовано: той, хто вб'є цих монстрів, отримає винагороду в [reward]mk.</missiondescription.tsmmission12>
@@ -29,6 +36,13 @@
   <missionheader0.tsmmission14>Машини з Безодні</missionheader0.tsmmission14>
   <missionmessage0.tsmmission14>Ціль знищено</missionmessage0.tsmmission14>
   <missionsonarlabel.tsmmission14>Негайно повертайтеся</missionsonarlabel.tsmmission14>
+  <!-- tsmmission14_easy -->
+  <missionname.tsmmission14_easy>Бенкет усіх кібернетиків</missionname.tsmmission14_easy>
+  <missiondescription.tsmmission14_easy>Виявлено появу кібер-черв'яків, які суттєво вплинули на безпеку цього водного шляху. Ми обіцяємо, що вам заплатять [reward]mk, якщо ви їх уб'єте.</missiondescription.tsmmission14_easy>
+  <missionsuccess.tsmmission14_easy>Скиньте всіх Богів!</missionsuccess.tsmmission14_easy>
+  <missionheader0.tsmmission14_easy>Машини з Безодні</missionheader0.tsmmission14_easy>
+  <missionmessage0.tsmmission14_easy>Ціль знищено</missionmessage0.tsmmission14_easy>
+  <missionsonarlabel.tsmmission14_easy>Негайно повертайтеся</missionsonarlabel.tsmmission14_easy>
   <!-- tsmmission15 -->
   <missionname.tsmmission15>Усі зібрані бурі штовхають мене до обрію</missionname.tsmmission15>
   <missiondescription.tsmmission15>Великий рій Молотоголовів загрожує безпеці між [location1] та [location2]. Рій пошкодив незліченні станції, подекуди їх називають богами. Тож, капітане, вам потрібно негайно вирушити та знищити їх.</missiondescription.tsmmission15>
@@ -43,6 +57,13 @@
   <missionheader0.tsmmission16>Удар, якого не сталося</missionheader0.tsmmission16>
   <missionmessage0.tsmmission16>Ви добре попрацювали, капітане, ви знову убезпечили цю територію.</missionmessage0.tsmmission16>
   <missionsonarlabel.tsmmission16>Латчери</missionsonarlabel.tsmmission16>
+  <!-- tsmmission16_easy -->
+  <missionname.tsmmission16_easy>Наближаються Латчери!</missionname.tsmmission16_easy>
+  <missiondescription.tsmmission16_easy>T.S.M помітила групу Латчерів, що наближається. Обіцяємо, що кожен, хто уб'є цих Латчерів, отримає премію в [reward]mk.</missiondescription.tsmmission16_easy>
+  <missionsuccess.tsmmission16_easy>Зламати Гак</missionsuccess.tsmmission16_easy>
+  <missionheader0.tsmmission16_easy>Удар, якого не сталося</missionheader0.tsmmission16_easy>
+  <missionmessage0.tsmmission16_easy>Ви добре попрацювали, капітане, ви знову убезпечили цю територію.</missionmessage0.tsmmission16_easy>
+  <missionsonarlabel.tsmmission16_easy>Латчери</missionsonarlabel.tsmmission16_easy>
   <!-- tsmmission17 -->
   <missionname.tsmmission17>Звір першого погляду</missionname.tsmmission17>
   <missiondescription.tsmmission17>Капітане, наші сканери виявили кількох Матрон Кроулерів та їхні виводки, які ведуть тут територіальні суперечки. Їхній конфлікт заважає нашій навігації. Ми відправили невелику групу воїнів T.S.M, але вони зникли невдовзі після цього. З огляду на терміновість ми обрали вас для цього завдання: повністю знищте всі популяції Кроулерів і з'ясуйте, що сталося зі зниклими солдатами.</missiondescription.tsmmission17>
@@ -52,12 +73,19 @@
   <missionsonarlabel.tsmmission17>Кроулер</missionsonarlabel.tsmmission17>
   <!--EMBI实验体-->
   <!-- tsmmission21 -->
-  <missionname.tsmmission21>Europa Magical Biology Ink</missionname.tsmmission21>
-  <missiondescription.tsmmission21>Europa Magical Biology Ink пожертвувала партію змінених загадкових істот, але ці істоти втекли під час тестування корпорацією. Ми відправили загін «Захід сонця» розібратися з ними, але вони втратили зв'язок зі штабом наступної секунди після зіткнення. Будьте обережні, капітане, це не звичайні Спайнелінги! Обережно!</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>Ні слова про це завдання, інакше Europa Magical Biology Ink отримає величезний штраф.</missionsuccess.tsmmission21>
+  <missionname.tsmmission21>Піддослідний EMBI</missionname.tsmmission21>
+  <missiondescription.tsmmission21>Транспорт EMBI з піддослідним №001 зазнав аварії в цьому проході. Частина піддослідних вижила й тепер блукає цими водами. Вони надзвичайно агресивні, тому прохід закрито, а влада терміново шукає того, хто розв'яже проблему.</missiondescription.tsmmission21>
+  <missionsuccess.tsmmission21>Ця місія має лишитися суворо конфіденційною.</missionsuccess.tsmmission21>
   <missionheader0.tsmmission21>Збій утримання</missionheader0.tsmmission21>
   <missionmessage0.tsmmission21>Тсс! Тихіше!</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>Об'єкт № 1</missionsonarlabel.tsmmission21>
+  <!-- tsmmission21_easy -->
+  <missionname.tsmmission21_easy>Піддослідний EMBI</missionname.tsmmission21_easy>
+  <missiondescription.tsmmission21_easy>Транспорт EMBI з піддослідним №001 зазнав аварії в цьому проході. Частина піддослідних вижила й тепер блукає цими водами. Вони надзвичайно агресивні, тому прохід закрито, а влада терміново шукає того, хто розв'яже проблему.</missiondescription.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>Ця місія має лишитися суворо конфіденційною.</missionsuccess.tsmmission21_easy>
+  <missionheader0.tsmmission21_easy>Збій утримання</missionheader0.tsmmission21_easy>
+  <missionmessage0.tsmmission21_easy>Тсс! Тихіше!</missionmessage0.tsmmission21_easy>
+  <missionsonarlabel.tsmmission21_easy>Об'єкт № 1</missionsonarlabel.tsmmission21_easy>
   <!-- tsmmission23 -->
   <missionname.tsmmission23>Випробувальний полігон EMBI (1)</missionname.tsmmission23>
   <missiondescription.tsmmission23>EMBI кинула виклик: їхній новий об'єкт готовий до використання, зараз набираються екіпажі, які мають сміливість битися з ним, під час бою вони фіксуватимуть дані. Вам добре заплатять, якщо повернетеся цілими.</missiondescription.tsmmission23>
@@ -66,6 +94,14 @@
   <missionheader0.tsmmission23>Погребальна пісня смерті</missionheader0.tsmmission23>
   <missionmessage0.tsmmission23>Погребальна пісня смерті пролунала, але це хвала зв'язку з іншим світом.</missionmessage0.tsmmission23>
   <missionsonarlabel.tsmmission23>ТРИ КОРОЛІ</missionsonarlabel.tsmmission23>
+  <!-- tsmmission23_easy -->
+  <missionname.tsmmission23_easy>Випробувальний полігон EMBI (1)</missionname.tsmmission23_easy>
+  <missiondescription.tsmmission23_easy>EMBI кинула виклик: їхній новий об'єкт готовий до використання, зараз набираються екіпажі, які мають сміливість битися з ним, під час бою вони фіксуватимуть дані. Вам добре заплатять, якщо повернетеся цілими.</missiondescription.tsmmission23_easy>
+  <missionsuccess.tsmmission23_easy>Боги оплакують! Дайте почути... хто ридає——</missionsuccess.tsmmission23_easy>
+  <missionfailure.tsmmission23_easy>Ви зазнали невдачі... зрештою</missionfailure.tsmmission23_easy>
+  <missionheader0.tsmmission23_easy>Погребальна пісня смерті</missionheader0.tsmmission23_easy>
+  <missionmessage0.tsmmission23_easy>Погребальна пісня смерті пролунала, але це хвала зв'язку з іншим світом.</missionmessage0.tsmmission23_easy>
+  <missionsonarlabel.tsmmission23_easy>ТРИ КОРОЛІ</missionsonarlabel.tsmmission23_easy>
   <!-- tsmmission24 -->
   <missionname.tsmmission24>Пекло в Безодні</missionname.tsmmission24>
   <missiondescription.tsmmission24>EMBI змінила об'єкт T044Y на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними, не знаємо, чи ви зацікавлені.</missiondescription.tsmmission24>
@@ -74,6 +110,14 @@
   <missionheader0.tsmmission24>Мітка мертвих</missionheader0.tsmmission24>
   <missionmessage0.tsmmission24>Крик землі відлунює в безодні. Почуйте, як вона виє від люті, а тертя її жвал верещить над морем. Полум'я вивергається з її пащі, горячи безкінечно.</missionmessage0.tsmmission24>
   <missionsonarlabel.tsmmission24>T044Y</missionsonarlabel.tsmmission24>
+  <!-- tsmmission24_easy -->
+  <missionname.tsmmission24_easy>Пекло в Безодні</missionname.tsmmission24_easy>
+  <missiondescription.tsmmission24_easy>EMBI змінила об'єкт T044Y на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними, не знаємо, чи ви зацікавлені.</missiondescription.tsmmission24_easy>
+  <missionsuccess.tsmmission24_easy>Крики землі відлунюють у глибинах, де вона ревить у люті. Тертя її жвал розсилає пронизливі верески по навколишніх водах. Полум'я, яке вона вивергає, горить безкінечно.....</missionsuccess.tsmmission24_easy>
+  <missionfailure.tsmmission24_easy>Ви зазнали невдачі... зрештою</missionfailure.tsmmission24_easy>
+  <missionheader0.tsmmission24_easy>Мітка мертвих</missionheader0.tsmmission24_easy>
+  <missionmessage0.tsmmission24_easy>Крик землі відлунює в безодні. Почуйте, як вона виє від люті, а тертя її жвал верещить над морем. Полум'я вивергається з її пащі, горячи безкінечно.</missionmessage0.tsmmission24_easy>
+  <missionsonarlabel.tsmmission24_easy>T044Y</missionsonarlabel.tsmmission24_easy>
   <!-- tsmmission25 -->
   <missionname.tsmmission25>Світло гнилого дерева</missionname.tsmmission25>
   <missiondescription.tsmmission25>EMBI змінила Subject009 на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними, не знаємо, чи ви зацікавлені.</missiondescription.tsmmission25>
@@ -82,6 +126,14 @@
   <missionheader0.tsmmission25>Усвідомлення, що ніколи не згасає</missionheader0.tsmmission25>
   <missionmessage0.tsmmission25>Спустошлива Чума проноситься по льоду, зі зброєю в руці й серці, ніщо не вічне.</missionmessage0.tsmmission25>
   <missionsonarlabel.tsmmission25>Піддослідний 009</missionsonarlabel.tsmmission25>
+  <!-- tsmmission25_easy -->
+  <missionname.tsmmission25_easy>Світло гнилого дерева</missionname.tsmmission25_easy>
+  <missiondescription.tsmmission25_easy>EMBI змінила Subject009 на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними, не знаємо, чи ви зацікавлені.</missiondescription.tsmmission25_easy>
+  <missionsuccess.tsmmission25_easy>Отруйні ікла піддослідного 009 вилучено. Його висохлий смолоскип блукає в безодні. Лід кишить трупами. Та не бійтеся, бо наш сталевий велетень пильнує нас.</missionsuccess.tsmmission25_easy>
+  <missionfailure.tsmmission25_easy>Ви зазнали невдачі... зрештою</missionfailure.tsmmission25_easy>
+  <missionheader0.tsmmission25_easy>Усвідомлення, що ніколи не згасає</missionheader0.tsmmission25_easy>
+  <missionmessage0.tsmmission25_easy>Спустошлива Чума проноситься по льоду, зі зброєю в руці й серці, ніщо не вічне.</missionmessage0.tsmmission25_easy>
+  <missionsonarlabel.tsmmission25_easy>Піддослідний 009</missionsonarlabel.tsmmission25_easy>
   <!-- tsmmission26 -->
   <missionname.tsmmission26>Кігті пам'яті</missionname.tsmmission26>
   <missiondescription.tsmmission26>EMBI змінила T037α на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними.</missiondescription.tsmmission26>
@@ -90,6 +142,14 @@
   <missionheader0.tsmmission26>Темрява з Безодні</missionheader0.tsmmission26>
   <missionmessage0.tsmmission26>На Європі блискає блискавка й гримить грім, велетенська машина ревить, а проте оборона все ще стоїть.</missionmessage0.tsmmission26>
   <missionsonarlabel.tsmmission26>T037α</missionsonarlabel.tsmmission26>
+  <!-- tsmmission26_easy -->
+  <missionname.tsmmission26_easy>Кігті пам'яті</missionname.tsmmission26_easy>
+  <missiondescription.tsmmission26_easy>EMBI змінила T037α на основі даних, зібраних минулого разу, зараз набираються екіпажі, які мають сміливість битися з ними.</missiondescription.tsmmission26_easy>
+  <missionsuccess.tsmmission26_easy>Я явлю вам своє творіння, що перевершує богів.</missionsuccess.tsmmission26_easy>
+  <missionfailure.tsmmission26_easy>Ви зазнали невдачі... зрештою</missionfailure.tsmmission26_easy>
+  <missionheader0.tsmmission26_easy>Темрява з Безодні</missionheader0.tsmmission26_easy>
+  <missionmessage0.tsmmission26_easy>На Європі блискає блискавка й гримить грім, велетенська машина ревить, а проте оборона все ще стоїть.</missionmessage0.tsmmission26_easy>
+  <missionsonarlabel.tsmmission26_easy>T037α</missionsonarlabel.tsmmission26_easy>
   <!--新生-->
   <!-- tsmmission31 -->
   <missionname.tsmmission31>Полювання на піддослідного 003</missionname.tsmmission31>
@@ -98,6 +158,13 @@
   <missionheader0.tsmmission31>Завдання виконано</missionheader0.tsmmission31>
   <missionmessage0.tsmmission31>Усіх об'єктів зачищено, дякуємо за ваші дані.</missionmessage0.tsmmission31>
   <missionsonarlabel.tsmmission31>Піддослідний 003</missionsonarlabel.tsmmission31>
+  <!-- tsmmission31_easy -->
+  <missionname.tsmmission31_easy>Полювання на піддослідного 003</missionname.tsmmission31_easy>
+  <missiondescription.tsmmission31_easy>EMBI випустила зграю нових об'єктів, які чекають на випробування. Зараз вони загнані в печеру, де є кілька маяків-баз. Якщо бажаєте, ви маєте вбити об'єкти та знищити маяки-бази, а наприкінці ми зберемо дані для подальших тестів.</missiondescription.tsmmission31_easy>
+  <missionsuccess.tsmmission31_easy>Дані завантажено</missionsuccess.tsmmission31_easy>
+  <missionheader0.tsmmission31_easy>Завдання виконано</missionheader0.tsmmission31_easy>
+  <missionmessage0.tsmmission31_easy>Усіх об'єктів зачищено, дякуємо за ваші дані.</missionmessage0.tsmmission31_easy>
+  <missionsonarlabel.tsmmission31_easy>Піддослідний 003</missionsonarlabel.tsmmission31_easy>
   <!-- tsmmission32 -->
   <missionname.tsmmission32>Існуюче минуле</missionname.tsmmission32>
   <missiondescription.tsmmission32>Ми виявили в печері кількох вартових та їхні капсули, залишені інопланетними істотами. Схоже, вони досі виконують своє останнє завдання——Зачистіть цю печеру: ваше завдання — убити все живе та знищити їхні капсули.</missiondescription.tsmmission32>
@@ -105,6 +172,13 @@
   <missionheader0.tsmmission32>Зачекайте, поки ця війна закінчиться</missionheader0.tsmmission32>
   <missionmessage0.tsmmission32>Якби випала нагода покинути Європу, як творець цих Машин. Я хочу побачити захід сонця, відчути пори року, так само, як вона бажала.</missionmessage0.tsmmission32>
   <missionsonarlabel.tsmmission32>Фрактальний прибиральник</missionsonarlabel.tsmmission32>
+  <!-- tsmmission32_easy -->
+  <missionname.tsmmission32_easy>Існуюче минуле</missionname.tsmmission32_easy>
+  <missiondescription.tsmmission32_easy>Ми виявили в печері кількох вартових та їхні капсули, залишені інопланетними істотами. Схоже, вони досі виконують своє останнє завдання——Зачистіть цю печеру: ваше завдання — убити все живе та знищити їхні капсули.</missiondescription.tsmmission32_easy>
+  <missionsuccess.tsmmission32_easy>Це історія про те, як покинуте знищило інше покинуте.</missionsuccess.tsmmission32_easy>
+  <missionheader0.tsmmission32_easy>Зачекайте, поки ця війна закінчиться</missionheader0.tsmmission32_easy>
+  <missionmessage0.tsmmission32_easy>Якби випала нагода покинути Європу, як творець цих Машин. Я хочу побачити захід сонця, відчути пори року, так само, як вона бажала.</missionmessage0.tsmmission32_easy>
+  <missionsonarlabel.tsmmission32_easy>Фрактальний прибиральник</missionsonarlabel.tsmmission32_easy>
   <!-- tsmmission33 -->
   <missionname.tsmmission33>Бурхливі хвилі, височенні хвилі</missionname.tsmmission33>
   <missiondescription.tsmmission33>Невдовзі після того, як ми відігнали зграю молотоголових, з'явилася нова зграя місцевих, які й далі залишаються в цьому місці. Через це цього разу ми вб'ємо їх усіх, а не відганятимемо. Ми щедро вас винагородимо.</missiondescription.tsmmission33>
@@ -112,6 +186,13 @@
   <missionheader0.tsmmission33>Додайте ще одну душу до списку</missionheader0.tsmmission33>
   <missionmessage0.tsmmission33>Нарешті мирний час</missionmessage0.tsmmission33>
   <missionsonarlabel.tsmmission33>Рій Списоголових</missionsonarlabel.tsmmission33>
+  <!-- tsmmission33_easy -->
+  <missionname.tsmmission33_easy>Бурхливі хвилі, височенні хвилі</missionname.tsmmission33_easy>
+  <missiondescription.tsmmission33_easy>Невдовзі після того, як ми відігнали зграю молотоголових, з'явилася нова зграя місцевих, які й далі залишаються в цьому місці. Через це цього разу ми вб'ємо їх усіх, а не відганятимемо. Ми щедро вас винагородимо.</missiondescription.tsmmission33_easy>
+  <missionsuccess.tsmmission33_easy>Свіжа кров на вашому списі</missionsuccess.tsmmission33_easy>
+  <missionheader0.tsmmission33_easy>Додайте ще одну душу до списку</missionheader0.tsmmission33_easy>
+  <missionmessage0.tsmmission33_easy>Нарешті мирний час</missionmessage0.tsmmission33_easy>
+  <missionsonarlabel.tsmmission33_easy>Рій Списоголових</missionsonarlabel.tsmmission33_easy>
   <!-- tsmmission34 -->
   <missionname.tsmmission34>Мікровійна</missionname.tsmmission34>
   <missiondescription.tsmmission34>Під час тесту ми зменшили кількох латчерів, але через їхній надто малий розмір вони прорвалися крізь установку. Ви маєте розібратися з ними, доки це не стало проблемою, живими чи мертвими.</missiondescription.tsmmission34>
@@ -119,6 +200,13 @@
   <missionheader0.tsmmission34>Не можна пошкодувати</missionheader0.tsmmission34>
   <missionmessage0.tsmmission34>Якби справді настав день, коли бажання здійснюються, усі наслідки були б відсічені.</missionmessage0.tsmmission34>
   <missionsonarlabel.tsmmission34>Мікролатчери</missionsonarlabel.tsmmission34>
+  <!-- tsmmission34_easy -->
+  <missionname.tsmmission34_easy>Мікровійна</missionname.tsmmission34_easy>
+  <missiondescription.tsmmission34_easy>Під час тесту ми зменшили кількох латчерів, але через їхній надто малий розмір вони прорвалися крізь установку. Ви маєте розібратися з ними, доки це не стало проблемою, живими чи мертвими.</missiondescription.tsmmission34_easy>
+  <missionsuccess.tsmmission34_easy>Цікавий експеримент</missionsuccess.tsmmission34_easy>
+  <missionheader0.tsmmission34_easy>Не можна пошкодувати</missionheader0.tsmmission34_easy>
+  <missionmessage0.tsmmission34_easy>Якби справді настав день, коли бажання здійснюються, усі наслідки були б відсічені.</missionmessage0.tsmmission34_easy>
+  <missionsonarlabel.tsmmission34_easy>Мікролатчери</missionsonarlabel.tsmmission34_easy>
   <!-- tsmmission35 -->
   <missionname.tsmmission35>Приплив Молохів</missionname.tsmmission35>
   <missiondescription.tsmmission35>Ми виявили рій аномальних Молохів, що нападають на кораблі між [location1] та [location2]. Будьте обережні, це не звичайні Молохи, остерігайтеся лютих.</missiondescription.tsmmission35>
@@ -126,6 +214,13 @@
   <missionheader0.tsmmission35>Полювання завершено</missionheader0.tsmmission35>
   <missionmessage0.tsmmission35>Знищення підтверджено, будь ласка, повертайтеся</missionmessage0.tsmmission35>
   <missionsonarlabel.tsmmission35>Рій Молохів</missionsonarlabel.tsmmission35>
+  <!-- tsmmission35_easy -->
+  <missionname.tsmmission35_easy>Приплив Молохів</missionname.tsmmission35_easy>
+  <missiondescription.tsmmission35_easy>Ми виявили рій аномальних Молохів, що нападають на кораблі між [location1] та [location2]. Будьте обережні, це не звичайні Молохи, остерігайтеся лютих.</missiondescription.tsmmission35_easy>
+  <missionsuccess.tsmmission35_easy>Рій Молохів зачищено</missionsuccess.tsmmission35_easy>
+  <missionheader0.tsmmission35_easy>Полювання завершено</missionheader0.tsmmission35_easy>
+  <missionmessage0.tsmmission35_easy>Знищення підтверджено, будь ласка, повертайтеся</missionmessage0.tsmmission35_easy>
+  <missionsonarlabel.tsmmission35_easy>Рій Молохів</missionsonarlabel.tsmmission35_easy>
   <!-- tsmmission36 -->
   <missionname.tsmmission36>Їхня земля — їхня кров</missionname.tsmmission36>
   <missiondescription.tsmmission36>Дедалі більше людей тиснеться на станціях, що спричиняє брак приміщень. Тому ми вирішили відкрити нову станцію, ми просканували руїни з ідеальним розташуванням. Але всередині залишилося багато вартових, тож ми сподіваємося, що ви допоможете нам упоратися з ними. Гроші не будуть проблемою.</missiondescription.tsmmission36>
@@ -140,6 +235,13 @@
   <missionheader0.tsmmission37>Надгробок Вічності</missionheader0.tsmmission37>
   <missionmessage0.tsmmission37>Згідно зі звітом про завдання, поданим Вілою, Альянс прорвав T.S.M і стратив наставника Беренширу, Сократа, в ім'я справедливості. Після цього Берен Гілл безслідно зникла. Адвентисти обманом зробили її ключем до Відьми Злиття, а величезний мутований черв'як був носієм відьми Адвентистів. Я досі пам'ятаю, як ми вчилися разом у коледжі, вона так любила співати. Мені дуже подобалося, як вона збирала нас разом, щоб розповісти, наскільки чудовими були ідеї її наставника, але, на жаль, пізніше мені вже ніколи не випадало шансу почути їх знову.</missionmessage0.tsmmission37>
   <missionsonarlabel.tsmmission37>Відьма</missionsonarlabel.tsmmission37>
+  <!-- tsmmission37_easy -->
+  <missionname.tsmmission37_easy>Полювання на відьму</missionname.tsmmission37_easy>
+  <missiondescription.tsmmission37_easy>Ми знайшли корабель хористки, яка напала, і за даними дистанційного спостереження, схоже, вона зазнала вторинної мутації. Згідно з розвідданими від Віли, цей мутований черв'як, імовірно, є носієм раніше зниклого капітана Боренширу. Ми не впевнені, що відбувалося в період зникнення, а Віла досі не надала додаткової інформації. Але хто б не був цим черв'яком, якщо його не зупинити, він завдасть ще більшої шкоди.</missiondescription.tsmmission37_easy>
+  <missionsuccess.tsmmission37_easy>Щелепа відьми</missionsuccess.tsmmission37_easy>
+  <missionheader0.tsmmission37_easy>Надгробок Вічності</missionheader0.tsmmission37_easy>
+  <missionmessage0.tsmmission37_easy>Згідно зі звітом про завдання, поданим Вілою, Альянс прорвав T.S.M і стратив наставника Беренширу, Сократа, в ім'я справедливості. Після цього Берен Гілл безслідно зникла. Адвентисти обманом зробили її ключем до Відьми Злиття, а величезний мутований черв'як був носієм відьми Адвентистів. Я досі пам'ятаю, як ми вчилися разом у коледжі, вона так любила співати. Мені дуже подобалося, як вона збирала нас разом, щоб розповісти, наскільки чудовими були ідеї її наставника, але, на жаль, пізніше мені вже ніколи не випадало шансу почути їх знову.</missionmessage0.tsmmission37_easy>
+  <missionsonarlabel.tsmmission37_easy>Відьма</missionsonarlabel.tsmmission37_easy>
   <!-- tsmmission38 -->
   <missionname.tsmmission38>Створення альбіносів*один</missionname.tsmmission38>
   <missiondescription.tsmmission38>У судноплавному каналі є якісь відвідувачі, але очевидно, що ці істоти не звичайні варіанти, їх хтось створив. Гаразд, моряки, час винести сміття.</missiondescription.tsmmission38>
@@ -148,8 +250,16 @@
   <missionheader0.tsmmission38>Світло світанку</missionheader0.tsmmission38>
   <missionmessage0.tsmmission38>Після «дощу» кров і морська вода помінялися ідентичностями. Угорі метеори пролітали небом; унизу під нашими ногами лежали гори трупів і моря крові.</missionmessage0.tsmmission38>
   <missionsonarlabel.tsmmission38>Спайн-альбінос</missionsonarlabel.tsmmission38>
+  <!-- tsmmission38_easy -->
+  <missionname.tsmmission38_easy>Створення альбіносів*один</missionname.tsmmission38_easy>
+  <missiondescription.tsmmission38_easy>У судноплавному каналі є якісь відвідувачі, але очевидно, що ці істоти не звичайні варіанти, їх хтось створив. Гаразд, моряки, час винести сміття.</missiondescription.tsmmission38_easy>
+  <missionsuccess.tsmmission38_easy>Перший виступ родини альбіносів</missionsuccess.tsmmission38_easy>
+  <missionfailure.tsmmission38_easy>Смерть у процесі</missionfailure.tsmmission38_easy>
+  <missionheader0.tsmmission38_easy>Світло світанку</missionheader0.tsmmission38_easy>
+  <missionmessage0.tsmmission38_easy>Після «дощу» кров і морська вода помінялися ідентичностями. Угорі метеори пролітали небом; унизу під нашими ногами лежали гори трупів і моря крові.</missionmessage0.tsmmission38_easy>
+  <missionsonarlabel.tsmmission38_easy>Спайн-альбінос</missionsonarlabel.tsmmission38_easy>
   <!-- tsmmission39 -->
-  <missionname.tsmmission39>Довга подорож у 1,36 мільйона миль</missionname.tsmmission39>
+  <missionname.tsmmission39>Довга дорога завдовжки 1,36 мільйона миль</missionname.tsmmission39>
   <missiondescription.tsmmission39>Глибоководні механізми неспокійно ворушаться, океан кипить, а гуркіт колосального джерела енергії відлунює... Цей канал огорнутий таємницею. Капітане, закликаємо вас розслідувати.</missiondescription.tsmmission39>
   <missionsuccess.tsmmission39>Гість від Сонця</missionsuccess.tsmmission39>
   <missionfailure.tsmmission39>Кипляче озеро</missionfailure.tsmmission39>
@@ -160,6 +270,18 @@
     "Потім Земля замовкла. Міжусобиці, напади глибоководних жахіть... Колись обнадійлива колонізація стала синонімом жаху. Колоністи стикалися з частими «безоднєвими кризами»: обладнання знищувалося, батискафи зникали..."
     "Тепер колонізація просувається обережно. Станції покладаються на крихкі підводні проходи; кожне занурення — ризик життя і смерті. Європа — не просто прикордоння, це небезпечна невідомість, символ і надії, і людської дурості. Подейкують, що її глибини приховують більше: справжню інопланетну біосферу чи сутності за межами уяви."</missionmessage0.tsmmission39>
   <missionsonarlabel.tsmmission39>Сонячний указ</missionsonarlabel.tsmmission39>
+  <!-- tsmmission39_easy -->
+  <missionname.tsmmission39_easy>Довга дорога завдовжки 1,36 мільйона миль</missionname.tsmmission39_easy>
+  <missiondescription.tsmmission39_easy>Глибоководні механізми неспокійно ворушаться, океан кипить, а гуркіт колосального джерела енергії відлунює... Цей канал огорнутий таємницею. Капітане, закликаємо вас розслідувати.</missiondescription.tsmmission39_easy>
+  <missionsuccess.tsmmission39_easy>Гість від Сонця</missionsuccess.tsmmission39_easy>
+  <missionfailure.tsmmission39_easy>Кипляче озеро</missionfailure.tsmmission39_easy>
+  <missionheader0.tsmmission39_easy>Боротьба людства</missionheader0.tsmmission39_easy>
+  <missionmessage0.tsmmission39_easy>"Чи знали ви? Підльодовий океан Європи приховує безмежні невідомості, а її крижана кора завтовшки десятки кілометрів — останній замок, що береже таємниці глибин."
+    "Спочатку людство десятиліттями будувало низку глибоководних колоніальних станцій. За допомогою зонда-піонера «Europa Pioneer» ми пробурили лід і заклали основу інфраструктури. Ці станції були самодостатніми, з'єднаними мережею підводних тунелів, що зв'язували сталеві острови, які пливли в безодні."
+    "Проте перетворення Європи людством захиталося. З розширенням колоній виникли непередбачені проблеми. Станції зіткнулися з «екологічними аномаліями» — місцеві форми життя, піддослідні види чи таємниці з безодні почали розмножуватися. Ці сутності, продукти швидкої еволюції, виявляли паразитичні та хижацькі риси. Ще гірше, що хімічні забруднювачі від зондів і гірничого обладнання пробудили стародавніх, невимовних істот."
+    "Потім Земля замовкла. Міжусобиці, напади глибоководних жахіть... Колись обнадійлива колонізація стала синонімом жаху. Колоністи стикалися з частими «безоднєвими кризами»: обладнання знищувалося, батискафи зникали..."
+    "Тепер колонізація просувається обережно. Станції покладаються на крихкі підводні проходи; кожне занурення — ризик життя і смерті. Європа — не просто прикордоння, це небезпечна невідомість, символ і надії, і людської дурості. Подейкують, що її глибини приховують більше: справжню інопланетну біосферу чи сутності за межами уяви."</missionmessage0.tsmmission39_easy>
+  <missionsonarlabel.tsmmission39_easy>Сонячний указ</missionsonarlabel.tsmmission39_easy>
   <!-- tsmmission40 -->
   <missionname.tsmmission40>Нескінченне пограбування</missionname.tsmmission40>
   <missiondescription.tsmmission40>Раніше ми підібрали в цьому каналі стародавню сутність чуми. Під час очищення заражених істот кілька Молохів прорвали оборону й втекли. Через кілька днів свідки повідомили про мутованих Молохів у цих місцях. З'ясуйте, чи це ті, що втекли.</missiondescription.tsmmission40>
@@ -168,14 +290,29 @@
   <missionheader0.tsmmission40>Поширення чуми</missionheader0.tsmmission40>
   <missionmessage0.tsmmission40>Чума заражає не лише людей, а й інших істот. Заражені монстри стають агресивнішими — схоже, вони прагнуть очистити ці води.</missionmessage0.tsmmission40>
   <missionsonarlabel.tsmmission40>Невідомо</missionsonarlabel.tsmmission40>
+  <!-- tsmmission40_easy -->
+  <missionname.tsmmission40_easy>Нескінченне пограбування</missionname.tsmmission40_easy>
+  <missiondescription.tsmmission40_easy>Раніше ми підібрали в цьому каналі стародавню сутність чуми. Під час очищення заражених істот кілька Молохів прорвали оборону й втекли. Через кілька днів свідки повідомили про мутованих Молохів у цих місцях. З'ясуйте, чи це ті, що втекли.</missiondescription.tsmmission40_easy>
+  <missionsuccess.tsmmission40_easy>Безіменне прокляття</missionsuccess.tsmmission40_easy>
+  <missionfailure.tsmmission40_easy>Чума поглинає екіпаж</missionfailure.tsmmission40_easy>
+  <missionheader0.tsmmission40_easy>Поширення чуми</missionheader0.tsmmission40_easy>
+  <missionmessage0.tsmmission40_easy>Чума заражає не лише людей, а й інших істот. Заражені монстри стають агресивнішими — схоже, вони прагнуть очистити ці води.</missionmessage0.tsmmission40_easy>
+  <missionsonarlabel.tsmmission40_easy>Невідомо</missionsonarlabel.tsmmission40_easy>
   <!--移植-->
   <!-- tsmmission41 -->
   <missionname.tsmmission41>Землетрус</missionname.tsmmission41>
   <missiondescription.tsmmission41>Виявлено інтенсивні імпульсні завади. Цей канал сколихують сильні поштовхи. Капітани, тримайтеся осторонь. T.S.M вирішить це.</missiondescription.tsmmission41>
   <missionsuccess.tsmmission41>Розпочався катаклізмний струс.</missionsuccess.tsmmission41>
-  <missionheader0.tsmmission41>Суд</missionheader0.tsmmission41>
+  <missionheader0.tsmmission41>Вирок</missionheader0.tsmmission41>
   <missionmessage0.tsmmission41>Я віддаю час безодні, даючи йому вирувати під моїм конем. Я копаю собі могилу у власних очах.</missionmessage0.tsmmission41>
   <missionsonarlabel.tsmmission41>Епіцентр</missionsonarlabel.tsmmission41>
+  <!-- tsmmission41_easy -->
+  <missionname.tsmmission41_easy>Землетрус</missionname.tsmmission41_easy>
+  <missiondescription.tsmmission41_easy>Виявлено інтенсивні імпульсні завади. Цей канал сколихують сильні поштовхи. Капітани, тримайтеся осторонь. T.S.M вирішить це.</missiondescription.tsmmission41_easy>
+  <missionsuccess.tsmmission41_easy>Розпочався катаклізмний струс.</missionsuccess.tsmmission41_easy>
+  <missionheader0.tsmmission41_easy>Вирок</missionheader0.tsmmission41_easy>
+  <missionmessage0.tsmmission41_easy>Я віддаю час безодні, даючи йому вирувати під моїм конем. Я копаю собі могилу у власних очах.</missionmessage0.tsmmission41_easy>
+  <missionsonarlabel.tsmmission41_easy>Епіцентр</missionsonarlabel.tsmmission41_easy>
   <!-- tsmmission42 -->
   <missionname.tsmmission42>Приплив Левіафана</missionname.tsmmission42>
   <missiondescription.tsmmission42>На Землі були китобої. На Європі в нас є схожі мисливці, але їхня здобич — не звичайний кит. Моряче, вирушай до цільової зони та знищ усіх китоподібних.</missiondescription.tsmmission42>
@@ -190,6 +327,13 @@
   <missionheader0.tsmmission43>Прощавайте! Дредноути!</missionheader0.tsmmission43>
   <missionmessage0.tsmmission43>Справжньому флоту дредноутів місце на Кладовищі кораблів.</missionmessage0.tsmmission43>
   <missionsonarlabel.tsmmission43>Флот дредноутів</missionsonarlabel.tsmmission43>
+  <!-- tsmmission43_easy -->
+  <missionname.tsmmission43_easy>Флот дредноутів</missionname.tsmmission43_easy>
+  <missiondescription.tsmmission43_easy>Флот дредноутів Альянсу впав у цьому регіоні. Але розвідка свідчить, що вони досі «живі». Ваше завдання: гарантувати їхню справжню смерть. Зауваження: рекомендується тактика надмобільного бою.</missiondescription.tsmmission43_easy>
+  <missionsuccess.tsmmission43_easy>Надмобільна війна</missionsuccess.tsmmission43_easy>
+  <missionheader0.tsmmission43_easy>Прощавайте! Дредноути!</missionheader0.tsmmission43_easy>
+  <missionmessage0.tsmmission43_easy>Справжньому флоту дредноутів місце на Кладовищі кораблів.</missionmessage0.tsmmission43_easy>
+  <missionsonarlabel.tsmmission43_easy>Флот дредноутів</missionsonarlabel.tsmmission43_easy>
   <!-- tsmmission44 -->
   <missionname.tsmmission44>Самозванець</missionname.tsmmission44>
   <missiondescription.tsmmission44>Капітане, гірнича станція повідомляє, що її судна атакує сама шахта. Хоч це й звучить абсурдно, все одно розслідуйте.</missiondescription.tsmmission44>
@@ -204,6 +348,13 @@
   <missionheader0.tsmmission45>Нерозказана трагедія</missionheader0.tsmmission45>
   <missionmessage0.tsmmission45>Цивілізація та історія тягнуть його вниз.</missionmessage0.tsmmission45>
   <missionsonarlabel.tsmmission45>Близнюки</missionsonarlabel.tsmmission45>
+  <!-- tsmmission45_easy -->
+  <missionname.tsmmission45_easy>Подвійна аномалія</missionname.tsmmission45_easy>
+  <missiondescription.tsmmission45_easy>Дві інопланетні конструкції, керовані двома людськими мозками, чинять тут розруху. Хоч технологія незрозуміла, вона безсумнівно нелюдська. Покладіть край їхнім стражданням.</missiondescription.tsmmission45_easy>
+  <missionsuccess.tsmmission45_easy>Оператор, Бунтівник, Підбурювач</missionsuccess.tsmmission45_easy>
+  <missionheader0.tsmmission45_easy>Нерозказана трагедія</missionheader0.tsmmission45_easy>
+  <missionmessage0.tsmmission45_easy>Цивілізація та історія тягнуть його вниз.</missionmessage0.tsmmission45_easy>
+  <missionsonarlabel.tsmmission45_easy>Близнюки</missionsonarlabel.tsmmission45_easy>
   <!-- tsmmission46 -->
   <missionname.tsmmission46>Тінь екліптики</missionname.tsmmission46>
   <missiondescription.tsmmission46>Коли крила стають плавцями, починається вторгнення. Вони мешкають у печерах безодні, вартові, як дракони. Це їхнє королівство — киньте виклик їхньому виводку, і почнеться війна.</missiondescription.tsmmission46>
@@ -211,6 +362,13 @@
   <missionheader0.tsmmission46>Кінець гробниці</missionheader0.tsmmission46>
   <missionmessage0.tsmmission46>Переможцям не потрібно шанувати життя; справжня гармонія — міф. Коли падає останній громоподібний удар, навіть вартові печер стають поживою для океану, не залишаючи по собі нічого.</missionmessage0.tsmmission46>
   <missionsonarlabel.tsmmission46>Фантом</missionsonarlabel.tsmmission46>
+  <!-- tsmmission46_easy -->
+  <missionname.tsmmission46_easy>Тінь екліптики</missionname.tsmmission46_easy>
+  <missiondescription.tsmmission46_easy>Коли крила стають плавцями, починається вторгнення. Вони мешкають у печерах безодні, вартові, як дракони. Це їхнє королівство — киньте виклик їхньому виводку, і почнеться війна.</missiondescription.tsmmission46_easy>
+  <missionsuccess.tsmmission46_easy>Залізні коні, золоті списи</missionsuccess.tsmmission46_easy>
+  <missionheader0.tsmmission46_easy>Кінець гробниці</missionheader0.tsmmission46_easy>
+  <missionmessage0.tsmmission46_easy>Переможцям не потрібно шанувати життя; справжня гармонія — міф. Коли падає останній громоподібний удар, навіть вартові печер стають поживою для океану, не залишаючи по собі нічого.</missionmessage0.tsmmission46_easy>
+  <missionsonarlabel.tsmmission46_easy>Фантом</missionsonarlabel.tsmmission46_easy>
   <!-- tsmmission47 -->
   <missionname.tsmmission47>Пронизувач хмар</missionname.tsmmission47>
   <missiondescription.tsmmission47>Новий вид риб, Кит-пронизувач хмар, ковзає морем, як птахи крізь хмари. Лагідні, але могутні, їхнє м'ясо — делікатес. Але розлютіть їх, і вони накинуться зграєю. У печері — їхня ікра: усуньте загрозу, і рибалки зможуть вільно збирати врожай.</missiondescription.tsmmission47>
@@ -218,6 +376,13 @@
   <missionheader0.tsmmission47>Криваша різанина</missionheader0.tsmmission47>
   <missionmessage0.tsmmission47>Екіпаж зафіксував зображення — запис найпідлішого злочину людства: геноциду цілого виду.</missionmessage0.tsmmission47>
   <missionsonarlabel.tsmmission47>Кит-пронизувач хмар</missionsonarlabel.tsmmission47>
+  <!-- tsmmission47_easy -->
+  <missionname.tsmmission47_easy>Пронизувач хмар</missionname.tsmmission47_easy>
+  <missiondescription.tsmmission47_easy>Новий вид риб, Кит-пронизувач хмар, ковзає морем, як птахи крізь хмари. Лагідні, але могутні, їхнє м'ясо — делікатес. Але розлютіть їх, і вони накинуться зграєю. У печері — їхня ікра: усуньте загрозу, і рибалки зможуть вільно збирати врожай.</missiondescription.tsmmission47_easy>
+  <missionsuccess.tsmmission47_easy>Гроші — це ваша брехня</missionsuccess.tsmmission47_easy>
+  <missionheader0.tsmmission47_easy>Криваша різанина</missionheader0.tsmmission47_easy>
+  <missionmessage0.tsmmission47_easy>Екіпаж зафіксував зображення — запис найпідлішого злочину людства: геноциду цілого виду.</missionmessage0.tsmmission47_easy>
+  <missionsonarlabel.tsmmission47_easy>Кит-пронизувач хмар</missionsonarlabel.tsmmission47_easy>
   <!--废弃站点-->
   <missionname.tsm_combat_qrf>Розсіюючи хмари</missionname.tsm_combat_qrf>
   <missiondescription.tsm_combat_qrf>Сили швидкого реагування Коаліції розгортаються на цьому покинутому об'єкті, готуючись здійснити рейд на ворожий об'єкт поблизу. Однак сусідні об'єкти не залишаться осторонь. Це ваш момент здобути славу. Знищте всі сили швидкого реагування та зруйнуйте реактор!</missiondescription.tsm_combat_qrf>
@@ -363,6 +528,13 @@
   <missionheader0.tsmmission60>Не йди лагідно</missionheader0.tsmmission60>
   <missionmessage0.tsmmission60>«Я бачив таке, у що ви б не повірили. Атакуючі кораблі, що палають біля плеча Оріона. C-промені, що мерехтять у темряві біля брами Тангойзера. Усі ці миті загубляться в часі... як сльози під дощем.»</missionmessage0.tsmmission60>
   <missionsonarlabel.tsmmission60>HTC24—Червоний агат</missionsonarlabel.tsmmission60>
+  <!-- tsmmission60_easy -->
+  <missionname.tsmmission60_easy>Усе в ім'я справедливості</missionname.tsmmission60_easy>
+  <missiondescription.tsmmission60_easy>T.S.M запечатала канал між [location1] та [location2]. Тепер ви вступаєте в хаос.</missiondescription.tsmmission60_easy>
+  <missionsuccess.tsmmission60_easy>Життя згасає, як вода у воді.</missionsuccess.tsmmission60_easy>
+  <missionheader0.tsmmission60_easy>Не йди лагідно</missionheader0.tsmmission60_easy>
+  <missionmessage0.tsmmission60_easy>«Я бачив таке, у що ви б не повірили. Атакуючі кораблі, що палають біля плеча Оріона. C-промені, що мерехтять у темряві біля брами Тангойзера. Усі ці миті загубляться в часі... як сльози під дощем.»</missionmessage0.tsmmission60_easy>
+  <missionsonarlabel.tsmmission60_easy>HTC24—Червоний агат</missionsonarlabel.tsmmission60_easy>
   <missionname.tsmattack>Нічна засідка</missionname.tsmattack>
   <missionheader0.tsmattack>Операція розпочата. Правила застосування сили: дозволено летальну силу</missionheader0.tsmattack>
   <missionmessage0.tsmattack>У цьому світі не бракує смерті.</missionmessage0.tsmattack>
@@ -487,6 +659,13 @@
   <missionheader0.tsmmission_origin21>Завдання виконано</missionheader0.tsmmission_origin21>
   <missionmessage0.tsmmission_origin21>Назад спати</missionmessage0.tsmmission_origin21>
   <missionsonarlabel.tsmmission_origin21>Ціль полювання</missionsonarlabel.tsmmission_origin21>
+  <missionname.tsmmission_origin22>Нагорода: вибухонебезпечний вантаж</missionname.tsmmission_origin22>
+  <missiondescription.tsmmission_origin22>Видобувний консорціум у [location1] має запас бочок із нафтою та газом, які терміново треба доставити на нафтопереробний завод у [location2]. Оплата за бочку: по 200 марок за штуку, не більше 15 бочок за рейс. Попереджаю: вантаж справді вибухонебезпечний. Ударна хвиля чи відкрите полум'я перетворять кожну бочку на вогняну кулю. Надійно закріпіть вантаж, тримайтеся подалі від тепла й, по змозі, не вв'язуйтеся в бійки дорогою.</missiondescription.tsmmission_origin22>
+  <missionheader0.tsmmission_origin22>Вантаж завантажено</missionheader0.tsmmission_origin22>
+  <missionmessage0.tsmmission_origin22>Бочки з нафтою та газом на борту. Ще раз: тримайте їх подалі від тепла й зон бою. Кожна бочка, що згоріла, — це втрачена нагорода.</missionmessage0.tsmmission_origin22>
+  <entitydescription.tsmmission_origin22>Вкрай займиста суміш нафти й газу під тиском. Від вибуху чи вогню детонує з величезною силою — тримайте подалі від будь-яких джерел вогню.</entitydescription.tsmmission_origin22>
+  <missionsuccess.tsmmission_origin22>На волосині</missionsuccess.tsmmission_origin22>
+  <missionfailure.tsmmission_origin22>Вибух — це мистецтво</missionfailure.tsmmission_origin22>
   <missionname.tsmmission_event_lin>Доручення Лінь Хеїнь</missionname.tsmmission_event_lin>
   <missiondescription.tsmmission_event_lin>Лінь Хеїнь хоче, щоб ви усунули T037, що діє в цій морській зоні, і вилучили з нього систему порту мозок-комп'ютерного інтерфейсу.</missiondescription.tsmmission_event_lin>
   <missionsuccess.tsmmission_event_lin>Прогрес</missionsuccess.tsmmission_event_lin>
@@ -541,6 +720,38 @@
   <character.FractalCrimsonHarbinger>Фрактальний багряний провісник</character.FractalCrimsonHarbinger>
   <character.Huskswordnosed>Хаск-акула-меченос</character.Huskswordnosed>
   <character.Swordnosed>Акула-меченос</character.Swordnosed>
+  <character.死无对证>Без свідків</character.死无对证>
+  <character.埋骨>Поховані кістки</character.埋骨>
+  <character.震中>Епіцентр</character.震中>
+  <character.欧罗巴之心>Епіцентр</character.欧罗巴之心>
+  <character.embi_t044y_easy>Плакальник Землі</character.embi_t044y_easy>
+  <character.embi_009_easy>Чумоносець</character.embi_009_easy>
+  <character.embi_t037a_easy>Грозовий Дракон</character.embi_t037a_easy>
+  <character.T037α_easy>T037α</character.T037α_easy>
+  <character.T044Y_easy>T044Y</character.T044Y_easy>
+  <character.Experiment009_easy>Експеримент 009</character.Experiment009_easy>
+  <character.embi_001_easy>Експеримент 001</character.embi_001_easy>
+  <character.embi_003_easy>Експеримент 003</character.embi_003_easy>
+  <character.Experiment009_bug_easy>Плювач отрути</character.Experiment009_bug_easy>
+  <character.毁灭_easy>Фрактальні близнюки — Руйнація</character.毁灭_easy>
+  <character.破坏_easy>Фрактальні близнюки — Саботаж</character.破坏_easy>
+  <character.Shadowreave_easy>Тіньовий Жнець</character.Shadowreave_easy>
+  <character.Eclipticshadow_easy>Тінь екліптики</character.Eclipticshadow_easy>
+  <character.Skypiercingdolphin_easy>Дельфін-пронизувач неба</character.Skypiercingdolphin_easy>
+  <character.AlbinismSpineling_giant_easy>Гігантський Спайнелінг-альбінос</character.AlbinismSpineling_giant_easy>
+  <character.AlbinismSpineling_easy>Спайнелінг-альбінос</character.AlbinismSpineling_easy>
+  <character.corruptionMachinery_easy>Зіпсована техніка</character.corruptionMachinery_easy>
+  <character.tsm_husk_pucs_easy>Живий Хаск</character.tsm_husk_pucs_easy>
+  <character.tsm_husk_arm_easy>Живий Хаск</character.tsm_husk_arm_easy>
+  <character.tsm_beast_easy>Бегемот</character.tsm_beast_easy>
+  <character.tsm_portalguardian_cave_easy>Прибиральник печер</character.tsm_portalguardian_cave_easy>
+  <character.tsm_portalguardian_easy>Елітний вартовий</character.tsm_portalguardian_easy>
+  <character.deadnoughtshell_easy>Торпеда</character.deadnoughtshell_easy>
+  <character.Vengeful_Witch_easy>Мстива відьма</character.Vengeful_Witch_easy>
+  <character.Huskswordnosed_easy>Хаск-акула-меченос</character.Huskswordnosed_easy>
+  <character.Swordnosed_easy>Акула-меченос</character.Swordnosed_easy>
+  <character.死无对证_easy>Без свідків</character.死无对证_easy>
+  <character.震中_easy>Епіцентр</character.震中_easy>
   <!--恶疫-->
   <character.boneeater>Кісткоїд</character.boneeater>
   <character.humaneyi>Носій чуми</character.humaneyi>
@@ -579,8 +790,6 @@
   <entityname.tsm_mcrate_shillok>Скарб Шилока</entityname.tsm_mcrate_shillok>
   <entitydescription.tsm_mcrate_shillok>Кажуть, ця торбинка може містити будь-що, чому б не розкласти її й не подивитися, що можна отримати?</entitydescription.tsm_mcrate_shillok>
   <entityname.tsm_mission_husk_box>Скринька Хаска</entityname.tsm_mission_husk_box>
-  <entityname.tsm_t037a_missionitem>Система порту мозок-комп'ютерного інтерфейсу</entityname.tsm_t037a_missionitem>
-  <entitydescription.tsm_t037a_missionitem>Предмет завдання — пристрій доктора Лінь Ханя, за допомогою якого він намагався спілкуватися з T037.</entitydescription.tsm_t037a_missionitem>
   <entityname.tsm_t037a_missionitem>Система порту мозок-комп'ютерного інтерфейсу</entityname.tsm_t037a_missionitem>
   <entitydescription.tsm_t037a_missionitem>Предмет завдання — пристрій доктора Лінь Ханя, за допомогою якого він намагався спілкуватися з T037.</entitydescription.tsm_t037a_missionitem>
   <entityname.tsm_experimental_003>Сплячий піддослідний</entityname.tsm_experimental_003>
@@ -628,4 +837,139 @@
   <entitydescription.tsm_rz_pirent_ai>Цей екзоскелет було пошкоджено в бою, і багато його функцій вийшли з ладу.</entitydescription.tsm_rz_pirent_ai>
   <entityname.tsm_rz_3a_ai>Войовничий тип 3A</entityname.tsm_rz_3a_ai>
   <entitydescription.tsm_rz_3a_ai>Цей екзоскелет було пошкоджено в бою, і багато його функцій вийшли з ладу.</entitydescription.tsm_rz_3a_ai>
+  <!--任务 NPC 称号、角色名与事件台词（自 English_weapons.xml 移入）-->
+  <npctitle.rapidreaction_gcz>Сили швидкого реагування — Спостерігач</npctitle.rapidreaction_gcz>
+  <npctitle.rapidreaction_qmx>Сили швидкого реагування — Ранкова зоря</npctitle.rapidreaction_qmx>
+  <npctitle.rapidreaction_tsx>Сили швидкого реагування — Юпітер</npctitle.rapidreaction_tsx>
+  <npctitle.rapidreaction_zx>Сили швидкого реагування — Сатурн</npctitle.rapidreaction_zx>
+  <npctitle.beowulf_he>Ескадрон «Беовульф» — Сплячий</npctitle.beowulf_he>
+  <npctitle.beowulf_qi>Ескадрон «Беовульф» — Штурмовик</npctitle.beowulf_qi>
+  <npctitle.beowulf_cheng>Ескадрон «Беовульф» — Вогнева підтримка</npctitle.beowulf_cheng>
+  <npctitle.beowulf_zhuan>Ескадрон «Беовульф» — Проламник</npctitle.beowulf_zhuan>
+  <npctitle.beowulf_zhong>Ескадрон «Беовульф» — Підривник</npctitle.beowulf_zhong>
+  <npctitle.separatists_leader>Капітан</npctitle.separatists_leader>
+  <npctitle.separatists>Солдат</npctitle.separatists>
+  <npctitle.separatists_e>Солдат</npctitle.separatists_e>
+  <npctitle.coalition_leader>Капітан</npctitle.coalition_leader>
+  <npctitle.coalition_leader_e>Капітан</npctitle.coalition_leader_e>
+  <npctitle.coalition>Солдат</npctitle.coalition>
+  <npctitle.coalition_e>Солдат</npctitle.coalition_e>
+  <npctitle.Anonymous_jsb>Джаггернаут</npctitle.Anonymous_jsb>
+  <npctitle.Anonymous_py>Плювач</npctitle.Anonymous_py>
+  <npctitle.Anonymous_txz>Рейдер</npctitle.Anonymous_txz>
+  <npctitle.Anonymous_xx>Галас</npctitle.Anonymous_xx>
+  <npctitle.crosstalk_leader>Водяний привид</npctitle.crosstalk_leader>
+  <npctitle.crosstalk>Солдат</npctitle.crosstalk>
+  <npctitle.occupation_leader>Окупаційні сили — Тактичний ніж</npctitle.occupation_leader>
+  <npctitle.occupation_bp>Окупаційні сили — Підривник</npctitle.occupation_bp>
+  <npctitle.occupation_qx>Окупаційні сили — Штурмовик</npctitle.occupation_qx>
+  <npctitle.occupation_pz>Окупаційні сили — Проламник</npctitle.occupation_pz>
+  <npctitle.occupation_tj>Окупаційні сили — Рейд</npctitle.occupation_tj>
+  <npctitle.qjbd_jj>Підрозділ «Вперед»</npctitle.qjbd_jj>
+  <npctitle.tsm_hiredgun>Найманий охоронець</npctitle.tsm_hiredgun>
+  <npctitle.tsm_hiredgun_med>Найманий медик</npctitle.tsm_hiredgun_med>
+  <npctitle.tsm_hiredgun_hard>Елітний найманий охоронець</npctitle.tsm_hiredgun_hard>
+  <npctitle.tsm_hiredgun_fire>Найманий стрілець</npctitle.tsm_hiredgun_fire>
+  <npctitle.yehuo_xt>Дикий вогонь — Виття заліза</npctitle.yehuo_xt>
+  <npctitle.yehuo_f>Дикий вогонь — Обвалювальний ніж</npctitle.yehuo_f>
+  <npctitle.yehuo_h>Дикий вогонь — Підривник</npctitle.yehuo_h>
+  <npctitle.yehuo_l>Дикий вогонь — Перехоплювач</npctitle.yehuo_l>
+  <npctitle.yehuo_s>Дикий вогонь — Рейдер</npctitle.yehuo_s>
+  <npctitle.warhammer_xt>Ескадрон «Бойовий молот»</npctitle.warhammer_xt>
+  <npctitle.warhammer_f>Ескадрон «Бойовий молот»</npctitle.warhammer_f>
+  <npctitle.warhammer_l>Ескадрон «Бойовий молот»</npctitle.warhammer_l>
+  <npctitle.warhammer_h>Ескадрон «Бойовий молот»</npctitle.warhammer_h>
+  <npctitle.tsm_advanced>Передовий оперативний відділ — Ескадрон «Гніздо»</npctitle.tsm_advanced>
+  <npctitle.tsm_soldier_bg>Передовий оперативний відділ — Тритій</npctitle.tsm_soldier_bg>
+  <npctitle.tsm_soldier_hl>Передовий оперативний відділ — Вогнева підтримка</npctitle.tsm_soldier_hl>
+  <npctitle.tsm_soldier_tp>Передовий оперативний відділ — Проламник</npctitle.tsm_soldier_tp>
+  <npctitle.tsm_soldier_ss>Передовий оперативний відділ — Снайпер</npctitle.tsm_soldier_ss>
+  <npctitle.tsm_soldier>Передовий оперативний відділ — Солдат</npctitle.tsm_soldier>
+  <npctitle.tsm_military_advisers>Котячі радники</npctitle.tsm_military_advisers>
+  <npctitle.tsm_advisers_ab>Охорона почту TSM</npctitle.tsm_advisers_ab>
+  <npctitle.tsm_advisers_bg>Охорона почту TSM — Тритій</npctitle.tsm_advisers_bg>
+  <npctitle.fkj_elite>Елітний кадет повстанців</npctitle.fkj_elite>
+  <npctitle.tsm_outpost_combat_nj_1>3-й штурмовий ескадрон форпосту — Нуцзян</npctitle.tsm_outpost_combat_nj_1>
+  <npctitle.tsm_outpost_combat_nj_2>3-й штурмовий ескадрон форпосту — Нуцзян (тритій)</npctitle.tsm_outpost_combat_nj_2>
+  <npctitle.tsm_advanced_zy>Передовий оперативний відділ</npctitle.tsm_advanced_zy>
+  <npctitle.adventists_leader>Лідер пришестян</npctitle.adventists_leader>
+  <npctitle.adventists>Озброєний пришестянин-культист</npctitle.adventists>
+  <npctitle.adventists_p>Озброєний пришестянин-культист</npctitle.adventists_p>
+  <npctitle.adventists_elite>Пришестянин — Злодій</npctitle.adventists_elite>
+  <npctitle.ship_combat_leader>Капітан злодіїв</npctitle.ship_combat_leader>
+  <npctitle.ship_combat_elite>Елітний злодій</npctitle.ship_combat_elite>
+  <npctitle.ship_combat>Злодій-варвар</npctitle.ship_combat>
+  <npctitle.ship_combat_leader_e>Капітан злодіїв</npctitle.ship_combat_leader_e>
+  <npctitle.ship_combat_elite_e>Елітний злодій</npctitle.ship_combat_elite_e>
+  <npctitle.ship_combat_e>Злодій-варвар</npctitle.ship_combat_e>
+  <npctitle.gunner_Passive>Стрілець</npctitle.gunner_Passive>
+  <npctitle.gunner_Patrol>Стрілець</npctitle.gunner_Patrol>
+  <npctitle.gunner_solomon>Соломон</npctitle.gunner_solomon>
+  <charactername.coalition_themohavemailman>Мохавський Поштар</charactername.coalition_themohavemailman>
+  <charactername.separatists_rbq>RBQ</charactername.separatists_rbq>
+  <charactername.coalition_AloneFllen>AloneFallen</charactername.coalition_AloneFllen>
+  <charactername.separatists_000032>000032</charactername.separatists_000032>
+  <charactername.beowulf_sl>Шан-Лін</charactername.beowulf_sl>
+  <charactername.crosstalk_tianjie>Тяньцзе</charactername.crosstalk_tianjie>
+  <charactername.tsm_soldier_Finianna>Фініанна</charactername.tsm_soldier_Finianna>
+  <charactername.adventists_bmyl>Сутінковий Срібний Дракон</charactername.adventists_bmyl>
+  <charactername.tsm_soldier_FFFFFour>FFFFFour</charactername.tsm_soldier_FFFFFour>
+  <charactername.crosstalk_ckhs233>ckhs233</charactername.crosstalk_ckhs233>
+  <charactername.moon_shadow>Місячна Тінь</charactername.moon_shadow>
+  <charactername.tsm_soldier_ml>Чорнильна Луска</charactername.tsm_soldier_ml>
+  <charactername.occupation_qiuwu>Цю Ву</charactername.occupation_qiuwu>
+  <charactername.beowulf_fox>Вбивця Лисиць</charactername.beowulf_fox>
+  <charactername.tsm_soldier_sm>Шенмін</charactername.tsm_soldier_sm>
+  <charactername.tsm_outpost_combat_naiya>Найя</charactername.tsm_outpost_combat_naiya>
+  <charactername.yehuo_cce>CosmoChromE</charactername.yehuo_cce>
+  <charactername.tsm_soldier_csms>Кольорове Чорнило</charactername.tsm_soldier_csms>
+  <charactername.occupation_tarler>TarLer</charactername.occupation_tarler>
+  <charactername.tsm_advanced_smallthree>small_three</charactername.tsm_advanced_smallthree>
+  <charactername.beowulf_roware>Ровелл Roware</charactername.beowulf_roware>
+  <charactername.tsm_advanced_bzgt>Охолоджена Кістка</charactername.tsm_advanced_bzgt>
+  <charactername.occupation_milan>Хранитель Знань</charactername.occupation_milan>
+  <charactername.tsm_soldier_ay>A Y</charactername.tsm_soldier_ay>
+  <charactername.tsm_outpost_combat_baidi>Байді</charactername.tsm_outpost_combat_baidi>
+  <charactername.yehuo_ffufu>FFufu</charactername.yehuo_ffufu>
+  <charactername.tsm_advanced_bq>Бо Цін</charactername.tsm_advanced_bq>
+  <charactername.occupation_hgfb>Сіра Буря Гу</charactername.occupation_hgfb>
+  <charactername.tsm_hiredgun_dyqc>Дун Цінчуань</charactername.tsm_hiredgun_dyqc>
+  <charactername.occupation_bug>ЖУК</charactername.occupation_bug>
+  <charactername.coalition_syd>Саїд</charactername.coalition_syd>
+  <charactername.occupation_xlqf>Осінній Вітер Душі</charactername.occupation_xlqf>
+  <charactername.tsm_advanced_2112>2112</charactername.tsm_advanced_2112>
+  <charactername.tsm_hiredgun_kybszc>Крізь Місто Скорботи</charactername.tsm_hiredgun_kybszc>
+  <charactername.Anonymous_xuefeng>Сніговий Вітер Захистить Усіх</charactername.Anonymous_xuefeng>
+  <charactername.Anonymous_geguji>Голубо-Курка</charactername.Anonymous_geguji>
+  <tsm_combat_adventists_event_tsm.1>Другий рейдовий загін T.S.M: прибули на визначену позицію, починаємо штурм.\n\nЛідер пришестян: Які ж безумці — посміли прийти до нас! Виводьте наші модифіковані машини!</tsm_combat_adventists_event_tsm.1>
+  <tsm_escort_lm>Ситуація змінилася. Усім скласти зброю й здатися. Ми реквізуємо це судно для військових потреб.</tsm_escort_lm>
+  <tsm_escort_lm>Військова реквізиція, киньте зброю.</tsm_escort_lm>
+  <tsm_escort_lm>Вогонь на ураження, знищити цих виродків.</tsm_escort_lm>
+  <tsm.outpost.beowulf.main>Знищити всіх ворогів на станції</tsm.outpost.beowulf.main>
+  <tsm.outpost.beowulf.reactor>Знищити реактор станції</tsm.outpost.beowulf.reactor>
+  <tsm.outpost.beowulf.call>Ворог викликав підкріплення</tsm.outpost.beowulf.call>
+  <tsm.outpost.beowulf.wave1>Прибула 1-ша хвиля підкріплення</tsm.outpost.beowulf.wave1>
+  <tsm.outpost.beowulf.wave2>Прибула 2-га хвиля підкріплення</tsm.outpost.beowulf.wave2>
+  <tsm.outpost.beowulf.wave3>Прибула 3-тя хвиля підкріплення</tsm.outpost.beowulf.wave3>
+  <tsm.outpost.beowulf.wave4>Прибула 4-та хвиля підкріплення</tsm.outpost.beowulf.wave4>
+  <tsm.outpost.occupation.main>Знищити всіх ворогів на станції</tsm.outpost.occupation.main>
+  <tsm.outpost.occupation.reactor>Знищити реактор станції</tsm.outpost.occupation.reactor>
+  <tsm.outpost.occupation.call>Ворог викликав підкріплення</tsm.outpost.occupation.call>
+  <tsm.outpost.occupation.wave1>Прибула 1-ша хвиля підкріплення</tsm.outpost.occupation.wave1>
+  <tsm.outpost.occupation.wave2>Прибула 2-га хвиля підкріплення</tsm.outpost.occupation.wave2>
+  <tsm.outpost.occupation.wave3>Прибула 3-тя хвиля підкріплення</tsm.outpost.occupation.wave3>
+  <tsm.outpost.occupation.wave4>Прибула 4-та хвиля підкріплення</tsm.outpost.occupation.wave4>
+  <tsm.outpost.yehuo.main>Знищити всіх ворогів на станції</tsm.outpost.yehuo.main>
+  <tsm.outpost.yehuo.reactor>Знищити реактор станції</tsm.outpost.yehuo.reactor>
+  <tsm.outpost.yehuo.call>Ворог викликав підкріплення</tsm.outpost.yehuo.call>
+  <tsm.outpost.yehuo.wave1>Прибула 1-ша хвиля підкріплення</tsm.outpost.yehuo.wave1>
+  <tsm.outpost.yehuo.wave2>Прибула 2-га хвиля підкріплення</tsm.outpost.yehuo.wave2>
+  <tsm.outpost.yehuo.wave3>Прибула 3-тя хвиля підкріплення</tsm.outpost.yehuo.wave3>
+  <tsm.outpost.yehuo.wave4>Прибула 4-та хвиля підкріплення</tsm.outpost.yehuo.wave4>
+  <tsm.outpost.advisers.main>Знищити всіх ворогів на станції</tsm.outpost.advisers.main>
+  <tsm.outpost.advisers.call>Ворог викликав підкріплення</tsm.outpost.advisers.call>
+  <tsm.outpost.advisers.wave1>Прибула 1-ша хвиля підкріплення</tsm.outpost.advisers.wave1>
+  <tsm.outpost.advisers.wave2>Прибула 2-га хвиля підкріплення</tsm.outpost.advisers.wave2>
+  <tsm.outpost.advisers.wave3>Прибула 3-тя хвиля підкріплення</tsm.outpost.advisers.wave3>
+  <tsm.outpost.advisers.wave4>Прибула 4-та хвиля підкріплення</tsm.outpost.advisers.wave4>
 </infotexts>
