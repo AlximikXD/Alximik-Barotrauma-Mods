@@ -1,6 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <contentpackage name="Ukrainian Localization Modded Edition" steamworkshopid="3409736669" corepackage="false" modversion="1.3.1" gameversion="1.7.7.0" installtime="1737832743">
   <Dependency identifier="Hungry Europans" names="Hungry Europans" ids="2954998725" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="Neurotrauma CS" names="Neurotrauma CS" ids="3744761298" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="NTCS Cybernetics" names="NTCS Cybernetics" ids="3816467889" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="NTCS Symbiote" names="NTCS Symbiote" ids="3816468932" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="NTCS Surgery Plus" names="NTCS Surgery Plus" ids="3816469440" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="NTCS Pharmacy" names="NTCS Pharmacy" ids="3816469939" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="NTCS Eyes" names="NTCS Eyes" ids="3820738363" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="T.S.M MISSIONS-问君此去几时还" names="T.S.M MISSIONS-问君此去几时还" ids="2852411866" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="More Content for Europa" names="More Content for Europa" ids="3696204435" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="More Level Content" names="More Level Content" ids="2814493175" SteamAppIds="" isoptional="True" order="None" />
+  <Dependency identifier="Baroverhaul" names="Baroverhaul" ids="3279470465" SteamAppIds="" isoptional="True" order="None" />
   <NPCConversations file="%ModDir%/NpcConversations/NpcConversations_Ukrainian.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanilla.xml" />
   <Text file="%ModDir%/Texts/UkrainianVanillaEditorTexts.xml" />
@@ -12,7 +22,6 @@
   <Text file="%ModDir%/Texts/UkrainianDLCCompanionUpdate.xml" />
   <!-- DLC W.I.P. -->
   <Text file="%ModDir%/DLC/UkrainianDLC.xml" />
-  <Text file="%ModDir%/Mods/MoreLevelContent.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Missions.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Structures.xml" />
   <Text file="%ModDir%/Mods/DynamicEuropa/Talents.xml" />
@@ -27,20 +36,42 @@
   <Text file="%ModDir%/Mods/DynamicEuropa/SpeacialCharactersEventText.xml" />
   <!-- Neurotrauma CS & Neurotrauma Addons START -->
   <!-- W.I.P. -->
-  <Text file="%ModDir%/Mods/Neurotrauma CS/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/NTCyberneticsEnchanced/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/NTSymbiote/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/NTSurgeryPlus/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/NTPharmacy/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/NTPharmacy/Overrides.xml" />
-  <Text file="%ModDir%/Mods/NTEyes/Ukrainian.xml" />
+  <FileGroup>
+    <Conditional dependencies="Neurotrauma CS" operator="Or" />
+    <Text file="%ModDir%/Mods/Neurotrauma CS/Ukrainian.xml" />
+  </FileGroup>
+  <!-- NTCS Cybernetics W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="NTCS Cybernetics" operator="Or" />
+    <Text file="%ModDir%/Mods/NTCyberneticsEnchanced/Ukrainian.xml" />
+  </FileGroup>
+  <!-- NTCS Symbiote W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="NTCS Symbiote" operator="Or" />
+    <Text file="%ModDir%/Mods/NTSymbiote/Ukrainian.xml" />
+  </FileGroup>
+  <!-- NTCS Surgery Plus W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="NTCS Surgery Plus" operator="Or" />
+    <Text file="%ModDir%/Mods/NTSurgeryPlus/Ukrainian.xml" />
+  </FileGroup>
+  <!-- NTCS Pharmacy W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="NTCS Pharmacy" operator="Or" />
+    <Text file="%ModDir%/Mods/NTPharmacy/Ukrainian.xml" />
+    <Text file="%ModDir%/Mods/NTPharmacy/Overrides.xml" />
+  </FileGroup>
+  <!-- NTCS Eyes W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="NTCS Eyes" operator="Or" />
+    <Text file="%ModDir%/Mods/NTEyes/Ukrainian.xml" />
+  </FileGroup>
   <!-- Neurotrauma CS & Neurotrauma Addons END -->
   <Text file="%ModDir%/Mods/TraumaticPresence/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/Overrides.xml" />
   <Text file="%ModDir%/Mods/HuntersHuskJob/HHConversations.xml" />
   <Text file="%ModDir%/Mods/ImprovedHusks/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/Baroverhaul/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/RealSonar/Conversations_Ukrainian.xml" />
   <Text file="%ModDir%/Mods/RealSonar/Info_Ukrainian.xml" />
   <Text file="%ModDir%/Mods/ImmersiveDivingGear/Ukrainian.xml" />
@@ -63,16 +94,35 @@
   <Text file="%ModDir%/Mods/Backpacks/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/MoreUniqueWeapons/Ukrainian.xml" />
   <Text file="%ModDir%/Mods/MoreUniqueWeapons/Overrides.xml" />
-  <Text file="%ModDir%/Mods/More Content for Europa/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/More Content for Europa/Ukrainian_submarines.xml" />
-  <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian_mission.xml" />
+  <!-- Baroverhaul W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="Baroverhaul" operator="Or" />
+    <Text file="%ModDir%/Mods/Baroverhaul/Ukrainian.xml" />
+  </FileGroup>
+  <!-- More Level Content W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="More Level Content" operator="Or" />
+    <Text file="%ModDir%/Mods/MoreLevelContent.xml" />
+  </FileGroup>
+  <!-- More Content for Europa W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="More Content for Europa" operator="Or" />
+    <Text file="%ModDir%/Mods/More Content for Europa/Ukrainian.xml" />
+    <Text file="%ModDir%/Mods/More Content for Europa/Ukrainian_submarines.xml" />
+  </FileGroup>
+  <!-- T.S.M MISSIONS-问君此去几时还 W.I.P. -->
+  <FileGroup>
+    <Conditional dependencies="T.S.M MISSIONS-问君此去几时还" operator="Or" />
+    <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian.xml" />
+    <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian_weapons.xml" />
+    <Text file="%ModDir%/Mods/T.S.M MISSIONS-问君此去几时还/Ukrainian_mission.xml" />
+  </FileGroup>
   <!-- Hungry Europans W.I.P. -->
-  <Text file="%ModDir%/Mods/HungryEuropans/Ukrainian.xml" />
-  <Text file="%ModDir%/Mods/HungryEuropans/Overrides.xml" />
-  <Text file="%ModDir%/Mods/HungryEuropans/NpcConversations_Ukrainian.xml" />
   <FileGroup>
     <Conditional dependencies="Hungry Europans" operator="Or" />
+    <Text file="%ModDir%/Mods/HungryEuropans/Ukrainian.xml" />
+    <Text file="%ModDir%/Mods/HungryEuropans/Overrides.xml" />
+    <Text file="%ModDir%/Mods/HungryEuropans/NpcConversations_Ukrainian.xml" />
     <Text file="%ModDir%/Mods/HungryEuropans/Loadingtips_Ukrainian.xml" />
   </FileGroup>
 </contentpackage>
