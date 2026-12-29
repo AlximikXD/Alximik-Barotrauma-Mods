@@ -1,2 +1,0 @@
-# barotraumaua
-Barotrauma UA Translation
